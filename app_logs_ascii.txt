@@ -1,0 +1,502 @@
+--------- beginning of main
+01-26 15:01:53.444  1837  4140 D AS.BtHelper: isBluetoothScoOn() mBluetoothHeadset is null: true
+01-26 15:01:53.444  1837  4140 V AS.AudioDeviceBroker: requestedCommunicationDevice: null mode owner pid: 1837 crc: null
+01-26 15:01:53.458 24116 24748 D BufferQueueProducer: [SurfaceTexture-1-24116-0](id:5e3400000000,api:3,p:24116,c:24116) bbq.waitForFreeSlotThenRelock timeout 0 return. deqCount=23, acqCount=0, mMaxAcq=1, mMaxDeq=22
+01-26 15:01:53.490  1837  2627 D MIUIInput: [MotionEvent] publisher action=0x0, deviceId=2, 362340068, channel 'd771cba com.google.android.dialer/com.android.dialer.incall.activity.ui.InCallActivity (server)'
+01-26 15:01:53.490  1837  2627 D MIUIInput: [MotionEvent] publisher action=0x4, deviceId=2, 362340068, channel '471d208 NavigationBar0 (server)'
+01-26 15:01:53.490  1837  2627 D MIUIInput: [MotionEvent] publisher action=0x0, deviceId=2, 362340068, channel '[Gesture Monitor] miui-gesture (server)'
+01-26 15:01:53.490  1111  1535 D RefreshRateSelector: Touch Boost
+01-26 15:01:53.490  1111  1535 D MI-SF   : mIsSupportAutomodeForMaxFpsSetting is 0(0), getCurrentBrightness() = 0(880), mIsKeepAutoMode 0
+01-26 15:01:53.490  1111  1535 D RefreshRateSelector: fixedMode_group: 0, isFindModeGroup 0
+01-26 15:01:53.490  1111  1535 D RefreshRateSelector: find max refresh rate:120, mode Group:0
+01-26 15:01:53.491  1837  2178 I whetstone.activity: Power Event callback listener is empty for resId=64
+01-26 15:01:53.491  1837  2178 D BatteryStatsManagerStub: notifyEvent for resId=64 used 0ms
+01-26 15:01:53.535 24116 24748 D BufferQueueProducer: [SurfaceTexture-1-24116-0](id:5e3400000000,api:3,p:24116,c:24116) bbq.waitForFreeSlotThenRelock timeout 0 return. deqCount=23, acqCount=0, mMaxAcq=1, mMaxDeq=22
+01-26 15:01:53.554  1111  1111 I MI-SF   : surfaceflinger setAffinity mode=1
+01-26 15:01:53.555  1111  1111 I MI-SF   : surfaceflinger setreAffinity reTid=1341
+01-26 15:01:53.568  1111  1111 I MI-SF   : surfaceflinger setAffinity mode=0
+01-26 15:01:53.568  1837  2627 D MIUIInput: [MotionEvent] publisher action=0x1, deviceId=2, 362340146, channel 'd771cba com.google.android.dialer/com.android.dialer.incall.activity.ui.InCallActivity (server)'
+01-26 15:01:53.568  1837  2627 D MIUIInput: [MotionEvent] publisher action=0x1, deviceId=2, 362340146, channel '[Gesture Monitor] miui-gesture (server)'
+01-26 15:01:53.570 23761 23761 I DialerVoiceFragmentPeer: com.android.dialer.incall.voice.ui.VoiceFragmentPeer.onEndCallClick:724 end call button clicked
+01-26 15:01:53.570  1837  2178 I whetstone.activity: Power Event callback listener is empty for resId=64
+01-26 15:01:53.570  1837  2178 D BatteryStatsManagerStub: notifyEvent for resId=64 used 0ms
+01-26 15:01:53.570 23761 23761 I DialerInternalSemanticEventLogger: com.android.dialer.cui.impl.InternalSemanticEventLogger.handleEvent:145 CUI event: SINGLE_CALL_USER_ENDED_CALL_FROM_IN_CALL_SCREEN; uniqueCallId: 943df53b-afab-4f72-bafd-dfe11585394b
+01-26 15:01:53.573 23761 23829 I DialerCallScopedExternalsLogging: com.google.android.dialershared.externals.logging.CallScopedExternalsLogging.recordCallMethodInvocation:37 event: CALL_DISCONNECT, function parameters: [], return value: <empty>
+01-26 15:01:53.573 23761 23829 I DialerInCallLoggingImpl: com.android.dialer.incall.logging.impl.InCallLoggingImpl.addImpressionInternal:107 InCall-Impression: BOUNCE_HANG_UP_BUTTON_PRESSED, CallId: DialerCall_0
+--------- beginning of system
+01-26 15:01:53.573  1837  4140 I Telecom : Event: RecordEntry TC@229: REQUEST_DISCONNECT, internal: ICA.dC(cgad)@Hik
+01-26 15:01:53.574  1837  4140 I Telecom : Call: Send disconnect to connection service for call: [Call id=TC@229, state=DISCONNECTING, tpac=ComponentInfo{com.android.phone/com.android.services.telephony.TelephonyConnectionService}, 1, UserHandle{0}, cmgr=ComponentInfo{com.android.phone/com.android.services.telephony.TelephonyConnectionService}, 1, UserHandle{0}, handle=tel:*************, vidst=A, childs(0), has_parent(false), cap=[ sup_hld mut VTrrx VTrtx VTrbi], prop=[ HD]], voip=false: ICA.dC(cgad)@Hik
+01-26 15:01:53.575  1837  4140 I Telecom : VoiceReporter: onCallStateChanged(): [Call id=TC@229, state=DISCONNECTING, tpac=ComponentInfo{com.android.phone/com.android.services.telephony.TelephonyConnectionService}, 1, UserHandle{0}, cmgr=ComponentInfo{com.android.phone/com.android.services.telephony.TelephonyConnectionService}, 1, UserHandle{0}, handle=tel:*************, vidst=A, childs(0), has_parent(false), cap=[ sup_hld mut VTrrx VTrtx VTrbi], prop=[ HD]], voip=false mHasRestartRinger: false: ICA.dC(cgad)@Hik
+01-26 15:01:53.575  3209  3209 I TelecomFramework: TelephonyConnectionService: disconnect TC@229_1: (ICA.dC)->CS.d->H.CS.d(cgad/cast)@E-Hik
+01-26 15:01:53.575  1837  3389 I Telecom : ConnectionServiceFocusManager: updateCurrentFocusCall [Call id=TC@229, state=DISCONNECTING, tpac=ComponentInfo{com.android.phone/com.android.services.telephony.TelephonyConnectionService}, 1, UserHandle{0}, cmgr=ComponentInfo{com.android.phone/com.android.services.telephony.TelephonyConnectionService}, 1, UserHandle{0}, handle=tel:*************, vidst=A, childs(0), has_parent(false), cap=[ sup_hld mut VTrrx VTrtx VTrbi], prop=[ HD]], voip=false: ICA.dC->CSFM.oCSS(cgad)@Hik
+01-26 15:01:53.575  3209  3209 V Telephony: onDisconnect
+01-26 15:01:53.575  1837  4140 I Telecom : MiuiScreenCall: onCallStateChanged: [Call id=TC@229, state=DISCONNECTING, tpac=ComponentInfo{com.android.phone/com.android.services.telephony.TelephonyConnectionService}, 1, UserHandle{0}, cmgr=ComponentInfo{com.android.phone/com.android.services.telephony.TelephonyConnectionService}, 1, UserHandle{0}, handle=tel:*************, vidst=A, childs(0), has_parent(false), cap=[ sup_hld mut VTrrx VTrtx VTrbi], prop=[ HD]], voip=false oldState: 3 newState:3: ICA.dC(cgad)@Hik
+01-26 15:01:53.575  3209  3209 I TelephonyConnection: setLocalDisconnecting callType: 1
+01-26 15:01:53.575  1837  4140 I Telecom : SimpleFeatures: isRelayCall:false: ICA.dC(cgad)@Hik
+01-26 15:01:53.575  3209  3209 V Telephony: isValidRingingCall, ringing call is not in ringing state
+01-26 15:01:53.576  1837  4140 I Telecom : CallTimeOutUtil: startCallTimeOut action: 100 args:callId:TC@229, videoState:0, retryTimes:0, acton:0: ICA.dC(cgad)@Hik
+01-26 15:01:53.579  1837  4140 I Telecom : CallTimeOutUtil: startCallTimeOut retryTimeout: 3: ICA.dC(cgad)@Hik
+01-26 15:01:53.579  1837  4140 I Telecom : TelecomWakeLock: WakeLock already released with id: 26: ICA.dC(cgad)@Hik
+01-26 15:01:53.580  1837  4140 I Telecom : InCallWakeLockController: Releasing full wake lock: ICA.dC(cgad)@Hik
+01-26 15:01:53.580  1837  4140 I Telecom : InCallController: Sending updateCall [Call id=TC@229, state=DISCONNECTING, tpac=ComponentInfo{com.android.phone/com.android.services.telephony.TelephonyConnectionService}, 1, UserHandle{0}, cmgr=ComponentInfo{com.android.phone/com.android.services.telephony.TelephonyConnectionService}, 1, UserHandle{0}, handle=tel:*************, vidst=A, childs(0), has_parent(false), cap=[ sup_hld mut VTrrx VTrtx VTrbi], prop=[ HD]], voip=false: ICA.dC(cgad)@Hik
+01-26 15:01:53.581  3209  3209 I ImsCall : terminate :: reason=501 ImsCall=[ImsCall objId:179079436 onHold:N mute:N mCallProfile:{ serviceType=1, callType=2, restrictCause=0, mediaProfile={ audioQuality=0, audioDirection=3, audioCodecAttribute=null, videoQuality=0, videoDirection=-1, rttMode=0, hasRttAudioSpeech=false }, emergencyServiceCategories=0, emergencyUrns=[], emergencyCallRouting=0, emergencyCallTesting=false, hasKnownUserIntentEmergency=false, mRestrictCause=0, mCallerNumberVerstat= 0, mAcceptedRtpHeaderExtensions= [] } networkType:13 updateRequest:NONE merging:N merge action pending:N merged:N multiParty:N confHost:N buried term:N isVideo: N wasVideo: N isWifi: N session:[ImsCallSession objId:100908095 callId:1] transientSession:null]
+01-26 15:01:53.582  3175  3175 I QImsService: ImsCallSessionImpl : terminate 501
+01-26 15:01:53.582  3175  3175 I QImsService: ImsSenderRxr : synchronizeMessage: callId: 1 callstate: 0 commandState: 4 mPhoneId: 0
+01-26 15:01:53.582  1837  4140 I Telecom : InCallController: Components updated: [ComponentInfo{android/com.android.server.companion.datatransfer.contextsync.CallMetadataSyncInCallService}, ComponentInfo{com.google.android.dialer/com.android.incallui.InCallServiceImpl}, ComponentInfo{com.google.android.gms/com.google.android.gms.bankscamwarning.services.BankScamCallDetectionService}]: ICA.dC(cgad)@Hik
+01-26 15:01:53.582  1837  4140 I Telecom : CallAnomalyWatchdog: onCallStateChanged: call=[Call id=TC@229, state=DISCONNECTING, tpac=ComponentInfo{com.android.phone/com.android.services.telephony.TelephonyConnectionService}, 1, UserHandle{0}, cmgr=ComponentInfo{com.android.phone/com.android.services.telephony.TelephonyConnectionService}, 1, UserHandle{0}, handle=tel:*************, vidst=A, childs(0), has_parent(false), cap=[ sup_hld mut VTrrx VTrtx VTrbi], prop=[ HD]], voip=false: ICA.dC(cgad)@Hik
+01-26 15:01:53.582 23761 23761 I DialerTelecomCallbacksAdapter: com.android.dialer.incall.core.call.TelecomCallbacksAdapter.onStateChanged:120 onStateChanged [callId: DialerCall_0, state: 10]
+01-26 15:01:53.583  1837  4140 I Telecom : IncomingCallNotifier: updateIncomingCall: foundIncomingcall = null: ICA.dC(cgad)@Hik
+01-26 15:01:53.583 23761 23761 I DialerTelecomCallbacksAdapter: com.android.dialer.incall.core.call.TelecomCallbacksAdapter.onDetailsChanged:171 onDetailsChanged [callId: DialerCall_0]
+01-26 15:01:53.583 23761 23867 I DialerCallEventDriver: com.android.dialer.incall.core.call.events.impl.CallEventDriver$StateListener.onStateChanged:132 Telecom state DIALING -> DISCONNECTING
+01-26 15:01:53.584 23761 23761 I DialerTelecomEventUiThreadBlockedTimer: com.android.incallui.TelecomEventUiThreadBlockedTimer.onEvent:59 InCallService.uiThreadBlockedByTelecomEvent blocked UI thread for 1.17 ms
+01-26 15:01:53.584 23761 23761 I DialerTelecomEventUiThreadBlockedTimer: com.android.incallui.TelecomEventUiThreadBlockedTimer.onEvent:59 InCallService.uiThreadBlockedByTelecomEvent.onStateChange blocked UI thread for 1.55 ms
+01-26 15:01:53.584 23761 23761 I DialerTelecomEventUiThreadBlockedTimer: com.android.incallui.TelecomEventUiThreadBlockedTimer.onEvent:59 InCallService.uiThreadBlockedByTelecomEvent.onDetailsChanged blocked UI thread for 1.08 ms
+01-26 15:01:53.585 23761 23867 I DialerCarInCallUpdateListener: com.android.dialer.androidauto.impl.incall.listener.CarInCallUpdateListener.onCallGraphUpdated:22 Emitting to CarInCallUpdate flow, result = true
+01-26 15:01:53.585 23761 23867 I DialerStatusBarNotifier: com.android.dialer.incall.statusbarnotification.ui.StatusBarNotifier.onCallGraphUpdated:225 updateInProgress: false
+01-26 15:01:53.585 23761 23867 I DialerStatusBarNotifier: com.android.dialer.incall.statusbarnotification.ui.StatusBarNotifier.getModel:540 PrimaryCallGraph present: true; model already present: true
+01-26 15:01:53.585  3175  3175 I QImsService: ImsSenderRxr : [1827]> HANGUP [SUB0]
+01-26 15:01:53.586  3175  3175 I QImsService: ImsRadioUtils : imsReason= 501
+01-26 15:01:53.586 23761 23867 I DialerCallScopesImpl: com.google.android.dialershared.incall.core.callscope.callscopes.impl.CallScopesImpl.getAudioAvailableCallScope:213 enter
+01-26 15:01:53.587 23761 23867 I DialerCallScopesImpl: com.google.android.dialershared.incall.core.callscope.callscopes.impl.CallScopesImpl.getAudioAvailableCallScope:220 found 1 call scopes
+01-26 15:01:53.587 23761 23867 I DialerCallScopesImpl: com.google.android.dialershared.incall.core.callscope.callscopes.impl.CallScopesImpl.getAudioAvailableCallScope:252 getAudioAvailableCallScope returning empty optional
+01-26 15:01:53.587  3209  3209 D WifiCallHelper: [0] onPreciseCallStateChanged call state : 8
+01-26 15:01:53.587  3209  3824 D SignalStrengthMonitor[0]: isLastDuringCall = true, isCurrentDuringCall = true
+01-26 15:01:53.588 23761 23834 I DialerCallEventDriver: com.android.dialer.incall.core.call.events.impl.CallEventDriver.updateState:97 state DIALING_STARTED -> DIALING_ENDED
+01-26 15:01:53.589 23761 23834 I DialerAudioAvailableCallAttributesUpdatePropagator: com.android.dialer.audio.impl.tidepods.AudioAvailableCallAttributesUpdatePropagator.updateModelAndPropagate:118 no active call scope present
+01-26 15:01:53.590 23761 23834 I DialerCallRecorder: com.android.dialer.callrecording.impl.service.CallRecorder.isStartingOrRecording:576 recording state: IDLE
+01-26 15:01:53.590 23761 23867 I DialerDialingConnectivity: com.google.android.dialershared.incall.dialingconnectivity.DialingConnectivity$onCallDialingEnded$1.invokeSuspend:126 Cancelling connectivity job, dialing ended
+01-26 15:01:53.590 23761 23834 I DialerAudioAvailableCallAttributesUpdatePropagator: com.android.dialer.audio.impl.tidepods.AudioAvailableCallAttributesUpdatePropagator.updateModelAndPropagate:141 no new model to propagate
+01-26 15:01:53.591 23761 23834 I DialerPhoneLookupInfoConsolidator: com.android.dialer.phonelookup.consolidator.PhoneLookupInfoConsolidator.getName:231 nameSource: CP2_DEFAULT_DIRECTORY
+01-26 15:01:53.591 23761 23867 I DialerPhoneLookupInfoConsolidator: com.android.dialer.phonelookup.consolidator.PhoneLookupInfoConsolidator.getGeolocation:421 nameSource: CP2_DEFAULT_DIRECTORY
+01-26 15:01:53.591 23761 23834 I DialerPrivate: com.android.dialer.incall.bubble.service.BubbleModelProducerModule.produceIsBubbleFeatureEnabledForCall:327 Not showing bubble in Android S+.
+01-26 15:01:53.593 23761 24147 I DialerDialingConnectivity: com.google.android.dialershared.incall.dialingconnectivity.DialingConnectivity$onCallDialingEnded$1$1.invokeSuspend:130 Unregistering connectivity listener, dialing ended
+01-26 15:01:53.593 23761 24147 I DialerDialingConnectivity: com.google.android.dialershared.incall.dialingconnectivity.DialingConnectivity.unregisterTelephonyCallback:180 Unregistering telephony callback
+01-26 15:01:53.595 23761 23829 I DialerCallStatusTextGenerator: com.android.dialer.incall.statusbarnotification.basiccontent.CallStatusTextGenerator.getCallStatusTextFromResources:169 Notification call status text: Ongoing call
+01-26 15:01:53.597 23761 23829 I DialerCallStatusTextGenerator: com.android.dialer.incall.statusbarnotification.basiccontent.CallStatusTextGenerator.getCallStatusTextFromResources:169 Notification call status text: Ongoing call
+01-26 15:01:53.597  3209  3209 V Telephony: MSG_PRECISE_CALL_STATE_CHANGED
+01-26 15:01:53.598 25260 26733 I ContactsProvider: Contacts query: CPID=23761, CallingPackage = com.google.android.dialer User=0
+01-26 15:01:53.599 25260 26733 I ContactsProvider: Contacts query: access CPID=23761, CallingPackage = com.google.android.dialer User=0
+01-26 15:01:53.599 25260 26733 I ContactsProvider: querylocal match: 3000
+01-26 15:01:53.601 25260 26296 I ContactsProvider: openAssetFile waitForAccess start!
+01-26 15:01:53.601 25260 26296 I ContactsProvider: openAssetFile waitForAccess end!
+01-26 15:01:53.602  3160  3560 D AudioController: setParameters with: vsid=297816064;call_state=2;call_type=NR5G
+01-26 15:01:53.603  3209  3209 V Telephony: GsmConnection: Update state from ALERTING to DISCONNECTING for TC@229_1
+01-26 15:01:53.603 25260 26348 I ContactsProvider: openAssetFile waitForAccess start!
+01-26 15:01:53.603 25260 26348 I ContactsProvider: openAssetFile waitForAccess end!
+01-26 15:01:53.603  3209  3209 D Telephony: buildConnectionCapabilities: isHoldable = true State = 3 capabilities = 2
+01-26 15:01:53.604  1837  7679 I Telecom : InCallController: Sending updateCall [Call id=TC@229, state=DISCONNECTING, tpac=ComponentInfo{com.android.phone/com.android.services.telephony.TelephonyConnectionService}, 1, UserHandle{0}, cmgr=ComponentInfo{com.android.phone/com.android.services.telephony.TelephonyConnectionService}, 1, UserHandle{0}, handle=tel:*************, vidst=A, childs(0), has_parent(false), cap=[ sup_hld mut VTrrx VTrtx VTrbi], prop=[ HD]], voip=false: CSW.sSH(cap)@Hio
+01-26 15:01:53.604  1111  1111 I MI-SF   : surfaceflinger setAffinity mode=1
+01-26 15:01:53.604  1089 15536 D AudioFlingerImpl: setGameParameters keyvalue: call_state=2;call_type=NR5G;vsid=297816064
+01-26 15:01:53.604  1111  1111 I MI-SF   : surfaceflinger setreAffinity reTid=1341
+01-26 15:01:53.605  1032  2565 D audio_hw_primary: adev_set_parameters: enter: call_state=2;call_type=NR5G;vsid=297816064
+01-26 15:01:53.605  1032  2565 D voice_extn: update_call_states is_call_active:1 in_call:1, mode:2
+01-26 15:01:53.605  1032  2565 D voice_extn: update_calls: enter:
+01-26 15:01:53.605  1032  2565 D voice_extn: update_calls: cur_state=1 new_state=1 vsid=10c01000
+01-26 15:01:53.605  1032  2565 D voice_extn: update_calls: cur_state=1 new_state=1 vsid=10dc1000
+01-26 15:01:53.605  1032  2565 D voice_extn: update_calls: cur_state=1 new_state=1 vsid=10c02000
+01-26 15:01:53.605  1032  2565 D voice_extn: update_calls: cur_state=1 new_state=1 vsid=10803000
+01-26 15:01:53.605  1032  2565 D voice_extn: update_calls: cur_state=1 new_state=1 vsid=10002000
+01-26 15:01:53.605  1032  2565 D voice_extn: update_calls: cur_state=2 new_state=2 vsid=11c05000
+01-26 15:01:53.605  1032  2565 D voice_extn: update_calls: cur_state=1 new_state=1 vsid=11dc5000
+01-26 15:01:53.605  1032  2565 D voice_extn: voice_extn_set_parameters: call type is NR5G
+01-26 15:01:53.605  1032  2565 D msm8974_platform: platform_set_parameters: enter: 
+01-26 15:01:53.605  1032  2565 D msm8974_platform: platform_set_parameters:mic_ret: -2
+01-26 15:01:53.605  1032  2565 D audio_hw_primary: adev_set_parameters: exit with code(0)
+01-26 15:01:53.606  1837  7679 I Telecom : InCallController: Components updated: [ComponentInfo{android/com.android.server.companion.datatransfer.contextsync.CallMetadataSyncInCallService}, ComponentInfo{com.google.android.dialer/com.android.incallui.InCallServiceImpl}, ComponentInfo{com.google.android.gms/com.google.android.gms.bankscamwarning.services.BankScamCallDetectionService}]: CSW.sSH(cap)@Hio
+01-26 15:01:53.607 23761 23917 V ClearcutMetricXmitter: Transmission is done.
+01-26 15:01:53.607  3209  3209 D Telephony: buildConnectionCapabilities: isHoldable = true State = 3 capabilities = 2
+01-26 15:01:53.607 23761 23761 I DialerTelecomCallbacksAdapter: com.android.dialer.incall.core.call.TelecomCallbacksAdapter.onDetailsChanged:171 onDetailsChanged [callId: DialerCall_0]
+01-26 15:01:53.608 23761 23917 V ClearcutMetricXmitter: Transmission is done.
+01-26 15:01:53.608  3209  3209 I TelephonyConnection: updateAddress, number presentation=1
+01-26 15:01:53.610 23761 23761 I DialerTelecomEventUiThreadBlockedTimer: com.android.incallui.TelecomEventUiThreadBlockedTimer.onEvent:59 InCallService.uiThreadBlockedByTelecomEvent blocked UI thread for 2.19 ms
+01-26 15:01:53.610 23761 23761 I DialerTelecomEventUiThreadBlockedTimer: com.android.incallui.TelecomEventUiThreadBlockedTimer.onEvent:59 InCallService.uiThreadBlockedByTelecomEvent.onDetailsChanged blocked UI thread for 2.68 ms
+01-26 15:01:53.610 25260 26733 I ContactsProvider: return querylocal
+01-26 15:01:53.610 25260 26733 I ContactsProvider: query return 4 queryDirectoryIfNecessary 
+01-26 15:01:53.610 25260 26733 I ContactsProvider: query return 5 finally 
+01-26 15:01:53.610 23761 23867 I DialerCallScopesImpl: com.google.android.dialershared.incall.core.callscope.callscopes.impl.CallScopesImpl.getAudioAvailableCallScope:213 enter
+01-26 15:01:53.611 23761 23867 I DialerCallScopesImpl: com.google.android.dialershared.incall.core.callscope.callscopes.impl.CallScopesImpl.getAudioAvailableCallScope:220 found 1 call scopes
+01-26 15:01:53.611 23761 23867 I DialerCallScopesImpl: com.google.android.dialershared.incall.core.callscope.callscopes.impl.CallScopesImpl.getAudioAvailableCallScope:252 getAudioAvailableCallScope returning empty optional
+01-26 15:01:53.611 23761 23867 I DialerAudioAvailableCallAttributesUpdatePropagator: com.android.dialer.audio.impl.tidepods.AudioAvailableCallAttributesUpdatePropagator.updateModelAndPropagate:118 no active call scope present
+01-26 15:01:53.611 23761 23832 I DialerAudioAvailableCallAttributesUpdatePropagator: com.android.dialer.audio.impl.tidepods.AudioAvailableCallAttributesUpdatePropagator.updateModelAndPropagate:141 no new model to propagate
+01-26 15:01:53.612 23761 23833 I DialerCarInCallUpdateListener: com.android.dialer.androidauto.impl.incall.listener.CarInCallUpdateListener.onCallGraphUpdated:22 Emitting to CarInCallUpdate flow, result = true
+01-26 15:01:53.612 24116 24748 D BufferQueueProducer: [SurfaceTexture-1-24116-0](id:5e3400000000,api:3,p:24116,c:24116) bbq.waitForFreeSlotThenRelock timeout 0 return. deqCount=23, acqCount=0, mMaxAcq=1, mMaxDeq=22
+01-26 15:01:53.612 23761 23833 I DialerStatusBarNotifier: com.android.dialer.incall.statusbarnotification.ui.StatusBarNotifier.onCallGraphUpdated:225 updateInProgress: true
+01-26 15:01:53.612 23761 23833 I DialerStatusBarNotifier: com.android.dialer.incall.statusbarnotification.ui.StatusBarNotifier.onCallGraphUpdated:229 Setting updatedQueued to true
+01-26 15:01:53.612 23761 23833 I DialerPatrickCp2Storage: com.android.dialer.patrick.impl.storage.PatrickCp2Storage.fetchPatrickIdForContact:91 No Calling Card Data entry found for the provided contact id: 9276
+01-26 15:01:53.615  3209  3209 D PhoneUtils: use the user handle from user switch broadcast since it's null from subscription info.
+01-26 15:01:53.615 23761 23829 I DialerCallRecorder: com.android.dialer.callrecording.impl.service.CallRecorder.isStartingOrRecording:576 recording state: IDLE
+01-26 15:01:53.616  3209  3209 V Telephony: GsmConnection: refreshConferenceSupported : isConfSupp=true, isImsConfSupp=true, isVidConfSupp=true, isMergeOfWifiAllowed=true, isWifi=false, isVoWifiEnabled=true
+01-26 15:01:53.616  3209  3209 D Telephony: refreshConferenceSupported = true.
+01-26 15:01:53.617  3175  3809 I QImsService: ImsRadioResponseHidl : Got hangup response from ImsRadio.
+01-26 15:01:53.617  3175  3809 I QImsService: ImsSenderRxr : [1827]< HANGUP [SUB0]
+01-26 15:01:53.617 23761 23829 I DialerPhoneLookupInfoConsolidator: com.android.dialer.phonelookup.consolidator.PhoneLookupInfoConsolidator.getName:231 nameSource: CP2_DEFAULT_DIRECTORY
+01-26 15:01:53.617 23761 23829 I DialerPhoneLookupInfoConsolidator: com.android.dialer.phonelookup.consolidator.PhoneLookupInfoConsolidator.getGeolocation:421 nameSource: CP2_DEFAULT_DIRECTORY
+01-26 15:01:53.618  1111  1111 I MI-SF   : surfaceflinger setAffinity mode=0
+01-26 15:01:53.618  3175  3175 I QImsService: ImsCallSessionImplHandler : Message received: what = 3
+01-26 15:01:53.618  3175  3175 I QImsService: ImsSenderRxr : synchronizeMessage: callId: 1 callstate: 0 commandState: 6 mPhoneId: 0
+01-26 15:01:53.620  3175  3809 I QImsService: ImsRadioIndicationHidl : onCallStateChanged_1_7()
+01-26 15:01:53.620  3175  3809 I QImsService: ImsRadioIndicationHidl : onCallStateChanged_1_8()
+01-26 15:01:53.620  3175  3809 I QImsService: ImsRadioIndicationHidl : onCallStateChanged_1_9()
+01-26 15:01:53.620  3175  3809 I QImsService: Class : Num of SrvUpdates = 1
+01-26 15:01:53.620  3175  3809 I QImsService: Class :  networkMode = 20 status = 2 restrictCause = 0 registered = 0
+01-26 15:01:53.620  3175  3809 I QImsService: Class : RTT: copySrvStatusList rtt mode = 2
+01-26 15:01:53.620  3175  3809 I QImsService: Class : Num of SrvUpdates = 2
+01-26 15:01:53.620  3175  3809 I QImsService: Class : RTT: copySrvStatusList rtt mode = 0
+01-26 15:01:53.620  3175  3809 I QImsService: Class : RTT: copySrvStatusList rtt mode = 0
+01-26 15:01:53.620  3175  3809 I QImsService: Class : Call Details =  0 3 callSubState 0 videoPauseState2 mediaId17 Rtt mode 0 Local Ability isValid = true type = 0 status = 2 rttMode = 0 accTechStatus  mode = 20 Status = 2 restrictCause = 0 registered = 0 Peer Ability isValid = true type = 0 status = 2 rttMode = 0 accTechStatus  mode = 14 Status = 2 restrictCause = 0 registered = 0isValid = true type = 3 status = 2 rttMode = 0 accTechStatus  mode = 14 Status = 2 restrictCause = 0 registered = 0 Cause code 0 sipAlternateUri null, null isVosSupported false
+01-26 15:01:53.620  3175  3809 I QImsService: Class : Call fail cause= 1
+01-26 15:01:53.620  3175  3809 I QImsService: ImsSenderRxr : [UNSL]< UNSOL_RESPONSE_CALL_STATE_CHANGED  [id=1,END,toa=145,norm,mo,0,voc,noevp,,cli=1,,3Call Details = 0 3 callSubState 0 videoPauseState2 mediaId17 Rtt mode 0 Local Ability isValid = true type = 0 status = 2 rttMode = 0 accTechStatus  mode = 20 Status = 2 restrictCause = 0 registered = 0 Peer Ability isValid = true type = 0 status = 2 rttMode = 0 accTechStatus  mode = 14 Status = 2 restrictCause = 0 registered = 0isValid = true type = 3 status = 2 rttMode = 0 accTechStatus  mode = 14 Status = 2 restrictCause = 0 registered = 0 Cause code 0 sipAlternateUri null, null isVosSupported false,CallFailCause Code= 510,CallFailCause String= , isEncrypted=false, historyInfo=, Conf. Support=0, {MultiIdentity Line Info : msisdn =  , line type = 0 , line status = 0}, isTirOverwriteAllowed=false, isPreparatory=false, CRS data=CrsData crsType: 0 originalCallType: 10, Call progress Info = CallProgressInfo Type: -1 Reason code: 0 Reason Text: null, diversionInfo =, additional call info =MsimAdditionalCallInfo additional code : -1, audio quality =AudioQuality codec : 0 computed audio quality : -1, modemCallId = 0, isDcCall = false] [SUB0]
+01-26 15:01:53.620  3160  3560 D AudioController: setParameters with: vsid=297816064;call_state=1;call_type=UNKNOWN
+01-26 15:01:53.621 23761 23867 I DialerStatusBarNotifier: com.android.dialer.incall.statusbarnotification.ui.StatusBarNotifier.updateModelAndNotification:497 Received new model for Call: DialerCall_0 - time to retrieve: 35
+01-26 15:01:53.621 23761 23834 I DialerSingletonScopedExternalsLogging: com.google.android.dialershared.externals.logging.SingletonScopedExternalsLogging.recordCallMethodInvocation:75 event: POWER_MANAGER_IS_WAKE_LOCK_LEVEL_SUPPORTED, function parameters: [32], return value: true
+01-26 15:01:53.621 23761 23834 I DialerInCallProximityController: com.android.dialer.incall.proximitysensor.impl.incall.InCallProximityController.turnOffProximitySensor:128 releasing wake lock, with turning on the screen immediately false
+01-26 15:01:53.621 23761 23834 I DialerSingletonScopedExternalsLogging: com.google.android.dialershared.externals.logging.SingletonScopedExternalsLogging.recordCallMethodInvocation:75 event: IN_CALL_PROXIMITY_CONTROLLER_TURN_OFF_PROXIMITY_SENSOR, function parameters: [false], return value: <empty>
+01-26 15:01:53.622  3175  3809 I QImsService: ImsSenderRxr : InCall VoicePrivacy is disabled[SUB0]
+01-26 15:01:53.622  1837  7679 I PowerManagerServiceImpl: Release wakelock: PROXIMITY_SCREEN_OFF_WAKE_LOCK 'dialer:InCallProximitySensorWakeLock' DISABLED ACQ=-12s290ms (uid=10163 pid=23761 pkg=com.google.android.dialer)
+01-26 15:01:53.622  1089 15536 D AudioFlingerImpl: setGameParameters keyvalue: call_state=1;call_type=UNKNOWN;vsid=297816064
+01-26 15:01:53.622  1032  2565 D audio_hw_primary: adev_set_parameters: enter: call_state=1;call_type=UNKNOWN;vsid=297816064
+01-26 15:01:53.623 23761 23829 I DialerInCallLoggingImpl: com.android.dialer.incall.logging.impl.InCallLoggingImpl.addImpressionInternal:107 InCall-Impression: IN_CALL_PROXIMITY_SENSOR_TURNED_OFF, CallId: DialerCall_0
+01-26 15:01:53.623  1032  2565 D voice_extn: update_call_states is_call_active:1 in_call:1, mode:2
+01-26 15:01:53.623  1032  2565 D voice_extn: update_calls: enter:
+01-26 15:01:53.623  1032  2565 D voice_extn: update_calls: cur_state=1 new_state=1 vsid=10c01000
+01-26 15:01:53.623  1032  2565 D voice_extn: update_calls: cur_state=1 new_state=1 vsid=10dc1000
+01-26 15:01:53.623  1032  2565 D voice_extn: update_calls: cur_state=1 new_state=1 vsid=10c02000
+01-26 15:01:53.623  1032  2565 D voice_extn: update_calls: cur_state=1 new_state=1 vsid=10803000
+01-26 15:01:53.623  1032  2565 D voice_extn: update_calls: cur_state=1 new_state=1 vsid=10002000
+01-26 15:01:53.623  1032  2565 D voice_extn: update_calls: cur_state=2 new_state=1 vsid=11c05000
+01-26 15:01:53.623  1032  2565 D voice_extn: update_calls: ACTIVE/HOLD/LOCAL_HOLD -> INACTIVE vsid:11c05000
+01-26 15:01:53.623  1032  2565 D voice   : voice_stop_usecase: enter usecase:voicemmode1-call
+01-26 15:01:53.623  1032  2565 D voice   : voice_set_sidetone: disable, out_snd_device: 24
+01-26 15:01:53.623 23761 23834 I DialerAccelerometerTracker: com.android.dialer.incall.proximitysensor.impl.incall.AccelerometerTracker.disable:158 disable
+01-26 15:01:53.623  1047  1047 I sensors-hal: batch:242, android.sensor.proximity/84, period=200000000, max_latency=0
+01-26 15:01:53.623  1047  1047 I sensors-hal: set_config:63, sample_period_ns is adjusted to 0 based on min/max delay_ns
+01-26 15:01:53.623 23761 23867 I DialerStatusBarNotifier: com.android.dialer.incall.statusbarnotification.ui.StatusBarNotifier.applyCallStyle:703 Skipping 'CallStyle' application because no sealed call style params are present.
+01-26 15:01:53.623  1047  1047 I sensors-hal: batch:251, android.sensor.proximity/84, period=200000000, max_latency=0 request completed
+01-26 15:01:53.624 23761 23867 I DialerStatusBarNotificationController: com.android.dialer.incall.statusbarnotification.service.StatusBarNotificationController.onNotificationModelShown:177 Notification model shown: DEFAULT
+01-26 15:01:53.624 23761 23867 I DialerPrivate: com.android.dialer.incall.bubble.service.BubbleModelProducerModule.produceIsBubbleFeatureEnabledForCall:327 Not showing bubble in Android S+.
+01-26 15:01:53.624  1047  1047 I sensors-hal: batch:242, android.sensor.proximity/84, period=200000000, max_latency=0
+01-26 15:01:53.624  1047  1047 I sensors-hal: set_config:63, sample_period_ns is adjusted to 0 based on min/max delay_ns
+01-26 15:01:53.624  1047  1047 I sensors-hal: batch:251, android.sensor.proximity/84, period=200000000, max_latency=0 request completed
+01-26 15:01:53.625 23761 23829 I DialerStatusBarNotifier: com.android.dialer.incall.statusbarnotification.ui.StatusBarNotifier.startForegroundNotification:762 notification updated: Notification(channel=phone_ongoing_call shortcut=null contentView=null vibrate=null sound=null defaults=0x0 flags=0xa color=0xff5c3f41 category=call vis=PRIVATE publicVersion=Notification(channel=null shortcut=null contentView=null vibrate=null sound=null defaults=0x0 flags=0x0 color=0xff5c3f41 vis=PRIVATE))
+01-26 15:01:53.625  3175  3175 I QImsService: ImsServiceSubHandler : Message received: what = 1
+01-26 15:01:53.625  3175  3175 I QImsService: ImsServiceSub : [0] >handleCalls
+01-26 15:01:53.626  3175  3175 I QImsService: ImsServiceSub : [0] handleCalls: dc = id=1,END,toa=145,norm,mo,0,voc,noevp,,cli=1,,3Call Details = 0 3 callSubState 0 videoPauseState2 mediaId17 Rtt mode 0 Local Ability isValid = true type = 0 status = 2 rttMode = 0 accTechStatus  mode = 20 Status = 2 restrictCause = 0 registered = 0 Peer Ability isValid = true type = 0 status = 2 rttMode = 0 accTechStatus  mode = 14 Status = 2 restrictCause = 0 registered = 0isValid = true type = 3 status = 2 rttMode = 0 accTechStatus  mode = 14 Status = 2 restrictCause = 0 registered = 0 Cause code 0 sipAlternateUri null, null isVosSupported false,CallFailCause Code= 510,CallFailCause String= , isEncrypted=false, historyInfo=, Conf. Support=0, {MultiIdentity Line Info : msisdn =  , line type = 0 , line status = 0}, isTirOverwriteAllowed=false, isPreparatory=false, CRS data=CrsData crsType: 0 originalCallType: 10, Call progress Info = CallProgressInfo Type: -1 Reason code: 0 Reason Text: null, diversionInfo =, additional call info =MsimAdditionalCallInfo additional code : -1, audio quality =AudioQuality codec : 0 computed audio quality : -1, modemCallId = 0, isDcCall = false
+01-26 15:01:53.626  3175  3175 I QImsService: ImsCallSessionImpl : updateCall for id=1,END,toa=145,norm,mo,0,voc,noevp,,cli=1,,3Call Details = 0 3 callSubState 0 videoPauseState2 mediaId17 Rtt mode 0 Local Ability isValid = true type = 0 status = 2 rttMode = 0 accTechStatus  mode = 20 Status = 2 restrictCause = 0 registered = 0 Peer Ability isValid = true type = 0 status = 2 rttMode = 0 accTechStatus  mode = 14 Status = 2 restrictCause = 0 registered = 0isValid = true type = 3 status = 2 rttMode = 0 accTechStatus  mode = 14 Status = 2 restrictCause = 0 registered = 0 Cause code 0 sipAlternateUri null, null isVosSupported false,CallFailCause Code= 510,CallFailCause String= , isEncrypted=false, historyInfo=, Conf. Support=0, {MultiIdentity Line Info : msisdn =  , line type = 0 , line status = 0}, isTirOverwriteAllowed=false, isPreparatory=false, CRS data=CrsData crsType: 0 originalCallType: 10, Call progress Info = CallProgressInfo Type: -1 Reason code: 0 Reason Text: null, diversionInfo =, additional call info =MsimAdditionalCallInfo additional code : -1, audio quality =AudioQuality codec : 0 computed audio quality : -1, modemCallId = 0, isDcCall = false
+01-26 15:01:53.626  3175  3175 I QImsService: ImsCallSessionImpl : updateImsCallProfile :: Packing encryption=false in mCallProfile's extras.
+01-26 15:01:53.626  3175  3175 I QImsService: ImsCallSessionImpl : updateImsCallProfile :: VerstatInfo : canMarkUnwantedCall = false , verstatVerificationStatus = 0
+01-26 15:01:53.626 25260 26733 I ContactsProvider: Contacts query: CPID=23761, CallingPackage = com.google.android.dialer User=0
+01-26 15:01:53.627 23761 23832 I DialerStatusBarNotifier: com.android.dialer.incall.statusbarnotification.ui.StatusBarNotifier$1.onSuccess:253 Update finished successfully. updateInProgress set to false
+01-26 15:01:53.627  3175  3175 I QImsService: ImsCallSessionImpl : AudioQuality is 2
+01-26 15:01:53.627 25260 26733 I ContactsProvider: Contacts query: access CPID=23761, CallingPackage = com.google.android.dialer User=0
+01-26 15:01:53.627 23761 23832 I DialerStatusBarNotifier: com.android.dialer.incall.statusbarnotification.ui.StatusBarNotifier.onCallGraphUpdated:225 updateInProgress: false
+01-26 15:01:53.627  3175  3175 I QImsService: ImsCallModification : update dc=id=1,END,toa=145,norm,mo,0,voc,noevp,,cli=1,,3Call Details = 0 3 callSubState 0 videoPauseState2 mediaId17 Rtt mode 0 Local Ability isValid = true type = 0 status = 2 rttMode = 0 accTechStatus  mode = 20 Status = 2 restrictCause = 0 registered = 0 Peer Ability isValid = true type = 0 status = 2 rttMode = 0 accTechStatus  mode = 14 Status = 2 restrictCause = 0 registered = 0isValid = true type = 3 status = 2 rttMode = 0 accTechStatus  mode = 14 Status = 2 restrictCause = 0 registered = 0 Cause code 0 sipAlternateUri null, null isVosSupported false,CallFailCause Code= 510,CallFailCause String= , isEncrypted=false, historyInfo=, Conf. Support=0, {MultiIdentity Line Info : msisdn =  , line type = 0 , line status = 0}, isTirOverwriteAllowed=false, isPreparatory=false, CRS data=CrsData crsType: 0 originalCallType: 10, Call progress Info = CallProgressInfo Type: -1 Reason code: 0 Reason Text: null, diversionInfo =, additional call info =MsimAdditionalCallInfo additional code : -1, audio quality =AudioQuality codec : 0 computed audio quality : -1, modemCallId = 0, isDcCall = false
+01-26 15:01:53.627  3175  3175 I QImsService: ImsCallModification : videocall: update: Not a videocall CASE
+01-26 15:01:53.627  3175  3175 I QImsService: ImsCallModification : clearPendingVTMultiTask imsconn=org.codeaurora.ims.ImsCallModification@6deb4ef
+01-26 15:01:53.628 23761 23832 I DialerStatusBarNotifier: com.android.dialer.incall.statusbarnotification.ui.StatusBarNotifier.getModel:540 PrimaryCallGraph present: true; model already present: true
+01-26 15:01:53.628  3175  3175 I QImsService: ImsCallSessionImpl : Sip callFailCause:ImsReasonInfo :: {510 : CODE_USER_TERMINATED_BY_REMOTE, 0, }
+01-26 15:01:53.628  3175  3175 I QImsService: ImsCallSessionCallbackHandler : callSessionTerminated :: reason=ImsReasonInfo :: {501 : CODE_USER_TERMINATED, 0, }
+01-26 15:01:53.628 25260 26733 I ContactsProvider: querylocal match: 3000
+01-26 15:01:53.628  1837  4140 I Telecom : InCallController: Sending updateCall [Call id=TC@229, state=DISCONNECTING, tpac=ComponentInfo{com.android.phone/com.android.services.telephony.TelephonyConnectionService}, 1, UserHandle{0}, cmgr=ComponentInfo{com.android.phone/com.android.services.telephony.TelephonyConnectionService}, 1, UserHandle{0}, handle=tel:*************, vidst=A, childs(0), has_parent(false), cap=[ sup_hld mut VTrrx VTrtx VTrbi], prop=[ HD]], voip=false: CSW.rE(cap)@His
+01-26 15:01:53.628  3175  3175 D VideoCall_ImsVideoCallProviderImpl: (1) onDisconnected session callid= 1 mediaId=17 mState= 8 mDc=id=1,ALERTING,toa=145,norm,mo,0,voc,noevp,,cli=1,,3Call Details = 0 3 callSubState 0 videoPauseState2 mediaId17 Rtt mode 0 Local Ability isValid = true type = 0 status = 2 rttMode = 0 accTechStatus  mode = 20 Status = 2 restrictCause = 0 registered = 0 Peer Ability isValid = true type = 0 status = 2 rttMode = 0 accTechStatus  mode = 14 Status = 2 restrictCause = 0 registered = 0isValid = true type = 3 status = 2 rttMode = 0 accTechStatus  mode = 14 Status = 2 restrictCause = 0 registered = 0 Cause code 0 sipAlternateUri null, null isVosSupported false,CallFailCause Code= 0,CallFailCause String= null, isEncrypted=false, historyInfo=, Conf. Support=0, {MultiIdentity Line Info : msisdn =  , line type = 0 , line status = 0}, isTirOverwriteAllowed=false, isPreparatory=false, CRS data=CrsData crsType: 0 originalCallType: 10, Call progress Info = CallProgressInfo Type: -1 Reason code: 0 Reason Text: null, diversionInfo =, additional call info =MsimAdditionalCallInfo additional code : -1, audio quality =AudioQuality codec : 0 computed audio quality : -1, modemCallId = 0, isDcCall = false mCallProfile={ serviceType=1, callType=2, restrictCause=0, mediaProfile={ audioQuality=0, audioDirection=3, audioCodecAttribute=null, videoQuality=0, videoDirection=-1, rttMode=0, hasRttAudioSpeech=false }, emergencyServiceCategories=0, emergencyUrns=[], emergencyCallRouting=0, emergencyCallTesting=false, hasKnownUserIntentEmergency=false, mRestrictCause=0, mCallerNumberVerstat= 0, mAcceptedRtpHeaderExtensions= [] } mLocalCallProfile={ serviceType=1, callType=2, restrictCause=0, mediaProfile={ audioQuality=2, audioDirection=3, audioCodecAttribute=null, videoQuality=0, videoDirection=-1, rttMode=0, hasRttAudioSpeech=false }, emergencyServiceCategories=0, emergencyUrns=[], emergencyCallRouting=0, emergencyCallTesting=false, hasKnownUserIntentEmergency=false, mRestrictCause=0, mCallerNumberVerstat= 0, mAcceptedRtpHeaderExtensions= {} } mRemoteCallProfile={ serviceType=1, callType=3, restrictCause=0, mediaProfile={ audioQuality=0, audioDirection=3, audioCodecAttribute=null, videoQuality=0, videoDirection=-1, rttMode=0, hasRttAudioSpeech=false }, emergencyServiceCategories=0, emergencyUrns=[], emergencyCallRouting=0, emergencyCallTesting=false, hasKnownUserIntentEmergency=false, mRestrictCause=0, mCallerNumberVerstat= 0, mAcceptedRtpHeaderExtensions= {} }
+01-26 15:01:53.628  3175  3175 I QImsService: ImsSenderRxr : synchronizeMessage: callId: 1 callstate: 6 commandState: 0 mPhoneId: 0
+01-26 15:01:53.629  1837  4140 I Telecom : InCallController: Components updated: [ComponentInfo{android/com.android.server.companion.datatransfer.contextsync.CallMetadataSyncInCallService}, ComponentInfo{com.google.android.dialer/com.android.incallui.InCallServiceImpl}, ComponentInfo{com.google.android.gms/com.google.android.gms.bankscamwarning.services.BankScamCallDetectionService}]: CSW.rE(cap)@His
+01-26 15:01:53.629  1837  7679 I SensorService: 	>>> actuating h/w activate handle=0xb enabled=0
+01-26 15:01:53.630  3175  3175 I QImsService: ImsCallSessionImpl : updateLocalDc is true
+01-26 15:01:53.630  3175  3175 I QImsService: ImsServiceClassTracker : handleCalls: removing dropped/ended call id:1
+01-26 15:01:53.630  3175  3175 D VideoCall_MediaController: onSessionRemoved callSession= callid= 1 mediaId=17 mState= 8 mDc=id=1,END,toa=145,norm,mo,0,voc,noevp,,cli=1,,3Call Details = 0 3 callSubState 0 videoPauseState2 mediaId17 Rtt mode 0 Local Ability isValid = true type = 0 status = 2 rttMode = 0 accTechStatus  mode = 20 Status = 2 restrictCause = 0 registered = 0 Peer Ability isValid = true type = 0 status = 2 rttMode = 0 accTechStatus  mode = 14 Status = 2 restrictCause = 0 registered = 0isValid = true type = 3 status = 2 rttMode = 0 accTechStatus  mode = 14 Status = 2 restrictCause = 0 registered = 0 Cause code 0 sipAlternateUri null, null isVosSupported false,CallFailCause Code= 510,CallFailCause String= , isEncrypted=false, historyInfo=, Conf. Support=0, {MultiIdentity Line Info : msisdn =  , line type = 0 , line status = 0}, isTirOverwriteAllowed=false, isPreparatory=false, CRS data=CrsData crsType: 0 originalCallType: 10, Call progress Info = CallProgressInfo Type: -1 Reason code: 0 Reason Text: null, diversionInfo =, additional call info =MsimAdditionalCallInfo additional code : -1, audio quality =AudioQuality codec : 0 computed audio quality : -1, modemCallId = 0, isDcCall = false mCallProfile={ serviceType=1, callType=2, restrictCause=0, mediaProfile={ audioQuality=0, audioDirection=3, audioCodecAttribute=null, videoQuality=0, videoDirection=-1, rttMode=0, hasRttAudioSpeech=false }, emergencyServiceCategories=0, emergencyUrns=[], emergencyCallRouting=0, emergencyCallTesting=false, hasKnownUserIntentEmergency=false, mRestrictCause=0, mCallerNumberVerstat= 0, mAcceptedRtpHeaderExtensions= [] } mLocalCallProfile={ serviceType=1, callType=2, restrictCause=0, mediaProfile={ audioQuality=2, audioDirection=3, audioCodecAttribute=null, videoQuality=0, videoDirection=-1, rttMode=0, hasRttAudioSpeech=false }, emergencyServiceCategories=0, emergencyUrns=[], emergencyCallRouting=0, emergencyCallTesting=false, hasKnownUserIntentEmergency=false, mRestrictCause=0, mCallerNumberVerstat= 0, mAcceptedRtpHeaderExtensions= {} } mRemoteCallProfile={ serviceType=1, callType=3, restrictCause=0, mediaProfile={ audioQuality=0, audioDirection=3, audioCodecAttribute=null, videoQuality=0, videoDirection=-1, rttMode=0, hasRttAudioSpeech=false }, emergencyServiceCategories=0, emergencyUrns=[], emergencyCallRouting=0, emergencyCallTesting=false, hasKnownUserIntentEmergency=false, mRestrictCause=0, mCallerNumberVerstat= 0, mAcceptedRtpHeaderExtensions= {} } no:of call sessions = 1
+01-26 15:01:53.630 23761 23761 I DialerTelecomCallbacksAdapter: com.android.dialer.incall.core.call.TelecomCallbacksAdapter.onDetailsChanged:171 onDetailsChanged [callId: DialerCall_0]
+01-26 15:01:53.630 25260 26733 I ContactsProvider: return querylocal
+01-26 15:01:53.630 25260 26733 I ContactsProvider: query return 4 queryDirectoryIfNecessary 
+01-26 15:01:53.630 25260 26733 I ContactsProvider: query return 5 finally 
+01-26 15:01:53.631 23761 23761 I DialerTelecomEventUiThreadBlockedTimer: com.android.incallui.TelecomEventUiThreadBlockedTimer.onEvent:59 InCallService.uiThreadBlockedByTelecomEvent blocked UI thread for 0.63 ms
+01-26 15:01:53.631 23761 23761 I DialerTelecomEventUiThreadBlockedTimer: com.android.incallui.TelecomEventUiThreadBlockedTimer.onEvent:59 InCallService.uiThreadBlockedByTelecomEvent.onDetailsChanged blocked UI thread for 0.96 ms
+01-26 15:01:53.631  1047  1047 I sensors-hal: activate:209, android.sensor.accelerometer/11 en=0
+01-26 15:01:53.632 23761 23867 I DialerCallStatusTextGenerator: com.android.dialer.incall.statusbarnotification.basiccontent.CallStatusTextGenerator.getCallStatusTextFromResources:169 Notification call status text: Ongoing call
+01-26 15:01:53.632 23761 23867 I DialerCallScopesImpl: com.google.android.dialershared.incall.core.callscope.callscopes.impl.CallScopesImpl.getAudioAvailableCallScope:213 enter
+01-26 15:01:53.632 23761 23867 I DialerCallScopesImpl: com.google.android.dialershared.incall.core.callscope.callscopes.impl.CallScopesImpl.getAudioAvailableCallScope:220 found 1 call scopes
+01-26 15:01:53.632 23761 23832 I DialerPatrickCp2Storage: com.android.dialer.patrick.impl.storage.PatrickCp2Storage.fetchPatrickIdForContact:91 No Calling Card Data entry found for the provided contact id: 9276
+01-26 15:01:53.633 23761 23867 I DialerCallScopesImpl: com.google.android.dialershared.incall.core.callscope.callscopes.impl.CallScopesImpl.getAudioAvailableCallScope:252 getAudioAvailableCallScope returning empty optional
+01-26 15:01:53.633 23761 23867 I DialerAudioAvailableCallAttributesUpdatePropagator: com.android.dialer.audio.impl.tidepods.AudioAvailableCallAttributesUpdatePropagator.updateModelAndPropagate:118 no active call scope present
+01-26 15:01:53.633 23761 23832 I DialerAudioAvailableCallAttributesUpdatePropagator: com.android.dialer.audio.impl.tidepods.AudioAvailableCallAttributesUpdatePropagator.updateModelAndPropagate:141 no new model to propagate
+01-26 15:01:53.633 23761 23832 I DialerCallStatusTextGenerator: com.android.dialer.incall.statusbarnotification.basiccontent.CallStatusTextGenerator.getCallStatusTextFromResources:169 Notification call status text: Ongoing call
+01-26 15:01:53.634 23761 23829 I DialerCarInCallUpdateListener: com.android.dialer.androidauto.impl.incall.listener.CarInCallUpdateListener.onCallGraphUpdated:22 Emitting to CarInCallUpdate flow, result = true
+01-26 15:01:53.635 23761 23829 I DialerStatusBarNotifier: com.android.dialer.incall.statusbarnotification.ui.StatusBarNotifier.onCallGraphUpdated:225 updateInProgress: true
+01-26 15:01:53.635 23761 23829 I DialerStatusBarNotifier: com.android.dialer.incall.statusbarnotification.ui.StatusBarNotifier.onCallGraphUpdated:229 Setting updatedQueued to true
+01-26 15:01:53.635 23761 23867 I DialerStatusBarNotifier: com.android.dialer.incall.statusbarnotification.ui.StatusBarNotifier.updateModelAndNotification:497 Received new model for Call: DialerCall_0 - time to retrieve: 8
+01-26 15:01:53.635 23761 23867 I DialerStatusBarNotifier: com.android.dialer.incall.statusbarnotification.ui.StatusBarNotifier.updateModelAndNotification:507 model unchanged, so no updates for now
+01-26 15:01:53.635 23761 23867 I DialerStatusBarNotifier: com.android.dialer.incall.statusbarnotification.ui.StatusBarNotifier$1.onSuccess:253 Update finished successfully. updateInProgress set to false
+01-26 15:01:53.635 23761 23867 I DialerStatusBarNotifier: com.android.dialer.incall.statusbarnotification.ui.StatusBarNotifier.onCallGraphUpdated:225 updateInProgress: false
+01-26 15:01:53.635 23761 23867 I DialerStatusBarNotifier: com.android.dialer.incall.statusbarnotification.ui.StatusBarNotifier.getModel:540 PrimaryCallGraph present: true; model already present: true
+01-26 15:01:53.636  1047  1047 I sensors-hal: activate:220, android.sensor.accelerometer/11 en=0 completed
+01-26 15:01:53.636  3209  3209 I ImsCall : callSessionTerminated :: session=[ImsCallSession objId:100908095 callId:1] reasonInfo=ImsReasonInfo :: {501 : CODE_USER_TERMINATED, 0, } ImsCall=[ImsCall objId:179079436 onHold:N mute:N mCallProfile:{ serviceType=1, callType=2, restrictCause=0, mediaProfile={ audioQuality=0, audioDirection=3, audioCodecAttribute=null, videoQuality=0, videoDirection=-1, rttMode=0, hasRttAudioSpeech=false }, emergencyServiceCategories=0, emergencyUrns=[], emergencyCallRouting=0, emergencyCallTesting=false, hasKnownUserIntentEmergency=false, mRestrictCause=0, mCallerNumberVerstat= 0, mAcceptedRtpHeaderExtensions= [] } networkType:13 updateRequest:NONE merging:N merge action pending:N merged:N multiParty:N confHost:N buried term:N isVideo: N wasVideo: N isWifi: N session:[ImsCallSession objId:100908095 callId:1] transientSession:null]
+01-26 15:01:53.637 23761 23834 I DialerAccelerometerTracker: com.android.dialer.incall.proximitysensor.impl.incall.AccelerometerTracker.disable:167 resetting orientation
+01-26 15:01:53.638  3209  3209 I ImsCall : processCallTerminated :: reason=ImsReasonInfo :: {501 : CODE_USER_TERMINATED, 0, } userInitiated = true ImsCall=[ImsCall objId:179079436 onHold:N mute:N mCallProfile:{ serviceType=1, callType=2, restrictCause=0, mediaProfile={ audioQuality=0, audioDirection=3, audioCodecAttribute=null, videoQuality=0, videoDirection=-1, rttMode=0, hasRttAudioSpeech=false }, emergencyServiceCategories=0, emergencyUrns=[], emergencyCallRouting=0, emergencyCallTesting=false, hasKnownUserIntentEmergency=false, mRestrictCause=0, mCallerNumberVerstat= 0, mAcceptedRtpHeaderExtensions= [] } networkType:13 updateRequest:NONE merging:N merge action pending:N merged:N multiParty:N confHost:N buried term:N isVideo: N wasVideo: N isWifi: N session:[ImsCallSession objId:100908095 callId:1] transientSession:null]
+01-26 15:01:53.639 23761 23867 I DialerPhoneLookupInfoConsolidator: com.android.dialer.phonelookup.consolidator.PhoneLookupInfoConsolidator.getGeolocation:421 nameSource: CP2_DEFAULT_DIRECTORY
+01-26 15:01:53.640 23761 23867 I DialerCallRecorder: com.android.dialer.callrecording.impl.service.CallRecorder.isStartingOrRecording:576 recording state: IDLE
+01-26 15:01:53.641 23761 23834 I DialerCallStatusTextGenerator: com.android.dialer.incall.statusbarnotification.basiccontent.CallStatusTextGenerator.getCallStatusTextFromResources:169 Notification call status text: Ongoing call
+01-26 15:01:53.641 23761 23917 V ClearcutMetricXmitter: Transmission is done.
+01-26 15:01:53.641 23761 23829 I DialerPrivate: com.android.dialer.incall.bubble.service.BubbleModelProducerModule.produceIsBubbleFeatureEnabledForCall:327 Not showing bubble in Android S+.
+01-26 15:01:53.642 23761 23761 I DialerVoiceFragmentPeer: com.android.dialer.incall.voice.ui.VoiceFragmentPeer.updateAndShowButtonRow:1462 enter
+01-26 15:01:53.642 23761 23761 I DialerVoiceButtonRenderObserver: com.android.dialer.incall.voice.ui.VoiceButtonRenderObserver.emitCuiEventOnButtonUpdate:48 enter
+01-26 15:01:53.642 23761 24004 V ClearcutMetricXmitter: Transmission is done.
+01-26 15:01:53.642 23761 23832 I DialerPhoneLookupInfoConsolidator: com.android.dialer.phonelookup.consolidator.PhoneLookupInfoConsolidator.getName:231 nameSource: CP2_DEFAULT_DIRECTORY
+01-26 15:01:53.642 23761 23832 I DialerInCallLoggingImpl: com.android.dialer.incall.logging.impl.InCallLoggingImpl.addImpressionInternal:107 InCall-Impression: REGULAR_SIZE_BUTTON_ROW, CallId: DialerCall_0
+01-26 15:01:53.643 23761 23761 I DialerVoiceFragmentPeer: com.android.dialer.incall.voice.ui.VoiceFragmentPeer.updateMultiBindingBottomSheetFragment:1747 voiceScreenBottomSheet.item != MULTIBINDING_PROVIDED_FRAGMENT [CONTEXT ratelimit_period="10 SECONDS" skipped=3 ]
+01-26 15:01:53.643 23761 23761 I DialerVoiceFragmentPeer: com.android.dialer.incall.voice.ui.VoiceFragmentPeer.updateChipsInRecyclerView:1174 no chips available.
+01-26 15:01:53.643 23761 23761 I DialerInternalSemanticEventLogger: com.android.dialer.cui.impl.InternalSemanticEventLogger.handleEvent:145 CUI event: BOUNCE_VOICE_FRAGMENT_DATA_LOADED; uniqueCallId: 943df53b-afab-4f72-bafd-dfe11585394b
+01-26 15:01:53.644 23761 23833 I DialerInCallLoggingImpl: com.android.dialer.incall.logging.impl.InCallLoggingImpl.addImpressionInternal:98 InCall-Impression: CUI_INFRA_CUI_EVENT_LOGGED, CallId: DialerCall_0, semantic event ID: null, CUI event ID: 106, CUI error ID: null
+01-26 15:01:53.645 23761 23866 I DialerCallStatusTextGenerator: com.android.dialer.incall.statusbarnotification.basiccontent.CallStatusTextGenerator.getCallStatusTextFromResources:169 Notification call status text: Ongoing call
+01-26 15:01:53.645 25260 26733 I ContactsProvider: Contacts query: CPID=23761, CallingPackage = com.google.android.dialer User=0
+01-26 15:01:53.646 25260 26733 I ContactsProvider: Contacts query: access CPID=23761, CallingPackage = com.google.android.dialer User=0
+01-26 15:01:53.646 25260 26733 I ContactsProvider: querylocal match: 3000
+01-26 15:01:53.647  5722 24414 I AudioManager: In isBluetoothScoOn() calling application: com.huaqin.sarcontroller
+01-26 15:01:53.647  1837  4140 D AS.BtHelper: isBluetoothScoOn() mBluetoothHeadset is null: true
+01-26 15:01:53.648  1837  4140 V AS.AudioDeviceBroker: isBluetoothScoOn return false when sco/ble device is not connect.
+01-26 15:01:53.648  5722 24414 I AudioManager: In isSpeakerphoneOn() calling application: com.huaqin.sarcontroller
+01-26 15:01:53.648 25260 26733 I ContactsProvider: return querylocal
+01-26 15:01:53.648 25260 26733 I ContactsProvider: query return 4 queryDirectoryIfNecessary 
+01-26 15:01:53.648 25260 26733 I ContactsProvider: query return 5 finally 
+01-26 15:01:53.648  1837  1940 D AS.BtHelper: isBluetoothScoOn() mBluetoothHeadset is null: true
+01-26 15:01:53.648  1837  1940 V AS.AudioDeviceBroker: requestedCommunicationDevice: null mode owner pid: 1837 crc: null
+01-26 15:01:53.650 23761 23834 I DialerPatrickCp2Storage: com.android.dialer.patrick.impl.storage.PatrickCp2Storage.fetchPatrickIdForContact:91 No Calling Card Data entry found for the provided contact id: 9276
+01-26 15:01:53.651 23761 23866 I DialerStatusBarNotifier: com.android.dialer.incall.statusbarnotification.ui.StatusBarNotifier.updateModelAndNotification:497 Received new model for Call: DialerCall_0 - time to retrieve: 15
+01-26 15:01:53.651 23761 23866 I DialerStatusBarNotifier: com.android.dialer.incall.statusbarnotification.ui.StatusBarNotifier.updateModelAndNotification:507 model unchanged, so no updates for now
+01-26 15:01:53.651 23761 23867 I DialerStatusBarNotifier: com.android.dialer.incall.statusbarnotification.ui.StatusBarNotifier$1.onSuccess:253 Update finished successfully. updateInProgress set to false
+01-26 15:01:53.654 23761 23829 I DialerSingletonScopedExternalsLogging: com.google.android.dialershared.externals.logging.SingletonScopedExternalsLogging.recordCallMethodInvocation:75 event: POWER_MANAGER_IS_WAKE_LOCK_LEVEL_SUPPORTED, function parameters: [32], return value: true
+01-26 15:01:53.655 23761 23829 I DialerAccelerometerTracker: com.android.dialer.incall.proximitysensor.impl.incall.AccelerometerTracker.disable:158 disable
+01-26 15:01:53.655 23761 23829 I DialerAccelerometerTracker: com.android.dialer.incall.proximitysensor.impl.incall.AccelerometerTracker.disable:167 resetting orientation
+01-26 15:01:53.656 23761 23833 I DialerSingletonScopedExternalsLogging: com.google.android.dialershared.externals.logging.SingletonScopedExternalsLogging.recordCallMethodInvocation:75 event: POWER_MANAGER_IS_WAKE_LOCK_LEVEL_SUPPORTED, function parameters: [32], return value: true
+01-26 15:01:53.656 23761 23833 I DialerAccelerometerTracker: com.android.dialer.incall.proximitysensor.impl.incall.AccelerometerTracker.disable:158 disable
+01-26 15:01:53.656 23761 23833 I DialerAccelerometerTracker: com.android.dialer.incall.proximitysensor.impl.incall.AccelerometerTracker.disable:167 resetting orientation
+01-26 15:01:53.659  3209  3209 I Telephony: : onDisconnect: callId=TC@229_1, cause=LOCAL
+01-26 15:01:53.660  3175  3175 I QImsService: ImsCallSessionImpl : Close!
+01-26 15:01:53.660  3175  3175 I QImsService: ImsCallSessionImplHandler : Message received: what = 11
+01-26 15:01:53.660  3175  3175 I QImsService: ImsCallSessionImpl : doClose!
+01-26 15:01:53.660  3175  3175 I QImsService: ImsCallSessionCallbackHandler : dispose
+01-26 15:01:53.661  3209  3209 I ImsCall : getConferenceParticipants ImsCall=[ImsCall objId:179079436 onHold:N mute:N updateRequest:NONE merging:N merge action pending:N merged:N multiParty:N confHost:N buried term:N isVideo: N wasVideo: N isWifi: N session:null transientSession:null]
+01-26 15:01:53.664  3214  3621 D NetworkController.MobileSignalController(1): update5GConnectState: true
+01-26 15:01:53.664  3214  3621 D NetworkController.MobileSignalController(1): ss use qcom5g level 5
+01-26 15:01:53.665  3214  3621 D NetworkController.MobileSignalController(1): Show 5G icon, SA
+01-26 15:01:53.665  3214  3621 D NetworkController.MobileSignalController(1): notifyListeners: mFeatureRelayData=false
+01-26 15:01:53.665  3209  3209 I ImsExternalCallTracker: onPhoneStateChanged : hasActiveCalls = false
+01-26 15:01:53.665  3209  3209 D ImsExternalCallTracker: refreshCallPullState
+01-26 15:01:53.666  3209  3209 D WifiCallHelper: [0] onPreciseCallStateChanged call state : 0
+01-26 15:01:53.666  3209  3824 D SignalStrengthMonitor[0]: isLastDuringCall = true, isCurrentDuringCall = false
+01-26 15:01:53.670  1837  1940 I Telecom : InCallController: Sending updateCall [Call id=TC@229, state=DISCONNECTING, tpac=ComponentInfo{com.android.phone/com.android.services.telephony.TelephonyConnectionService}, 1, UserHandle{0}, cmgr=ComponentInfo{com.android.phone/com.android.services.telephony.TelephonyConnectionService}, 1, UserHandle{0}, handle=tel:*************, vidst=A, childs(0), has_parent(false), cap=[ sup_hld mut VTrrx VTrtx VTrbi], prop=[ HD]], voip=false: CSW.pE(cap)@Hiw
+01-26 15:01:53.670  3209  3830 D FiveGPowerController: networkType=20, subId=1, isNrSaNetworkType=true
+01-26 15:01:53.670  3209  3830 D FiveGPowerController: isNrSaNetworkType = true, disconnectCause = 3
+01-26 15:01:53.671  1837  1940 I Telecom : InCallController: Components updated: [ComponentInfo{android/com.android.server.companion.datatransfer.contextsync.CallMetadataSyncInCallService}, ComponentInfo{com.google.android.dialer/com.android.incallui.InCallServiceImpl}, ComponentInfo{com.google.android.gms/com.google.android.gms.bankscamwarning.services.BankScamCallDetectionService}]: CSW.pE(cap)@Hiw
+01-26 15:01:53.671 23761 23761 I DialerTelecomCallbacksAdapter: com.android.dialer.incall.core.call.TelecomCallbacksAdapter.onDetailsChanged:171 onDetailsChanged [callId: DialerCall_0]
+01-26 15:01:53.671  3209  3209 V Telephony: GsmConnection: Update state from DISCONNECTING to DISCONNECTED for TC@229_1
+01-26 15:01:53.672 23761 23761 I DialerTelecomEventUiThreadBlockedTimer: com.android.incallui.TelecomEventUiThreadBlockedTimer.onEvent:59 InCallService.uiThreadBlockedByTelecomEvent blocked UI thread for 0.52 ms
+01-26 15:01:53.672 23761 23761 I DialerTelecomEventUiThreadBlockedTimer: com.android.incallui.TelecomEventUiThreadBlockedTimer.onEvent:59 InCallService.uiThreadBlockedByTelecomEvent.onDetailsChanged blocked UI thread for 0.70 ms
+01-26 15:01:53.672 23761 23867 I DialerCallScopesImpl: com.google.android.dialershared.incall.core.callscope.callscopes.impl.CallScopesImpl.getAudioAvailableCallScope:213 enter
+01-26 15:01:53.672 23761 23867 I DialerCallScopesImpl: com.google.android.dialershared.incall.core.callscope.callscopes.impl.CallScopesImpl.getAudioAvailableCallScope:220 found 1 call scopes
+01-26 15:01:53.672 23761 23867 I DialerCallScopesImpl: com.google.android.dialershared.incall.core.callscope.callscopes.impl.CallScopesImpl.getAudioAvailableCallScope:252 getAudioAvailableCallScope returning empty optional
+01-26 15:01:53.673  3209  3209 V Telephony: onStateChanged, state: DISCONNECTED
+01-26 15:01:53.673 23761 23867 I DialerAudioAvailableCallAttributesUpdatePropagator: com.android.dialer.audio.impl.tidepods.AudioAvailableCallAttributesUpdatePropagator.updateModelAndPropagate:118 no active call scope present
+01-26 15:01:53.673 23761 23867 I DialerAudioAvailableCallAttributesUpdatePropagator: com.android.dialer.audio.impl.tidepods.AudioAvailableCallAttributesUpdatePropagator.updateModelAndPropagate:141 no new model to propagate
+01-26 15:01:53.674  1837  7679 I Telecom : InCallController: Sending updateCall [Call id=TC@229, state=DISCONNECTING, tpac=ComponentInfo{com.android.phone/com.android.services.telephony.TelephonyConnectionService}, 1, UserHandle{0}, cmgr=ComponentInfo{com.android.phone/com.android.services.telephony.TelephonyConnectionService}, 1, UserHandle{0}, handle=tel:*************, vidst=A, childs(0), has_parent(false), cap=[ sup_hld mut VTrrx VTrtx VTrbi], prop=[ HD]], voip=false: CSW.sSH(cap)@Hi0
+01-26 15:01:53.674 23761 23866 I DialerCarInCallUpdateListener: com.android.dialer.androidauto.impl.incall.listener.CarInCallUpdateListener.onCallGraphUpdated:22 Emitting to CarInCallUpdate flow, result = true
+01-26 15:01:53.674  3209  3209 V Telephony: : onDisconnected: [****]
+01-26 15:01:53.675  3209  3209 V Telephony: ImsConferenceController: recalculateConferenceable : 1
+01-26 15:01:53.675 23761 23866 I DialerStatusBarNotifier: com.android.dialer.incall.statusbarnotification.ui.StatusBarNotifier.onCallGraphUpdated:225 updateInProgress: false
+01-26 15:01:53.675 23761 23866 I DialerStatusBarNotifier: com.android.dialer.incall.statusbarnotification.ui.StatusBarNotifier.getModel:540 PrimaryCallGraph present: true; model already present: true
+01-26 15:01:53.675  3209  3209 V Telephony: conferenceableSet size: 0
+01-26 15:01:53.675  3209  3209 V Telephony: recalculateConference
+01-26 15:01:53.675  3209  3209 V Telephony: : onStateChanged: [****]
+01-26 15:01:53.675  3209  3209 V Telephony: ImsConferenceController: recalculateConferenceable : 1
+01-26 15:01:53.675  1837  7679 I Telecom : InCallController: Components updated: [ComponentInfo{android/com.android.server.companion.datatransfer.contextsync.CallMetadataSyncInCallService}, ComponentInfo{com.google.android.dialer/com.android.incallui.InCallServiceImpl}, ComponentInfo{com.google.android.gms/com.google.android.gms.bankscamwarning.services.BankScamCallDetectionService}]: CSW.sSH(cap)@Hi0
+01-26 15:01:53.675  3209  3209 V Telephony: conferenceableSet size: 0
+01-26 15:01:53.675  3209  3209 V Telephony: recalculateConference
+01-26 15:01:53.675  3209  3209 V Telephony: close
+01-26 15:01:53.675  3209  3209 I Telephony: GsmConnection: clearOriginalConnection; clearing=[ImsPhoneConnection objId: 88457310 telecomCallID: TC@229_1 address: [****] isAdhocConf: N ImsCall: null]
+01-26 15:01:53.676  3209  3209 D Telephony: buildConnectionCapabilities: isHoldable = true State = 6 capabilities = 0
+01-26 15:01:53.676  3209  3209 W Telephony: getCarrierConfig: phone is null. Returning CarrierConfigManager.getDefaultConfig()
+01-26 15:01:53.676  3209  3209 D Telephony: topHoldableCount = 0
+01-26 15:01:53.677  3209  3209 V Telephony: ImsConferenceController: recalculateConferenceable : 0
+01-26 15:01:53.677  1837  1940 I Telecom : CallsManager: markCallAsDisconnected: call=[Call id=TC@229, state=DISCONNECTING, tpac=ComponentInfo{com.android.phone/com.android.services.telephony.TelephonyConnectionService}, 1, UserHandle{0}, cmgr=ComponentInfo{com.android.phone/com.android.services.telephony.TelephonyConnectionService}, 1, UserHandle{0}, handle=tel:*************, vidst=A, childs(0), has_parent(false), cap=[ sup_hld mut VTrrx VTrtx VTrbi], prop=[ HD]], voip=false; disconnectCause=DisconnectCause [ Code: (LOCAL) Label: () Description: () Reason: (LOCAL) Tone: (27)  TelephonyCause: 3/-1 ImsReasonInfo: ImsReasonInfo :: {501 : CODE_USER_TERMINATED, 0, }]: CSW.sDc(cap)@Hi4
+01-26 15:01:53.677  3209  3209 V Telephony: conferenceableSet size: 0
+01-26 15:01:53.677  3209  3209 D Telephony: buildConnectionCapabilities: isHoldable = true State = 6 capabilities = 0
+01-26 15:01:53.677  3209  3209 W Telephony: getCarrierConfig: phone is null. Returning CarrierConfigManager.getDefaultConfig()
+01-26 15:01:53.677  3209  3209 W Telephony: getCarrierConfig: phone is null. Returning CarrierConfigManager.getDefaultConfig()
+01-26 15:01:53.677  3209  3209 D Telephony: buildConnectionCapabilities: isHoldable = true State = 6 capabilities = 0
+01-26 15:01:53.677  3209  3209 W Telephony: getCarrierConfig: phone is null. Returning CarrierConfigManager.getDefaultConfig()
+01-26 15:01:53.677  3209  3209 W Telephony: getCarrierConfig: phone is null. Returning CarrierConfigManager.getDefaultConfig()
+01-26 15:01:53.677  3209  3209 I Telephony: GsmConnection: refreshCodec: codec changed; old=2, new=0
+01-26 15:01:53.677  3209  3209 I Telephony: refreshCodec: Codec:0, Bitrate:0.0, Bandwidth:0.0
+01-26 15:01:53.678 23761 23832 I DialerCallRecorder: com.android.dialer.callrecording.impl.service.CallRecorder.isStartingOrRecording:576 recording state: IDLE
+01-26 15:01:53.679 23761 23867 I DialerPhoneLookupInfoConsolidator: com.android.dialer.phonelookup.consolidator.PhoneLookupInfoConsolidator.getName:231 nameSource: CP2_DEFAULT_DIRECTORY
+01-26 15:01:53.679 23761 23834 I DialerPhoneLookupInfoConsolidator: com.android.dialer.phonelookup.consolidator.PhoneLookupInfoConsolidator.getGeolocation:421 nameSource: CP2_DEFAULT_DIRECTORY
+01-26 15:01:53.679  1032  2565 D msm8974_platform: platform_get_island_cfg_on_device:island cfg status on snd_device = (voice-handset-mic 0)
+01-26 15:01:53.679  1032  2565 D msm8974_platform: platform_get_island_cfg_on_device:island cfg status on snd_device = (voice-handset 0)
+01-26 15:01:53.679  1032  2565 D audio_hw_primary: disable_audio_route: reset and update mixer path: voicemmode1-call handset
+01-26 15:01:53.680 23761 23761 I DialerTelecomCallbacksAdapter: com.android.dialer.incall.core.call.TelecomCallbacksAdapter.onDetailsChanged:171 onDetailsChanged [callId: DialerCall_0]
+01-26 15:01:53.680 23761 23761 I DialerTelecomEventUiThreadBlockedTimer: com.android.incallui.TelecomEventUiThreadBlockedTimer.onEvent:59 InCallService.uiThreadBlockedByTelecomEvent blocked UI thread for 0.66 ms
+01-26 15:01:53.680  1032  2565 D soundtrigger: audio HAL using same device 132 as ST
+01-26 15:01:53.680  1032  2565 D soundtrigger: audio_extn_sound_trigger_update_stream_status: uc_info->id 43 of type 2 for Event 2, with Raise=1
+01-26 15:01:53.680  1032  2565 D soundtrigger: audio_extn_sound_trigger_update_stream_status: send event 12: usecase id 43, type 2
+01-26 15:01:53.680  1032  2565 I sound_trigger_platform: platform_stdev_check_and_update_concurrency: Received STREAM event, event type 12, usecase type 2
+01-26 15:01:53.680  1032  2565 D sound_trigger_platform: platform_stdev_get_capture_device: Device = 0x80000004
+01-26 15:01:53.680  1032  2565 D sound_trigger_platform: platform_stdev_get_capture_device: Available device = 0x80000004
+01-26 15:01:53.680  1032  2565 D sound_trigger_platform: platform_stdev_check_and_update_concurrency: dedicated path 0, reset backend 1, tx 1, rx 0, concurrency session not allowed
+01-26 15:01:53.680  1032  2565 D soundtrigger: audio HAL using same device 132 as ST
+01-26 15:01:53.680  1032  2565 D soundtrigger: audio_extn_sound_trigger_update_stream_status: uc_info->id 43 of type 2 for Event 2, with Raise=1
+01-26 15:01:53.680  1032  2565 D soundtrigger: audio_extn_sound_trigger_update_stream_status: send event 12: usecase id 43, type 2
+01-26 15:01:53.680  1032  2565 I sound_trigger_platform: platform_stdev_check_and_update_concurrency: Received STREAM event, event type 12, usecase type 2
+01-26 15:01:53.680  1032  2565 D sound_trigger_platform: platform_stdev_get_capture_device: Device = 0x80000004
+01-26 15:01:53.680  1032  2565 D sound_trigger_platform: platform_stdev_get_capture_device: Available device = 0x80000004
+01-26 15:01:53.680  1032  2565 D sound_trigger_platform: platform_stdev_check_and_update_concurrency: dedicated path 0, reset backend 1, tx 1, rx 0, concurrency session not allowed
+01-26 15:01:53.680  1032  2565 D hardware_info: hw_info_append_hw_type : device_name = voice-handset
+01-26 15:01:53.680  1032  2565 D audio_hw_primary: disable_snd_device: snd_device(24: voice-handset)
+01-26 15:01:53.680 23761 23761 I DialerTelecomEventUiThreadBlockedTimer: com.android.incallui.TelecomEventUiThreadBlockedTimer.onEvent:59 InCallService.uiThreadBlockedByTelecomEvent.onDetailsChanged blocked UI thread for 0.89 ms
+01-26 15:01:53.681  1032  2565 I soundtrigger: audio_extn_sound_trigger_update_device_status: device 0x18 of type 0 for Event 0, with Raise=0
+01-26 15:01:53.681  1032  2565 D hardware_info: hw_info_append_hw_type : device_name = voice-handset-mic
+01-26 15:01:53.681  1032  2565 D audio_hw_primary: disable_snd_device: snd_device(132: voice-handset-mic)
+01-26 15:01:53.681 23761 23833 I DialerPrivate: com.android.dialer.incall.bubble.service.BubbleModelProducerModule.produceIsBubbleFeatureEnabledForCall:327 Not showing bubble in Android S+.
+01-26 15:01:53.681 23761 23833 I DialerCallScopesImpl: com.google.android.dialershared.incall.core.callscope.callscopes.impl.CallScopesImpl.getAudioAvailableCallScope:213 enter
+01-26 15:01:53.681 23761 23833 I DialerCallScopesImpl: com.google.android.dialershared.incall.core.callscope.callscopes.impl.CallScopesImpl.getAudioAvailableCallScope:220 found 1 call scopes
+01-26 15:01:53.681  1032  2565 D soundtrigger: audio HAL using same device 132 as ST
+01-26 15:01:53.681  1032  2565 I soundtrigger: audio_extn_sound_trigger_update_device_status: device 0x84 of type 1 for Event 0, with Raise=1
+01-26 15:01:53.681  1032  2565 I sound_trigger_platform: platform_stdev_check_and_update_concurrency: Received DEVICE event, event type 0, usecase type 2
+01-26 15:01:53.681 23761 23833 I DialerCallScopesImpl: com.google.android.dialershared.incall.core.callscope.callscopes.impl.CallScopesImpl.getAudioAvailableCallScope:252 getAudioAvailableCallScope returning empty optional
+01-26 15:01:53.682  1032  2565 D sound_trigger_platform: platform_stdev_get_capture_device: Device = 0x80000004
+01-26 15:01:53.682  1032  2565 D sound_trigger_platform: platform_stdev_get_capture_device: Available device = 0x80000004
+01-26 15:01:53.682  1032  2565 D sound_trigger_platform: platform_stdev_check_and_update_concurrency: dedicated path 0, reset backend 1, tx 0, rx 0, concurrency session allowed
+01-26 15:01:53.682  1032  2565 D sound_trigger_platform: platform_stdev_get_capture_device: Device = 0x80000004
+01-26 15:01:53.682  1032  2565 D sound_trigger_platform: platform_stdev_get_capture_device: Available device = 0x80000004
+01-26 15:01:53.682  1032  2565 D voice   : voice_stop_usecase: exit: status(0)
+01-26 15:01:53.682  1032  2565 D voice_extn: update_calls: cur_state=1 new_state=1 vsid=11dc5000
+01-26 15:01:53.682  1032  2565 D voice_extn: voice_extn_set_parameters: call type is UNKNOWN
+01-26 15:01:53.682  1032  2565 D msm8974_platform: platform_set_parameters: enter: 
+01-26 15:01:53.682  1032  2565 D msm8974_platform: platform_set_parameters:mic_ret: -2
+01-26 15:01:53.682  1032  2565 D audio_hw_primary: adev_set_parameters: exit with code(0)
+01-26 15:01:53.682 23761 23832 I DialerAudioAvailableCallAttributesUpdatePropagator: com.android.dialer.audio.impl.tidepods.AudioAvailableCallAttributesUpdatePropagator.updateModelAndPropagate:118 no active call scope present
+01-26 15:01:53.683 23761 23833 I DialerAudioAvailableCallAttributesUpdatePropagator: com.android.dialer.audio.impl.tidepods.AudioAvailableCallAttributesUpdatePropagator.updateModelAndPropagate:141 no new model to propagate
+01-26 15:01:53.685  3160  3560 D AudioController: setParameters with: vsid=297816064;call_state=1;call_type=UNKNOWN
+01-26 15:01:53.686  1837  1940 I Telecom : AutoRedial: networkType=20, subId=1, isNrSaNetworkType=true: CSW.sDc(cap)@Hi4
+01-26 15:01:53.686 23761 23866 I DialerCarInCallUpdateListener: com.android.dialer.androidauto.impl.incall.listener.CarInCallUpdateListener.onCallGraphUpdated:22 Emitting to CarInCallUpdate flow, result = true
+01-26 15:01:53.686 23761 23866 I DialerStatusBarNotifier: com.android.dialer.incall.statusbarnotification.ui.StatusBarNotifier.onCallGraphUpdated:225 updateInProgress: true
+01-26 15:01:53.686 23761 23866 I DialerStatusBarNotifier: com.android.dialer.incall.statusbarnotification.ui.StatusBarNotifier.onCallGraphUpdated:229 Setting updatedQueued to true
+01-26 15:01:53.686  1089 15536 D AudioFlingerImpl: setGameParameters keyvalue: call_state=1;call_type=UNKNOWN;vsid=297816064
+01-26 15:01:53.687  1032  2565 D audio_hw_primary: adev_set_parameters: enter: call_state=1;call_type=UNKNOWN;vsid=297816064
+01-26 15:01:53.687  1032  2565 D voice_extn: update_call_states is_call_active:0 in_call:1, mode:2
+01-26 15:01:53.687  1032  2565 D voice_extn: update_calls: enter:
+01-26 15:01:53.687  1032  2565 D voice_extn: update_calls: cur_state=1 new_state=1 vsid=10c01000
+01-26 15:01:53.687  1032  2565 D voice_extn: update_calls: cur_state=1 new_state=1 vsid=10dc1000
+01-26 15:01:53.687  1032  2565 D voice_extn: update_calls: cur_state=1 new_state=1 vsid=10c02000
+01-26 15:01:53.687  1032  2565 D voice_extn: update_calls: cur_state=1 new_state=1 vsid=10803000
+01-26 15:01:53.687  1032  2565 D voice_extn: update_calls: cur_state=1 new_state=1 vsid=10002000
+01-26 15:01:53.687  1032  2565 D voice_extn: update_calls: cur_state=1 new_state=1 vsid=11c05000
+01-26 15:01:53.687  1032  2565 D voice_extn: update_calls: cur_state=1 new_state=1 vsid=11dc5000
+01-26 15:01:53.687  1032  2565 D voice_extn: voice_extn_set_parameters: call type is UNKNOWN
+01-26 15:01:53.687  1032  2565 D msm8974_platform: platform_set_parameters: enter: 
+01-26 15:01:53.687  1032  2565 D msm8974_platform: platform_set_parameters:mic_ret: -2
+01-26 15:01:53.687  1032  2565 D audio_hw_primary: adev_set_parameters: exit with code(0)
+01-26 15:01:53.689 24116 24748 D BufferQueueProducer: [SurfaceTexture-1-24116-0](id:5e3400000000,api:3,p:24116,c:24116) bbq.waitForFreeSlotThenRelock timeout 0 return. deqCount=23, acqCount=0, mMaxAcq=1, mMaxDeq=22
+01-26 15:01:53.690  3160  3560 D AudioController: setParameters with: vsid=297816064;call_state=1;call_type=UNKNOWN
+01-26 15:01:53.690 23761 23834 I DialerCallRecorder: com.android.dialer.callrecording.impl.service.CallRecorder.isStartingOrRecording:576 recording state: IDLE
+01-26 15:01:53.690  1111  1535 D MI-SF   : mIsSupportAutomodeForMaxFpsSetting is 0(0), getCurrentBrightness() = 0(880), mIsKeepAutoMode 0
+01-26 15:01:53.691  1111  1535 D RefreshRateSelector: fixedMode_group: 0, isFindModeGroup 0
+01-26 15:01:53.691  1111  1535 D RefreshRateSelector: find max refresh rate:120, mode Group:0
+01-26 15:01:53.691 23761 23867 I DialerPhoneLookupInfoConsolidator: com.android.dialer.phonelookup.consolidator.PhoneLookupInfoConsolidator.getName:231 nameSource: CP2_DEFAULT_DIRECTORY
+01-26 15:01:53.691 23761 23834 I DialerPhoneLookupInfoConsolidator: com.android.dialer.phonelookup.consolidator.PhoneLookupInfoConsolidator.getGeolocation:421 nameSource: CP2_DEFAULT_DIRECTORY
+01-26 15:01:53.692  1089 15536 D AudioFlingerImpl: setGameParameters keyvalue: call_state=1;call_type=UNKNOWN;vsid=297816064
+01-26 15:01:53.692 23761 23834 I DialerPrivate: com.android.dialer.incall.bubble.service.BubbleModelProducerModule.produceIsBubbleFeatureEnabledForCall:327 Not showing bubble in Android S+.
+01-26 15:01:53.692  1032  2565 D audio_hw_primary: adev_set_parameters: enter: call_state=1;call_type=UNKNOWN;vsid=297816064
+01-26 15:01:53.692  1032  2565 D voice_extn: update_call_states is_call_active:0 in_call:1, mode:2
+01-26 15:01:53.692  1032  2565 D voice_extn: update_calls: enter:
+01-26 15:01:53.692  1032  2565 D voice_extn: update_calls: cur_state=1 new_state=1 vsid=10c01000
+01-26 15:01:53.692  1032  2565 D voice_extn: update_calls: cur_state=1 new_state=1 vsid=10dc1000
+01-26 15:01:53.692  1032  2565 D voice_extn: update_calls: cur_state=1 new_state=1 vsid=10c02000
+01-26 15:01:53.692  1032  2565 D voice_extn: update_calls: cur_state=1 new_state=1 vsid=10803000
+01-26 15:01:53.692  1032  2565 D voice_extn: update_calls: cur_state=1 new_state=1 vsid=10002000
+01-26 15:01:53.692  1032  2565 D voice_extn: update_calls: cur_state=1 new_state=1 vsid=11c05000
+01-26 15:01:53.692  1032  2565 D voice_extn: update_calls: cur_state=1 new_state=1 vsid=11dc5000
+01-26 15:01:53.692  1032  2565 D voice_extn: voice_extn_set_parameters: call type is UNKNOWN
+01-26 15:01:53.692  1032  2565 D msm8974_platform: platform_set_parameters: enter: 
+01-26 15:01:53.692  1032  2565 D msm8974_platform: platform_set_parameters:mic_ret: -2
+01-26 15:01:53.692  1032  2565 D audio_hw_primary: adev_set_parameters: exit with code(0)
+01-26 15:01:53.693 23761 23866 I DialerCallStatusTextGenerator: com.android.dialer.incall.statusbarnotification.basiccontent.CallStatusTextGenerator.getCallStatusTextFromResources:169 Notification call status text: Ongoing call
+01-26 15:01:53.693  3209  3824 I MiuiTelephonyStatistic: Readyfor recordCallConnFailEvent phoneId=0,cause=1500
+01-26 15:01:53.693  3209  3824 I MiuiTelephonyStatistic: CallLogicalFailure -ignore
+01-26 15:01:53.693 23761 23866 I DialerCallStatusTextGenerator: com.android.dialer.incall.statusbarnotification.basiccontent.CallStatusTextGenerator.getCallStatusTextFromResources:169 Notification call status text: Ongoing call
+01-26 15:01:53.693  3209  3209 V Telephony: MSG_PRECISE_CALL_STATE_CHANGED
+01-26 15:01:53.694  3209  3824 D ModemDFS: process call disconnect eventMOphoneId:0cause:INVALID: 1500
+01-26 15:01:53.694  3209  3824 W ModemDFS: mModemUtil is NULL
+01-26 15:01:53.694  3209  3824 D MiuiTelephonyDFS: getVoiceRat = 20
+01-26 15:01:53.694  3209  3824 D MiuiTelephonyDFS: getRsrp = -94
+01-26 15:01:53.694  3209  3824 D MiuiTelephonyDFS: getVoiceRat = 20
+01-26 15:01:53.694  3209  3824 D MiuiTelephonyDFS: getSnr = 24
+01-26 15:01:53.695  3160  3560 I QcrilOemhookMsgTunnel: [0]processOemHookIndication length=64
+01-26 15:01:53.697  3209 24778 D CallNotifier: SignalInfoTonePlayer.run(toneId = 98)...
+01-26 15:01:53.697  3209 24778 D CallNotifier: mSignalInfoToneGenerator created already, hence skipping
+01-26 15:01:53.700 25260 26348 I ContactsProvider: Contacts query: CPID=23761, CallingPackage = com.google.android.dialer User=0
+01-26 15:01:53.701  1837  1940 I Telecom : AutoRedial: redial=false, redial times=0, disconnect cause code=2, call State=3, isAutoRedialEnabled=false, canRedialInNonSa=false, canRedialInNrSa=false, isSatelliteEnabled=false, canRedialInNtnCall=false, isInstalledCtsApps=false: CSW.sDc(cap)@Hi4
+01-26 15:01:53.701  1837  1940 I Telecom : InCallController: getComponents, pkgname: com.google.android.dialer comp: null userid: 0 requestedType: 2: CSW.sDc(cap)@Hi4
+01-26 15:01:53.702 25260 26348 I ContactsProvider: Contacts query: access CPID=23761, CallingPackage = com.google.android.dialer User=0
+01-26 15:01:53.703  1837  1940 I Telecom : InCallController: packageName:com.google.android.dialer INTERACT_ACROSS_USERS:true INTERACT_ACROSS_PROFILES:false INTERACT_ACROSS_PROFILES_APPOP:false: CSW.sDc(cap)@Hi4
+01-26 15:01:53.703  3160  3560 I QcrilOemhookMsgTunnel: [0]processOemHookIndication length=67
+01-26 15:01:53.704 25260 26348 I ContactsProvider: querylocal match: 3000
+01-26 15:01:53.704  1837  1940 I Telecom : InCallController: found:ComponentInfo{com.google.android.dialer/com.android.incallui.InCallServiceImpl} isRequestedtype:true isEnabled:true ignoreDisabled:true hasCrossProfilePerm:true: CSW.sDc(cap)@Hi4
+01-26 15:01:53.704  1837  1940 I Telecom : CallsManager: setCallState DISCONNECTING -> DISCONNECTED, call: [Call id=TC@229, state=DISCONNECTING, tpac=ComponentInfo{com.android.phone/com.android.services.telephony.TelephonyConnectionService}, 1, UserHandle{0}, cmgr=ComponentInfo{com.android.phone/com.android.services.telephony.TelephonyConnectionService}, 1, UserHandle{0}, handle=tel:*************, vidst=A, childs(0), has_parent(false), cap=[ sup_hld mut VTrrx VTrtx VTrbi], prop=[ HD]], voip=false: CSW.sDc(cap)@Hi4
+01-26 15:01:53.705  1837  1940 I Telecom : Event: RecordEntry TC@229: SET_DISCONNECTED, disconnected set explicitly> DisconnectCause [ Code: (LOCAL) Label: () Description: () Reason: (LOCAL) Tone: (27)  TelephonyCause: 3/-1 ImsReasonInfo: ImsReasonInfo :: {501 : CODE_USER_TERMINATED, 0, }]: CSW.sDc(cap)@Hi4
+01-26 15:01:53.705  3160  3560 I QcrilOemhookMsgTunnel: [0]processOemHookIndication length=67
+01-26 15:01:53.705  1837  1940 W ActivityTaskManager: aInfo is null for resolve intent: Intent { act=android.telecom.action.POST_CALL flg=0x10000000 pkg=com.google.android.dialer (has extras) }
+01-26 15:01:53.705  1837  1940 D MiSight::  sendEvent id=907008001
+01-26 15:01:53.705  1837  1940 D MiSightJni: MiSight: Java_com_miui_misight_MiSight_nativeSendEvent enter called. '{"pkgName":"com.google.android.dialer","activityName":"","permission":"aInfo is null for resolve intent"}'
+01-26 15:01:53.705  1837  1940 D MiEvent : MiEvent: this 0x7e1fafc150, paylod=0xb400007e98091380
+01-26 15:01:53.705  1837  1940 D MiEvent : flatten EventId 907008001 -t 1769419913 -paraList {"activityName":"","permission":"aInfo is null for resolve intent","pkgName":"com.google.android.dialer"}
+01-26 15:01:53.706  1837  1940 D MiEvent : report:EventId 907008001 -t 1769419913 -paraList {"activityName":"","permission":"aInfo is null for resolve intent","pkgName":"com.google.android.dialer"} success
+01-26 15:01:53.706  1837  1940 D MiEvent : ~MiEvent: this 0x7e1fafc150, paylod=0xb400007e98091380
+01-26 15:01:53.706  1837  1940 W ActivityStarterImpl: Intent or aInfo is null!
+01-26 15:01:53.706 25260 26348 I ContactsProvider: return querylocal
+01-26 15:01:53.706 25260 26348 I ContactsProvider: query return 4 queryDirectoryIfNecessary 
+01-26 15:01:53.706 25260 26348 I ContactsProvider: query return 5 finally 
+01-26 15:01:53.706  1651  1889 I misight : OnEvent EventPrivacyCompliance event=907008001
+01-26 15:01:53.707  1837  1940 E ActivityStarterImpl: Error: Activity not started, unable to resolve Intent { act=android.telecom.action.POST_CALL flg=0x10000000 pkg=com.google.android.dialer (has extras) }
+01-26 15:01:53.707  1837  1940 I ActivityTaskManager: START u0 {act=android.telecom.action.POST_CALL flg=0x10000000 pkg=com.google.android.dialer (has extras)} with LAUNCH_MULTIPLE from uid 1000 from pid 1837 callingPackage com.android.server.telecom callers: android.app.ContextImpl.startActivityAsUser:1152 android.app.ContextImpl.startActivityAsUser:1120 android.content.ContextWrapper.startActivityAsUser:453 com.android.server.telecom.CallsManager.maybeSendPostCallScreenIntent:6953  result code=-91
+01-26 15:01:53.707  1651  1889 D misight : ProcessEvent eventId=907008001 not found in config
+01-26 15:01:53.707  1651  1889 I misight : OnEvent event 907008001 param compliance process failed
+01-26 15:01:53.707  3209  3209 E PhoneInterfaceManager: queryModemActivityInfo: invalid response
+01-26 15:01:53.708  3160  3560 I QcrilOemhookMsgTunnel: [0]processOemHookIndication length=67
+01-26 15:01:53.708  1837  8254 D TelephonyManager: requestModemActivityInfo: Sending result to app: ModemActivityInfo{ mTimestamp=620471372 mSleepTimeMs=364167754 mIdleTimeMs=19569437 mActivityStatsTechSpecificInfo=[{mRat=UNKNOWN,mFrequencyRange=UNKNOWN,mTxTimeMs[]=[499593, 319203, 297942, 213956, 2097116],mRxTimeMs=233982795}]}
+01-26 15:01:53.709 23761 23866 I DialerPatrickCp2Storage: com.android.dialer.patrick.impl.storage.PatrickCp2Storage.fetchPatrickIdForContact:91 No Calling Card Data entry found for the provided contact id: 9276
+01-26 15:01:53.710 23761 23866 I DialerStatusBarNotifier: com.android.dialer.incall.statusbarnotification.ui.StatusBarNotifier.updateModelAndNotification:497 Received new model for Call: DialerCall_0 - time to retrieve: 36
+01-26 15:01:53.710 23761 23866 I DialerStatusBarNotifier: com.android.dialer.incall.statusbarnotification.ui.StatusBarNotifier.updateModelAndNotification:507 model unchanged, so no updates for now
+01-26 15:01:53.710 23761 23833 I DialerStatusBarNotifier: com.android.dialer.incall.statusbarnotification.ui.StatusBarNotifier$1.onSuccess:253 Update finished successfully. updateInProgress set to false
+01-26 15:01:53.710 23761 23833 I DialerStatusBarNotifier: com.android.dialer.incall.statusbarnotification.ui.StatusBarNotifier.onCallGraphUpdated:225 updateInProgress: false
+01-26 15:01:53.710 23761 23833 I DialerStatusBarNotifier: com.android.dialer.incall.statusbarnotification.ui.StatusBarNotifier.getModel:540 PrimaryCallGraph present: true; model already present: true
+01-26 15:01:53.713 23761 23829 I DialerCallStatusTextGenerator: com.android.dialer.incall.statusbarnotification.basiccontent.CallStatusTextGenerator.getCallStatusTextFromResources:169 Notification call status text: Ongoing call
+01-26 15:01:53.713 23761 23834 I DialerSingletonScopedExternalsLogging: com.google.android.dialershared.externals.logging.SingletonScopedExternalsLogging.recordCallMethodInvocation:75 event: POWER_MANAGER_IS_WAKE_LOCK_LEVEL_SUPPORTED, function parameters: [32], return value: true
+01-26 15:01:53.714 23761 23866 I DialerAccelerometerTracker: com.android.dialer.incall.proximitysensor.impl.incall.AccelerometerTracker.disable:158 disable
+01-26 15:01:53.714 23761 23866 I DialerAccelerometerTracker: com.android.dialer.incall.proximitysensor.impl.incall.AccelerometerTracker.disable:167 resetting orientation
+01-26 15:01:53.714 23761 23834 I DialerCallStatusTextGenerator: com.android.dialer.incall.statusbarnotification.basiccontent.CallStatusTextGenerator.getCallStatusTextFromResources:169 Notification call status text: Ongoing call
+01-26 15:01:53.717 25260 26348 I ContactsProvider: Contacts query: CPID=23761, CallingPackage = com.google.android.dialer User=0
+01-26 15:01:53.718  1837  1940 I Telecom : MiuiCarrierConfigHelper: getBooleanCarrierConfigForCall subId:1 key:config_support_add_call_during_ims_call result:true: CSW.sDc(cap)@Hi4
+01-26 15:01:53.718  1837  1940 I Telecom : InCallController: onCanAddCallChanged : true: CSW.sDc(cap)@Hi4
+01-26 15:01:53.719 25260 26348 I ContactsProvider: Contacts query: access CPID=23761, CallingPackage = com.google.android.dialer User=0
+01-26 15:01:53.719  1837  3389 I Telecom : ConnectionServiceFocusManager: updateCurrentFocusCall = null: CSW.sDc->CSFM.oCSS(cap)@Hi4
+01-26 15:01:53.719 23761 23761 I DialerInCallServiceImplPeer: com.android.incallui.InCallServiceImplPeer.onCanAddCallChanged:112 onCanAddCallChanged [canAddCall: true]
+01-26 15:01:53.720 23761 23761 I DialerInCallServicePeerImpl: com.android.dialer.incall.core.peer.InCallServicePeerImpl.onCanAddCallChanged:337 canAddCall: true
+01-26 15:01:53.720 23761 23761 I DialerTelecomEventUiThreadBlockedTimer: com.android.incallui.TelecomEventUiThreadBlockedTimer.onEvent:59 InCallService.uiThreadBlockedByTelecomEvent blocked UI thread for 0.41 ms
+01-26 15:01:53.720  1837  1940 I Telecom : VoiceReporter: onCallStateChanged(): [Call id=TC@229, state=DISCONNECTED, tpac=ComponentInfo{com.android.phone/com.android.services.telephony.TelephonyConnectionService}, 1, UserHandle{0}, cmgr=ComponentInfo{com.android.phone/com.android.services.telephony.TelephonyConnectionService}, 1, UserHandle{0}, handle=tel:*************, vidst=A, childs(0), has_parent(false), cap=[ sup_hld mut VTrrx VTrtx VTrbi], prop=[ HD]], voip=false mHasRestartRinger: false: CSW.sDc(cap)@Hi4
+01-26 15:01:53.720 23761 23761 I DialerTelecomEventUiThreadBlockedTimer: com.android.incallui.TelecomEventUiThreadBlockedTimer.onEvent:59 InCallService.uiThreadBlockedByTelecomEvent.onCanAddCallChanged blocked UI thread for 0.59 ms
+01-26 15:01:53.721 23761 23867 I DialerCarInCallUpdateListener: com.android.dialer.androidauto.impl.incall.listener.CarInCallUpdateListener.onCallGraphUpdated:22 Emitting to CarInCallUpdate flow, result = true
+01-26 15:01:53.721 23761 23867 I DialerStatusBarNotifier: com.android.dialer.incall.statusbarnotification.ui.StatusBarNotifier.onCallGraphUpdated:225 updateInProgress: true
+01-26 15:01:53.721 23761 23867 I DialerStatusBarNotifier: com.android.dialer.incall.statusbarnotification.ui.StatusBarNotifier.onCallGraphUpdated:229 Setting updatedQueued to true
+01-26 15:01:53.721 25260 26348 I ContactsProvider: querylocal match: 3000
+01-26 15:01:53.722  1837  1940 I Telecom : MiuiScreenCall: onCallStateChanged: [Call id=TC@229, state=DISCONNECTED, tpac=ComponentInfo{com.android.phone/com.android.services.telephony.TelephonyConnectionService}, 1, UserHandle{0}, cmgr=ComponentInfo{com.android.phone/com.android.services.telephony.TelephonyConnectionService}, 1, UserHandle{0}, handle=tel:*************, vidst=A, childs(0), has_parent(false), cap=[ sup_hld mut VTrrx VTrtx VTrbi], prop=[ HD]], voip=false oldState: 3 newState:7: CSW.sDc(cap)@Hi4
+01-26 15:01:53.722  1837  1940 I Telecom : SimpleFeatures: isRelayCall:false: CSW.sDc(cap)@Hi4
+01-26 15:01:53.723  1837  1940 I Telecom : TelecomWakeLock: WakeLock already released with id: 26: CSW.sDc(cap)@Hi4
+01-26 15:01:53.723  1837  1940 I Telecom : InCallWakeLockController: Releasing full wake lock: CSW.sDc(cap)@Hi4
+01-26 15:01:53.724 23761 24004 V ClearcutMetricXmitter: Transmission is done.
+01-26 15:01:53.724 23761 23867 I DialerPhoneLookupInfoConsolidator: com.android.dialer.phonelookup.consolidator.PhoneLookupInfoConsolidator.getGeolocation:421 nameSource: CP2_DEFAULT_DIRECTORY
+01-26 15:01:53.725 23761 23829 I DialerPhoneLookupInfoConsolidator: com.android.dialer.phonelookup.consolidator.PhoneLookupInfoConsolidator.getName:231 nameSource: CP2_DEFAULT_DIRECTORY
+01-26 15:01:53.726 23761 23832 I DialerCallRecorder: com.android.dialer.callrecording.impl.service.CallRecorder.isStartingOrRecording:576 recording state: IDLE
+01-26 15:01:53.728  1837  1940 I Telecom : SimpleFeatures: isRelayCall:false: CSW.sDc(cap)@Hi4
+01-26 15:01:53.728 23761 23829 I DialerPrivate: com.android.dialer.incall.bubble.service.BubbleModelProducerModule.produceIsBubbleFeatureEnabledForCall:327 Not showing bubble in Android S+.
+01-26 15:01:53.731 23761 24004 V ClearcutMetricXmitter: Transmission is done.
+01-26 15:01:53.733 25260 26348 I ContactsProvider: return querylocal
+01-26 15:01:53.733 25260 26348 I ContactsProvider: query return 4 queryDirectoryIfNecessary 
+01-26 15:01:53.733 25260 26348 I ContactsProvider: query return 5 finally 

@@ -1,0 +1,527 @@
+--------- beginning of main
+01-26 15:03:13.857  1054  1323 I SDM     : CoreInterface::HandleDisplayRequest: HandleDisplayRequest sendmessage:0, 13
+01-26 15:03:13.864  1054  1323 I SDM     : CoreInterface::HandleDisplayRequest: HandleDisplayRequest sendmessage:0, 13
+--------- beginning of system
+01-26 15:03:13.868  1837  2757 I SmartPower: com.facebook.katana/10253(17210): background->idle(3001ms) R(broadcast start Intent { act=android.intent.action.BATTERY_CHANGED flg=0x60000010 (has extras) }) adj=905.
+01-26 15:03:13.873  1054  1054 I SDM     : CoreInterface::HandleDisplayRequest: HandleDisplayRequest sendmessage:0, 13
+01-26 15:03:13.881  1054  1323 I SDM     : CoreInterface::HandleDisplayRequest: HandleDisplayRequest sendmessage:0, 13
+01-26 15:03:13.889  1054  1323 I SDM     : CoreInterface::HandleDisplayRequest: HandleDisplayRequest sendmessage:0, 13
+01-26 15:03:13.898  1054  1054 I SDM     : CoreInterface::HandleDisplayRequest: HandleDisplayRequest sendmessage:0, 13
+01-26 15:03:13.909  1054  1054 I SDM     : CoreInterface::HandleDisplayRequest: HandleDisplayRequest sendmessage:0, 13
+01-26 15:03:13.916  1054  1054 I SDM     : CoreInterface::HandleDisplayRequest: HandleDisplayRequest sendmessage:0, 13
+01-26 15:03:13.923  1054  1054 I SDM     : CoreInterface::HandleDisplayRequest: HandleDisplayRequest sendmessage:0, 13
+01-26 15:03:13.932  1054  1323 I SDM     : CoreInterface::HandleDisplayRequest: HandleDisplayRequest sendmessage:0, 13
+01-26 15:03:13.940  1054  1323 I SDM     : CoreInterface::HandleDisplayRequest: HandleDisplayRequest sendmessage:0, 13
+01-26 15:03:13.947  3175  3175 D QtiCarrierConfigHelper: WARNING, no carrier configs on phone Id: 1
+01-26 15:03:13.947  1837  1837 D UiModeManager: updateConfigurationLocked: mDockState=0; mCarMode=false; mCar=false; mPowerSave=false; mOverrideNightModeOn=false; mOverrideNightModeOff=false; mComputedNightMode=true; mNightMode=2; uiMode=44
+01-26 15:03:13.948  3160  3160 D DeviceStatisticsService: onReceive: action= android.intent.action.BATTERY_CHANGED
+01-26 15:03:13.949  8020  8020 I PowerUtils: getSurfaceTemprature temp: 31
+01-26 15:03:13.949  8020  8020 I PowerSaveService: onReceive: android.intent.action.BATTERY_CHANGED
+01-26 15:03:13.950  8020  8020 I PowerNoticeUI: handleBatteryChanged oldPlugType 2 mPlugType 2 oldBatteryLevel 98 mBatteryLevel 98 temperature 300
+01-26 15:03:13.950  3160  3160 V DeviceStatisticsService: chargerType=2 batteryLevel=98 totalBatteryCapacity=4700
+01-26 15:03:13.950  8020  8020 W libc    : Access denied finding property "persist.vendor.battery.erp"
+01-26 15:03:13.950  8020  8020 I ChargerBatteryIntelligenceReceiver: onBatteryChanged temperature：30,plugType:2
+01-26 15:03:13.950  8561  8846 D PowerCheckerService: onBatteryChanged, mBatteryLevel = 98, status = 2, level = 98, plug = 2, scale = 100
+01-26 15:03:13.951  8561  9654 D PowerKeeper.Thermal: mBatteryTemperature: 30
+01-26 15:03:13.951  1054  1323 I SDM     : CoreInterface::HandleDisplayRequest: HandleDisplayRequest sendmessage:0, 13
+01-26 15:03:13.955  8020 10700 I android_os_HwBinder: HwBinder: Starting thread pool for getting: vendor.xiaomi.hardware.micharge@1.0::IMiCharge/default
+01-26 15:03:13.955  1072  1156 E vendor.xiaomi.hardware.micharge@1.0-service: Failed to open node /sys/class/qcom-battery/night_charging
+01-26 15:03:13.955  1072  1156 I vendor.xiaomi.hardware.micharge@1.0-service: ReadFilePathValue path = /sys/class/qcom-battery/night_charging value = 
+01-26 15:03:13.955  8020 10700 I ChargeProtectionUtils: getNightChargingState: 
+01-26 15:03:13.966  1054  1323 I SDM     : CoreInterface::HandleDisplayRequest: HandleDisplayRequest sendmessage:0, 13
+01-26 15:03:13.974  1054  1323 I SDM     : CoreInterface::HandleDisplayRequest: HandleDisplayRequest sendmessage:0, 13
+01-26 15:03:13.975  1059  4632 E ANDR-PERF-LM: StatsProvider: stats_nl_error_callback() 115: NL SOC receive error: No such process
+01-26 15:03:13.975  1059  4632 E ANDR-PERF-LM: StatsProvider: sendRecvData() 272: nl_recvmsgs failed return=-12
+01-26 15:03:13.975  1059  4632 E ANDR-PERF-LM: StatsProvider: getPIDStats() 124: sendRecvData returned error = -4
+01-26 15:03:13.983  1054  1323 I SDM     : CoreInterface::HandleDisplayRequest: HandleDisplayRequest sendmessage:0, 13
+01-26 15:03:13.989  1054  1323 I SDM     : CoreInterface::HandleDisplayRequest: HandleDisplayRequest sendmessage:0, 13
+01-26 15:03:13.998  1054  1054 I SDM     : CoreInterface::HandleDisplayRequest: HandleDisplayRequest sendmessage:0, 13
+01-26 15:03:14.006  1054  1323 I SDM     : CoreInterface::HandleDisplayRequest: HandleDisplayRequest sendmessage:0, 13
+01-26 15:03:14.015  1054  1323 I SDM     : CoreInterface::HandleDisplayRequest: HandleDisplayRequest sendmessage:0, 13
+01-26 15:03:14.023  1054  1054 I SDM     : CoreInterface::HandleDisplayRequest: HandleDisplayRequest sendmessage:0, 13
+01-26 15:03:14.031  1054  1054 I SDM     : CoreInterface::HandleDisplayRequest: HandleDisplayRequest sendmessage:0, 13
+01-26 15:03:14.040  1054  1054 I SDM     : CoreInterface::HandleDisplayRequest: HandleDisplayRequest sendmessage:0, 13
+01-26 15:03:14.048  1054  1323 I SDM     : CoreInterface::HandleDisplayRequest: HandleDisplayRequest sendmessage:0, 13
+01-26 15:03:14.057  1054  1323 I SDM     : CoreInterface::HandleDisplayRequest: HandleDisplayRequest sendmessage:0, 13
+01-26 15:03:14.066  1054  1323 I SDM     : CoreInterface::HandleDisplayRequest: HandleDisplayRequest sendmessage:0, 13
+01-26 15:03:14.074  1054  1323 I SDM     : CoreInterface::HandleDisplayRequest: HandleDisplayRequest sendmessage:0, 13
+01-26 15:03:14.083  1054  1323 I SDM     : CoreInterface::HandleDisplayRequest: HandleDisplayRequest sendmessage:0, 13
+01-26 15:03:14.090  1054  1054 I SDM     : CoreInterface::HandleDisplayRequest: HandleDisplayRequest sendmessage:0, 13
+01-26 15:03:14.100  1054  1323 I SDM     : CoreInterface::HandleDisplayRequest: HandleDisplayRequest sendmessage:0, 13
+01-26 15:03:14.109  1054  1323 I SDM     : CoreInterface::HandleDisplayRequest: HandleDisplayRequest sendmessage:0, 13
+01-26 15:03:14.117  1054  1323 I SDM     : CoreInterface::HandleDisplayRequest: HandleDisplayRequest sendmessage:0, 13
+01-26 15:03:14.124  1054  1323 I SDM     : CoreInterface::HandleDisplayRequest: HandleDisplayRequest sendmessage:0, 13
+01-26 15:03:14.133  1054  1323 I SDM     : CoreInterface::HandleDisplayRequest: HandleDisplayRequest sendmessage:0, 13
+01-26 15:03:14.142  1054  1323 I SDM     : CoreInterface::HandleDisplayRequest: HandleDisplayRequest sendmessage:0, 13
+01-26 15:03:14.150  1054  1323 I SDM     : CoreInterface::HandleDisplayRequest: HandleDisplayRequest sendmessage:0, 13
+01-26 15:03:14.159  1054  1323 I SDM     : CoreInterface::HandleDisplayRequest: HandleDisplayRequest sendmessage:0, 13
+01-26 15:03:14.165  1054  1323 I SDM     : CoreInterface::HandleDisplayRequest: HandleDisplayRequest sendmessage:0, 13
+01-26 15:03:14.174  1054  1323 I SDM     : CoreInterface::HandleDisplayRequest: HandleDisplayRequest sendmessage:0, 13
+01-26 15:03:14.183  1054  1323 I SDM     : CoreInterface::HandleDisplayRequest: HandleDisplayRequest sendmessage:0, 13
+01-26 15:03:14.190  1054  1323 I SDM     : CoreInterface::HandleDisplayRequest: HandleDisplayRequest sendmessage:0, 13
+01-26 15:03:14.199  1054  1323 I SDM     : CoreInterface::HandleDisplayRequest: HandleDisplayRequest sendmessage:0, 13
+01-26 15:03:14.207  1054  1323 I SDM     : CoreInterface::HandleDisplayRequest: HandleDisplayRequest sendmessage:0, 13
+01-26 15:03:14.216  1054  1323 I SDM     : CoreInterface::HandleDisplayRequest: HandleDisplayRequest sendmessage:0, 13
+01-26 15:03:14.224  1054  1323 I SDM     : CoreInterface::HandleDisplayRequest: HandleDisplayRequest sendmessage:0, 13
+01-26 15:03:14.232  1054  1323 I SDM     : CoreInterface::HandleDisplayRequest: HandleDisplayRequest sendmessage:0, 13
+01-26 15:03:14.242  1054  1323 I SDM     : CoreInterface::HandleDisplayRequest: HandleDisplayRequest sendmessage:0, 13
+01-26 15:03:14.250  1054  1323 I SDM     : CoreInterface::HandleDisplayRequest: HandleDisplayRequest sendmessage:0, 13
+01-26 15:03:14.257  1054  1323 I SDM     : CoreInterface::HandleDisplayRequest: HandleDisplayRequest sendmessage:0, 13
+01-26 15:03:14.262  5722  5996 I AudioManager: In isBluetoothScoOn() calling application: com.huaqin.sarcontroller
+01-26 15:03:14.262  1837  4140 D AS.BtHelper: isBluetoothScoOn() mBluetoothHeadset is null: true
+01-26 15:03:14.262  1837  4140 V AS.AudioDeviceBroker: isBluetoothScoOn return false when sco/ble device is not connect.
+01-26 15:03:14.263  5722  5996 I AudioManager: In isSpeakerphoneOn() calling application: com.huaqin.sarcontroller
+01-26 15:03:14.263  1837  4140 D AS.BtHelper: isBluetoothScoOn() mBluetoothHeadset is null: true
+01-26 15:03:14.263  1837  4140 V AS.AudioDeviceBroker: requestedCommunicationDevice: null mode owner pid: 0 crc: null
+01-26 15:03:14.266  1054  1323 I SDM     : CoreInterface::HandleDisplayRequest: HandleDisplayRequest sendmessage:0, 13
+01-26 15:03:14.274  1054  1054 I SDM     : CoreInterface::HandleDisplayRequest: HandleDisplayRequest sendmessage:0, 13
+01-26 15:03:14.276  1059  4632 E ANDR-PERF-LM: StatsProvider: stats_nl_error_callback() 115: NL SOC receive error: No such process
+01-26 15:03:14.276  1059  4632 E ANDR-PERF-LM: StatsProvider: sendRecvData() 272: nl_recvmsgs failed return=-12
+01-26 15:03:14.276  1059  4632 E ANDR-PERF-LM: StatsProvider: getPIDStats() 124: sendRecvData returned error = -4
+01-26 15:03:14.283  1054  1054 I SDM     : CoreInterface::HandleDisplayRequest: HandleDisplayRequest sendmessage:0, 13
+01-26 15:03:14.291  1054  1323 I SDM     : CoreInterface::HandleDisplayRequest: HandleDisplayRequest sendmessage:0, 13
+01-26 15:03:14.301  1054  1323 I SDM     : CoreInterface::HandleDisplayRequest: HandleDisplayRequest sendmessage:0, 13
+01-26 15:03:14.309  1054  1323 I SDM     : CoreInterface::HandleDisplayRequest: HandleDisplayRequest sendmessage:0, 13
+01-26 15:03:14.316  1054  1323 I SDM     : CoreInterface::HandleDisplayRequest: HandleDisplayRequest sendmessage:0, 13
+01-26 15:03:14.325  1054  1323 I SDM     : CoreInterface::HandleDisplayRequest: HandleDisplayRequest sendmessage:0, 13
+01-26 15:03:14.333  1054  1054 I SDM     : CoreInterface::HandleDisplayRequest: HandleDisplayRequest sendmessage:0, 13
+01-26 15:03:14.341  1054  1054 I SDM     : CoreInterface::HandleDisplayRequest: HandleDisplayRequest sendmessage:0, 13
+01-26 15:03:14.351  1054  1054 I SDM     : CoreInterface::HandleDisplayRequest: HandleDisplayRequest sendmessage:0, 13
+01-26 15:03:14.359  1054  1054 I SDM     : CoreInterface::HandleDisplayRequest: HandleDisplayRequest sendmessage:0, 13
+01-26 15:03:14.366  1054  1054 I SDM     : CoreInterface::HandleDisplayRequest: HandleDisplayRequest sendmessage:0, 13
+01-26 15:03:14.374  1054  1054 I SDM     : CoreInterface::HandleDisplayRequest: HandleDisplayRequest sendmessage:0, 13
+01-26 15:03:14.382  1054  1054 I SDM     : CoreInterface::HandleDisplayRequest: HandleDisplayRequest sendmessage:0, 13
+01-26 15:03:14.392  1054  1054 I SDM     : CoreInterface::HandleDisplayRequest: HandleDisplayRequest sendmessage:0, 13
+01-26 15:03:14.400  1054  1054 I SDM     : CoreInterface::HandleDisplayRequest: HandleDisplayRequest sendmessage:0, 13
+01-26 15:03:14.408  1054  1054 I SDM     : CoreInterface::HandleDisplayRequest: HandleDisplayRequest sendmessage:0, 13
+01-26 15:03:14.417  1054  1054 I SDM     : CoreInterface::HandleDisplayRequest: HandleDisplayRequest sendmessage:0, 13
+01-26 15:03:14.426  1054  1054 I SDM     : CoreInterface::HandleDisplayRequest: HandleDisplayRequest sendmessage:0, 13
+01-26 15:03:14.435  1054  1054 I SDM     : CoreInterface::HandleDisplayRequest: HandleDisplayRequest sendmessage:0, 13
+01-26 15:03:14.443  1054  1054 I SDM     : CoreInterface::HandleDisplayRequest: HandleDisplayRequest sendmessage:0, 13
+01-26 15:03:14.450  1054  1054 I SDM     : CoreInterface::HandleDisplayRequest: HandleDisplayRequest sendmessage:0, 13
+01-26 15:03:14.458  1054  1054 I SDM     : CoreInterface::HandleDisplayRequest: HandleDisplayRequest sendmessage:0, 13
+01-26 15:03:14.467  1054  1323 I SDM     : CoreInterface::HandleDisplayRequest: HandleDisplayRequest sendmessage:0, 13
+01-26 15:03:14.475  1054  1054 I SDM     : CoreInterface::HandleDisplayRequest: HandleDisplayRequest sendmessage:0, 13
+01-26 15:03:14.484  1054  1054 I SDM     : CoreInterface::HandleDisplayRequest: HandleDisplayRequest sendmessage:0, 13
+01-26 15:03:14.493  1054  1054 I SDM     : CoreInterface::HandleDisplayRequest: HandleDisplayRequest sendmessage:0, 13
+01-26 15:03:14.499  1054  1054 I SDM     : CoreInterface::HandleDisplayRequest: HandleDisplayRequest sendmessage:0, 13
+01-26 15:03:14.510  1054  1323 I SDM     : CoreInterface::HandleDisplayRequest: HandleDisplayRequest sendmessage:0, 13
+01-26 15:03:14.518  1054  1323 I SDM     : CoreInterface::HandleDisplayRequest: HandleDisplayRequest sendmessage:0, 13
+01-26 15:03:14.526  1054  1323 I SDM     : CoreInterface::HandleDisplayRequest: HandleDisplayRequest sendmessage:0, 13
+01-26 15:03:14.534  1054  1323 I SDM     : CoreInterface::HandleDisplayRequest: HandleDisplayRequest sendmessage:0, 13
+01-26 15:03:14.542  1054  1323 I SDM     : CoreInterface::HandleDisplayRequest: HandleDisplayRequest sendmessage:0, 13
+01-26 15:03:14.551  1054  1323 I SDM     : CoreInterface::HandleDisplayRequest: HandleDisplayRequest sendmessage:0, 13
+01-26 15:03:14.559  1054  1323 I SDM     : CoreInterface::HandleDisplayRequest: HandleDisplayRequest sendmessage:0, 13
+01-26 15:03:14.568  1054  1323 I SDM     : CoreInterface::HandleDisplayRequest: HandleDisplayRequest sendmessage:0, 13
+01-26 15:03:14.576  1059  4632 E ANDR-PERF-LM: StatsProvider: stats_nl_error_callback() 115: NL SOC receive error: No such process
+01-26 15:03:14.577  1059  4632 E ANDR-PERF-LM: StatsProvider: sendRecvData() 272: nl_recvmsgs failed return=-12
+01-26 15:03:14.577  1059  4632 E ANDR-PERF-LM: StatsProvider: getPIDStats() 124: sendRecvData returned error = -4
+01-26 15:03:14.578  1054  1323 I SDM     : CoreInterface::HandleDisplayRequest: HandleDisplayRequest sendmessage:0, 13
+01-26 15:03:14.583  1054  1054 I SDM     : CoreInterface::HandleDisplayRequest: HandleDisplayRequest sendmessage:0, 13
+01-26 15:03:14.585 26910 26910 I Lookout_internal: [sdk-core-security] SdkListener: RootDetectionStatus = RootDetectionStatus{category=QUICK_PROC_AUDIT_SCAN_DETECTION, results=[], assessmentId=null, guid=null, detectedAt=0, resolvedAt=0, secure=true, firmwareClassification=[], aggregateSecure=true}, it took 6314 ms
+01-26 15:03:14.591  1054  1054 I SDM     : CoreInterface::HandleDisplayRequest: HandleDisplayRequest sendmessage:0, 13
+01-26 15:03:14.592   468   594 I BtGatt.ScanManager: msg.what = MSG_CHECK_SCAN_STATUS, msg.arg1 = CHECK_BACKGROUND_TIMEOUT
+01-26 15:03:14.602  1054  1054 I SDM     : CoreInterface::HandleDisplayRequest: HandleDisplayRequest sendmessage:0, 13
+01-26 15:03:14.609 26910 26922 W m.snapwork.hdfc: ApkAssets: Deleting an ApkAssets object '<empty> and /data/app/~~tBaJ5etYrdQIg70szUXS-w==/com.android.thememanager-rseP8IT7OT2hkC9fZjuEEA==/base.apk' with 1 weak references
+01-26 15:03:14.610  1054  1054 I SDM     : CoreInterface::HandleDisplayRequest: HandleDisplayRequest sendmessage:0, 13
+01-26 15:03:14.610 26910 26922 W m.snapwork.hdfc: ApkAssets: Deleting an ApkAssets object '/product/overlay/MiuiThemeManagerGlobalOverlayTest.apk' with 1 weak references
+01-26 15:03:14.612 26910 26922 W m.snapwork.hdfc: ApkAssets: Deleting an ApkAssets object '<empty> and /data/app/~~-29u1ytr7AO1zigMsXzF3g==/com.android.vending-RJaF66mY_Z2xWMpIqwYiFA==/base.apk' with 1 weak references
+01-26 15:03:14.612 26910 26922 W m.snapwork.hdfc: ApkAssets: Deleting an ApkAssets object '<empty> and /data/app/~~-29u1ytr7AO1zigMsXzF3g==/com.android.vending-RJaF66mY_Z2xWMpIqwYiFA==/split_config.arm64_v8a.apk' with 1 weak references
+01-26 15:03:14.612 26910 26922 W m.snapwork.hdfc: ApkAssets: Deleting an ApkAssets object '<empty> and /data/app/~~-29u1ytr7AO1zigMsXzF3g==/com.android.vending-RJaF66mY_Z2xWMpIqwYiFA==/split_config.en.apk' with 1 weak references
+01-26 15:03:14.618  1054  1054 I SDM     : CoreInterface::HandleDisplayRequest: HandleDisplayRequest sendmessage:0, 13
+01-26 15:03:14.623 26910 26922 W m.snapwork.hdfc: ApkAssets: Deleting an ApkAssets object '<empty> and /data/app/~~-29u1ytr7AO1zigMsXzF3g==/com.android.vending-RJaF66mY_Z2xWMpIqwYiFA==/split_phonesky_data_loader.apk' with 1 weak references
+01-26 15:03:14.623 26910 26922 W m.snapwork.hdfc: ApkAssets: Deleting an ApkAssets object '<empty> and /data/app/~~-29u1ytr7AO1zigMsXzF3g==/com.android.vending-RJaF66mY_Z2xWMpIqwYiFA==/split_phonesky_data_loader.config.arm64_v8a.apk' with 1 weak references
+01-26 15:03:14.624 26910 26922 W m.snapwork.hdfc: ApkAssets: Deleting an ApkAssets object '<empty> and /data/app/~~-29u1ytr7AO1zigMsXzF3g==/com.android.vending-RJaF66mY_Z2xWMpIqwYiFA==/split_phonesky_webrtc_native_lib.apk' with 1 weak references
+01-26 15:03:14.624 26910 26922 W m.snapwork.hdfc: ApkAssets: Deleting an ApkAssets object '<empty> and /data/app/~~-29u1ytr7AO1zigMsXzF3g==/com.android.vending-RJaF66mY_Z2xWMpIqwYiFA==/split_phonesky_webrtc_native_lib.config.arm64_v8a.apk' with 1 weak references
+01-26 15:03:14.626  1054  1054 I SDM     : CoreInterface::HandleDisplayRequest: HandleDisplayRequest sendmessage:0, 13
+01-26 15:03:14.635  1054  1323 I SDM     : CoreInterface::HandleDisplayRequest: HandleDisplayRequest sendmessage:0, 13
+01-26 15:03:14.642  1054  1323 I SDM     : CoreInterface::HandleDisplayRequest: HandleDisplayRequest sendmessage:0, 13
+01-26 15:03:14.648  1837  2757 I SmartPower: com.snapwork.hdfc/10392(26910): background->idle(3001ms) R(service create com.snapwork.hdfc/com.lookout.acron.scheduler.internal.SchedulerBrokerIntentService) adj=905.
+01-26 15:03:14.651  1054  1323 I SDM     : CoreInterface::HandleDisplayRequest: HandleDisplayRequest sendmessage:0, 13
+01-26 15:03:14.660  1054  1323 I SDM     : CoreInterface::HandleDisplayRequest: HandleDisplayRequest sendmessage:0, 13
+01-26 15:03:14.669  1054  1323 I SDM     : CoreInterface::HandleDisplayRequest: HandleDisplayRequest sendmessage:0, 13
+01-26 15:03:14.676  1054  1323 I SDM     : CoreInterface::HandleDisplayRequest: HandleDisplayRequest sendmessage:0, 13
+01-26 15:03:14.684  1054  1323 I SDM     : CoreInterface::HandleDisplayRequest: HandleDisplayRequest sendmessage:0, 13
+01-26 15:03:14.692  1054  1323 I SDM     : CoreInterface::HandleDisplayRequest: HandleDisplayRequest sendmessage:0, 13
+01-26 15:03:14.701  1054  1323 I SDM     : CoreInterface::HandleDisplayRequest: HandleDisplayRequest sendmessage:0, 13
+01-26 15:03:14.710  1054  1323 I SDM     : CoreInterface::HandleDisplayRequest: HandleDisplayRequest sendmessage:0, 13
+01-26 15:03:14.718  1054  1323 I SDM     : CoreInterface::HandleDisplayRequest: HandleDisplayRequest sendmessage:0, 13
+01-26 15:03:14.725  1054  1323 I SDM     : CoreInterface::HandleDisplayRequest: HandleDisplayRequest sendmessage:0, 13
+01-26 15:03:14.735  1054  1054 I SDM     : CoreInterface::HandleDisplayRequest: HandleDisplayRequest sendmessage:0, 13
+01-26 15:03:14.742  1054  1054 I SDM     : CoreInterface::HandleDisplayRequest: HandleDisplayRequest sendmessage:0, 13
+01-26 15:03:14.751  1054  1054 I SDM     : CoreInterface::HandleDisplayRequest: HandleDisplayRequest sendmessage:0, 13
+01-26 15:03:14.760  1054  1054 I SDM     : CoreInterface::HandleDisplayRequest: HandleDisplayRequest sendmessage:0, 13
+01-26 15:03:14.769  1054  1054 I SDM     : CoreInterface::HandleDisplayRequest: HandleDisplayRequest sendmessage:0, 13
+01-26 15:03:14.777  1054  1054 I SDM     : CoreInterface::HandleDisplayRequest: HandleDisplayRequest sendmessage:0, 13
+01-26 15:03:14.786  1054  1054 I SDM     : CoreInterface::HandleDisplayRequest: HandleDisplayRequest sendmessage:0, 13
+01-26 15:03:14.792  1054  1054 I SDM     : CoreInterface::HandleDisplayRequest: HandleDisplayRequest sendmessage:0, 13
+01-26 15:03:14.800  1054  1054 I SDM     : CoreInterface::HandleDisplayRequest: HandleDisplayRequest sendmessage:0, 13
+01-26 15:03:14.801 26910 26910 W b       : type=1400 audit(0.0:5360487): avc:  denied  { getattr } for  path="/vendor/lib64/vendor.qti.hardware.embmssl@1.0-adapter-helper.so" dev="dm-11" ino=18489713 scontext=u:r:untrusted_app:s0:c136,c257,c512,c768 tcontext=u:object_r:vendor_file:s0 tclass=file permissive=0 app=com.snapwork.hdfc
+01-26 15:03:14.801 26910 26910 W b       : type=1400 audit(0.0:5360488): avc:  denied  { getattr } for  path="/vendor/lib64/vendor.qti.hardware.embmssl@1.0-adapter-helper.so" dev="dm-11" ino=18489713 scontext=u:r:untrusted_app:s0:c136,c257,c512,c768 tcontext=u:object_r:vendor_file:s0 tclass=file permissive=0 app=com.snapwork.hdfc
+01-26 15:03:14.801 26910 26910 W b       : type=1400 audit(0.0:5360489): avc:  denied  { getattr } for  path="/vendor/lib64/vendor.qti.hardware.embmssl@1.0-adapter-helper.so" dev="dm-11" ino=18489713 scontext=u:r:untrusted_app:s0:c136,c257,c512,c768 tcontext=u:object_r:vendor_file:s0 tclass=file permissive=0 app=com.snapwork.hdfc
+01-26 15:03:14.801 26910 26910 W b       : type=1400 audit(0.0:5360490): avc:  denied  { getattr } for  path="/vendor/lib64/vendor.qti.hardware.embmssl@1.0.so" dev="dm-11" ino=18546816 scontext=u:r:untrusted_app:s0:c136,c257,c512,c768 tcontext=u:object_r:vendor_file:s0 tclass=file permissive=0 app=com.snapwork.hdfc
+01-26 15:03:14.801 26910 26910 W b       : type=1400 audit(0.0:5360491): avc:  denied  { getattr } for  path="/vendor/lib64/vendor.qti.hardware.embmssl@1.0.so" dev="dm-11" ino=18546816 scontext=u:r:untrusted_app:s0:c136,c257,c512,c768 tcontext=u:object_r:vendor_file:s0 tclass=file permissive=0 app=com.snapwork.hdfc
+01-26 15:03:14.808  1054  1054 I SDM     : CoreInterface::HandleDisplayRequest: HandleDisplayRequest sendmessage:0, 13
+01-26 15:03:14.818  1054  1323 I SDM     : CoreInterface::HandleDisplayRequest: HandleDisplayRequest sendmessage:0, 13
+01-26 15:03:14.825  1054  1323 I SDM     : CoreInterface::HandleDisplayRequest: HandleDisplayRequest sendmessage:0, 13
+01-26 15:03:14.833  1054  1054 I SDM     : CoreInterface::HandleDisplayRequest: HandleDisplayRequest sendmessage:0, 13
+01-26 15:03:14.841 26910 27052 E GoogleApiManager: Failed to get service from broker. 
+01-26 15:03:14.841 26910 27052 E GoogleApiManager: java.lang.SecurityException: Unknown calling package name 'com.google.android.gms'.
+01-26 15:03:14.841 26910 27052 E GoogleApiManager: 	at android.os.Parcel.createExceptionOrNull(Parcel.java:3079)
+01-26 15:03:14.841 26910 27052 E GoogleApiManager: 	at android.os.Parcel.createException(Parcel.java:3063)
+01-26 15:03:14.841 26910 27052 E GoogleApiManager: 	at android.os.Parcel.readException(Parcel.java:3046)
+01-26 15:03:14.841 26910 27052 E GoogleApiManager: 	at android.os.Parcel.readException(Parcel.java:2988)
+01-26 15:03:14.841 26910 27052 E GoogleApiManager: 	at bdel.a(:com.google.android.gms@255034029@25.50.34 (190400-855735097):36)
+01-26 15:03:14.841 26910 27052 E GoogleApiManager: 	at bdcm.z(:com.google.android.gms@255034029@25.50.34 (190400-855735097):143)
+01-26 15:03:14.841 26910 27052 E GoogleApiManager: 	at bcin.run(:com.google.android.gms@255034029@25.50.34 (190400-855735097):42)
+01-26 15:03:14.841 26910 27052 E GoogleApiManager: 	at android.os.Handler.handleCallback(Handler.java:958)
+01-26 15:03:14.841 26910 27052 E GoogleApiManager: 	at android.os.Handler.dispatchMessage(Handler.java:99)
+01-26 15:03:14.841 26910 27052 E GoogleApiManager: 	at cpxj.mv(:com.google.android.gms@255034029@25.50.34 (190400-855735097):1)
+01-26 15:03:14.841 26910 27052 E GoogleApiManager: 	at cpxj.dispatchMessage(:com.google.android.gms@255034029@25.50.34 (190400-855735097):5)
+01-26 15:03:14.841 26910 27052 E GoogleApiManager: 	at android.os.Looper.loopOnce(Looper.java:222)
+01-26 15:03:14.841 26910 27052 E GoogleApiManager: 	at android.os.Looper.loop(Looper.java:314)
+01-26 15:03:14.841 26910 27052 E GoogleApiManager: 	at android.os.HandlerThread.run(HandlerThread.java:67)
+01-26 15:03:14.841 26910 27052 W GoogleApiManager: Not showing notification since connectionResult is not user-facing: ConnectionResult{statusCode=DEVELOPER_ERROR, resolution=null, message=null, clientMethodKey=null}
+01-26 15:03:14.842  1054  1323 I SDM     : CoreInterface::HandleDisplayRequest: HandleDisplayRequest sendmessage:0, 13
+01-26 15:03:14.850  1054  1323 I SDM     : CoreInterface::HandleDisplayRequest: HandleDisplayRequest sendmessage:0, 13
+01-26 15:03:14.859  1054  1054 I SDM     : CoreInterface::HandleDisplayRequest: HandleDisplayRequest sendmessage:0, 13
+01-26 15:03:14.867  1054  1054 I SDM     : CoreInterface::HandleDisplayRequest: HandleDisplayRequest sendmessage:0, 13
+01-26 15:03:14.875  1054  1323 I SDM     : CoreInterface::HandleDisplayRequest: HandleDisplayRequest sendmessage:0, 13
+01-26 15:03:14.878  1059  4632 E ANDR-PERF-LM: StatsProvider: stats_nl_error_callback() 115: NL SOC receive error: No such process
+01-26 15:03:14.878  1059  4632 E ANDR-PERF-LM: StatsProvider: sendRecvData() 272: nl_recvmsgs failed return=-12
+01-26 15:03:14.878  1059  4632 E ANDR-PERF-LM: StatsProvider: getPIDStats() 124: sendRecvData returned error = -4
+01-26 15:03:14.884  1054  1323 I SDM     : CoreInterface::HandleDisplayRequest: HandleDisplayRequest sendmessage:0, 13
+01-26 15:03:14.892  1054  1054 I SDM     : CoreInterface::HandleDisplayRequest: HandleDisplayRequest sendmessage:0, 13
+01-26 15:03:14.900  1054  1054 I SDM     : CoreInterface::HandleDisplayRequest: HandleDisplayRequest sendmessage:0, 13
+01-26 15:03:14.910  1054  1054 I SDM     : CoreInterface::HandleDisplayRequest: HandleDisplayRequest sendmessage:0, 13
+01-26 15:03:14.917  1054  1054 I SDM     : CoreInterface::HandleDisplayRequest: HandleDisplayRequest sendmessage:0, 13
+01-26 15:03:14.926  1054  1054 I SDM     : CoreInterface::HandleDisplayRequest: HandleDisplayRequest sendmessage:0, 13
+01-26 15:03:14.935  1054  1054 I SDM     : CoreInterface::HandleDisplayRequest: HandleDisplayRequest sendmessage:0, 13
+01-26 15:03:14.943  1054  1054 I SDM     : CoreInterface::HandleDisplayRequest: HandleDisplayRequest sendmessage:0, 13
+01-26 15:03:14.952  1054  1054 I SDM     : CoreInterface::HandleDisplayRequest: HandleDisplayRequest sendmessage:0, 13
+01-26 15:03:14.960  1054  1054 I SDM     : CoreInterface::HandleDisplayRequest: HandleDisplayRequest sendmessage:0, 13
+01-26 15:03:14.970  1054  1054 I SDM     : CoreInterface::HandleDisplayRequest: HandleDisplayRequest sendmessage:0, 13
+01-26 15:03:14.975  1054  1054 I SDM     : CoreInterface::HandleDisplayRequest: HandleDisplayRequest sendmessage:0, 13
+01-26 15:03:14.984  1054  1054 I SDM     : CoreInterface::HandleDisplayRequest: HandleDisplayRequest sendmessage:0, 13
+01-26 15:03:14.993  1054  1054 I SDM     : CoreInterface::HandleDisplayRequest: HandleDisplayRequest sendmessage:0, 13
+01-26 15:03:15.002  1054  1054 I SDM     : CoreInterface::HandleDisplayRequest: HandleDisplayRequest sendmessage:0, 13
+01-26 15:03:15.010  1054  1323 I SDM     : CoreInterface::HandleDisplayRequest: HandleDisplayRequest sendmessage:0, 13
+01-26 15:03:15.017  1054  1323 I SDM     : CoreInterface::HandleDisplayRequest: HandleDisplayRequest sendmessage:0, 13
+01-26 15:03:15.136 28947 28947 D BoundBrokerSvc: onRebind: Intent { act=com.google.android.gms.libs.gmscorelogger.service.START dat=chimera-action:/... cmp=com.google.android.gms/.chimera.PersistentDirectBootAwareApiService }
+01-26 15:03:15.178  1059  4632 E ANDR-PERF-LM: StatsProvider: stats_nl_error_callback() 115: NL SOC receive error: No such process
+01-26 15:03:15.179  1059  4632 E ANDR-PERF-LM: StatsProvider: sendRecvData() 272: nl_recvmsgs failed return=-12
+01-26 15:03:15.179  1059  4632 E ANDR-PERF-LM: StatsProvider: getPIDStats() 124: sendRecvData returned error = -4
+01-26 15:03:15.266  5722  5996 I AudioManager: In isBluetoothScoOn() calling application: com.huaqin.sarcontroller
+01-26 15:03:15.266  1837  4140 D AS.BtHelper: isBluetoothScoOn() mBluetoothHeadset is null: true
+01-26 15:03:15.266  1837  4140 V AS.AudioDeviceBroker: isBluetoothScoOn return false when sco/ble device is not connect.
+01-26 15:03:15.266  5722  5996 I AudioManager: In isSpeakerphoneOn() calling application: com.huaqin.sarcontroller
+01-26 15:03:15.267  1837  4140 D AS.BtHelper: isBluetoothScoOn() mBluetoothHeadset is null: true
+01-26 15:03:15.267  1837  4140 V AS.AudioDeviceBroker: requestedCommunicationDevice: null mode owner pid: 0 crc: null
+01-26 15:03:15.390 26910 26910 I Lookout_internal: [sdk-core-security] SdkListener: RootDetectionStatus = RootDetectionStatus{category=PROC_MEM_SCAN_ZYGISK_LSPOSED, results=[], assessmentId=null, guid=null, detectedAt=0, resolvedAt=0, secure=true, firmwareClassification=[], aggregateSecure=true}, it took 7119 ms
+01-26 15:03:15.392 26910 27310 W Lookout_internal: OTA contains an unknown root detection rule. Likely this means that a new mechanism has been introduced that this version of the client doesn't knowabout. Ignoring, as there is nothing we can do with this rule.
+01-26 15:03:15.392 26910 27310 W Lookout_internal: [root-detection] Unable to process OTA firmware rule: id 22
+01-26 15:03:15.393 26910 27310 W Lookout_internal: OTA contains an unknown root detection rule. Likely this means that a new mechanism has been introduced that this version of the client doesn't knowabout. Ignoring, as there is nothing we can do with this rule.
+01-26 15:03:15.393 26910 27310 W Lookout_internal: [root-detection] Unable to process OTA firmware rule: id 23
+01-26 15:03:15.393 26910 27310 W Lookout_internal: OTA contains an unknown root detection rule. Likely this means that a new mechanism has been introduced that this version of the client doesn't knowabout. Ignoring, as there is nothing we can do with this rule.
+01-26 15:03:15.394 26910 27310 W Lookout_internal: [root-detection] Unable to process OTA firmware rule: id 24
+01-26 15:03:15.394 26910 27310 W Lookout_internal: OTA contains an unknown root detection rule. Likely this means that a new mechanism has been introduced that this version of the client doesn't knowabout. Ignoring, as there is nothing we can do with this rule.
+01-26 15:03:15.394 26910 27310 W Lookout_internal: [root-detection] Unable to process OTA firmware rule: id 25
+01-26 15:03:15.479  1059  4632 E ANDR-PERF-LM: StatsProvider: stats_nl_error_callback() 115: NL SOC receive error: No such process
+01-26 15:03:15.479  1059  4632 E ANDR-PERF-LM: StatsProvider: sendRecvData() 272: nl_recvmsgs failed return=-12
+01-26 15:03:15.479  1059  4632 E ANDR-PERF-LM: StatsProvider: getPIDStats() 124: sendRecvData returned error = -4
+01-26 15:03:15.638 29458 29458 D BoundBrokerSvc: onUnbind: Intent { act=com.google.android.gms.measurement.START pkg=com.google.android.gms }
+01-26 15:03:15.780  1059  4632 E ANDR-PERF-LM: StatsProvider: stats_nl_error_callback() 115: NL SOC receive error: No such process
+01-26 15:03:15.780  1059  4632 E ANDR-PERF-LM: StatsProvider: sendRecvData() 272: nl_recvmsgs failed return=-12
+01-26 15:03:15.780  1059  4632 E ANDR-PERF-LM: StatsProvider: getPIDStats() 124: sendRecvData returned error = -4
+01-26 15:03:15.867 26910 26922 W m.snapwork.hdfc: ApkAssets: Deleting an ApkAssets object '<empty> and /data/app/~~-1DwRP3FtTRz9Qq0cDtq-A==/com.google.android.apps.maps-JhHLjMfNGlg-He5SgT_d_Q==/base.apk' with 1 weak references
+01-26 15:03:15.868 26910 26922 W m.snapwork.hdfc: ApkAssets: Deleting an ApkAssets object '<empty> and /data/app/~~-1DwRP3FtTRz9Qq0cDtq-A==/com.google.android.apps.maps-JhHLjMfNGlg-He5SgT_d_Q==/split_config.arm64_v8a.apk' with 1 weak references
+01-26 15:03:15.868 26910 26922 W m.snapwork.hdfc: ApkAssets: Deleting an ApkAssets object '<empty> and /data/app/~~-1DwRP3FtTRz9Qq0cDtq-A==/com.google.android.apps.maps-JhHLjMfNGlg-He5SgT_d_Q==/split_config.bn.apk' with 1 weak references
+01-26 15:03:15.868 26910 26922 W m.snapwork.hdfc: ApkAssets: Deleting an ApkAssets object '<empty> and /data/app/~~-1DwRP3FtTRz9Qq0cDtq-A==/com.google.android.apps.maps-JhHLjMfNGlg-He5SgT_d_Q==/split_config.en.apk' with 1 weak references
+01-26 15:03:15.868 26910 26922 W m.snapwork.hdfc: ApkAssets: Deleting an ApkAssets object '<empty> and /data/app/~~-1DwRP3FtTRz9Qq0cDtq-A==/com.google.android.apps.maps-JhHLjMfNGlg-He5SgT_d_Q==/split_config.gu.apk' with 1 weak references
+01-26 15:03:15.868 26910 26922 W m.snapwork.hdfc: ApkAssets: Deleting an ApkAssets object '<empty> and /data/app/~~-1DwRP3FtTRz9Qq0cDtq-A==/com.google.android.apps.maps-JhHLjMfNGlg-He5SgT_d_Q==/split_config.hi.apk' with 1 weak references
+01-26 15:03:15.868 26910 26922 W m.snapwork.hdfc: ApkAssets: Deleting an ApkAssets object '<empty> and /data/app/~~-1DwRP3FtTRz9Qq0cDtq-A==/com.google.android.apps.maps-JhHLjMfNGlg-He5SgT_d_Q==/split_config.kn.apk' with 1 weak references
+01-26 15:03:15.869 26910 26922 W m.snapwork.hdfc: ApkAssets: Deleting an ApkAssets object '<empty> and /data/app/~~-1DwRP3FtTRz9Qq0cDtq-A==/com.google.android.apps.maps-JhHLjMfNGlg-He5SgT_d_Q==/split_config.ml.apk' with 1 weak references
+01-26 15:03:15.869 26910 26922 W m.snapwork.hdfc: ApkAssets: Deleting an ApkAssets object '<empty> and /data/app/~~-1DwRP3FtTRz9Qq0cDtq-A==/com.google.android.apps.maps-JhHLjMfNGlg-He5SgT_d_Q==/split_config.mr.apk' with 1 weak references
+01-26 15:03:15.869 26910 26922 W m.snapwork.hdfc: ApkAssets: Deleting an ApkAssets object '<empty> and /data/app/~~-1DwRP3FtTRz9Qq0cDtq-A==/com.google.android.apps.maps-JhHLjMfNGlg-He5SgT_d_Q==/split_config.pa.apk' with 1 weak references
+01-26 15:03:15.869 26910 26922 W m.snapwork.hdfc: ApkAssets: Deleting an ApkAssets object '<empty> and /data/app/~~-1DwRP3FtTRz9Qq0cDtq-A==/com.google.android.apps.maps-JhHLjMfNGlg-He5SgT_d_Q==/split_config.ta.apk' with 1 weak references
+01-26 15:03:15.870 26910 26922 W m.snapwork.hdfc: ApkAssets: Deleting an ApkAssets object '<empty> and /data/app/~~-1DwRP3FtTRz9Qq0cDtq-A==/com.google.android.apps.maps-JhHLjMfNGlg-He5SgT_d_Q==/split_config.te.apk' with 1 weak references
+01-26 15:03:15.870 26910 26922 W m.snapwork.hdfc: ApkAssets: Deleting an ApkAssets object '<empty> and /data/app/~~-1DwRP3FtTRz9Qq0cDtq-A==/com.google.android.apps.maps-JhHLjMfNGlg-He5SgT_d_Q==/split_config.xxhdpi.apk' with 1 weak references
+01-26 15:03:15.901 26910 26910 W er.filesystem.c: type=1400 audit(0.0:5361448): avc:  denied  { getattr } for  path="/system_ext/etc/selinux/system_ext_hwservice_contexts" dev="dm-9" ino=1099 scontext=u:r:untrusted_app:s0:c136,c257,c512,c768 tcontext=u:object_r:hwservice_contexts_file:s0 tclass=file permissive=0 app=com.snapwork.hdfc
+01-26 15:03:15.909 26910 26910 W er.filesystem.c: type=1400 audit(0.0:5361449): avc:  denied  { getattr } for  path="/system_ext/etc/selinux/system_ext_hwservice_contexts" dev="dm-9" ino=1099 scontext=u:r:untrusted_app:s0:c136,c257,c512,c768 tcontext=u:object_r:hwservice_contexts_file:s0 tclass=file permissive=0 app=com.snapwork.hdfc
+01-26 15:03:15.909 26910 26910 W er.filesystem.c: type=1400 audit(0.0:5361450): avc:  denied  { getattr } for  path="/system_ext/etc/selinux/system_ext_hwservice_contexts" dev="dm-9" ino=1099 scontext=u:r:untrusted_app:s0:c136,c257,c512,c768 tcontext=u:object_r:hwservice_contexts_file:s0 tclass=file permissive=0 app=com.snapwork.hdfc
+01-26 15:03:15.909 26910 26910 W er.filesystem.c: type=1400 audit(0.0:5361451): avc:  denied  { getattr } for  path="/system_ext/etc/selinux/system_ext_hwservice_contexts" dev="dm-9" ino=1099 scontext=u:r:untrusted_app:s0:c136,c257,c512,c768 tcontext=u:object_r:hwservice_contexts_file:s0 tclass=file permissive=0 app=com.snapwork.hdfc
+01-26 15:03:15.909 26910 26910 W er.filesystem.c: type=1400 audit(0.0:5361452): avc:  denied  { getattr } for  path="/system_ext/etc/selinux/system_ext_mac_permissions.xml" dev="dm-9" ino=1100 scontext=u:r:untrusted_app:s0:c136,c257,c512,c768 tcontext=u:object_r:mac_perms_file:s0 tclass=file permissive=0 app=com.snapwork.hdfc
+01-26 15:03:16.080  1059  4632 E ANDR-PERF-LM: StatsProvider: stats_nl_error_callback() 115: NL SOC receive error: No such process
+01-26 15:03:16.080  1059  4632 E ANDR-PERF-LM: StatsProvider: sendRecvData() 272: nl_recvmsgs failed return=-12
+01-26 15:03:16.080  1059  4632 E ANDR-PERF-LM: StatsProvider: getPIDStats() 124: sendRecvData returned error = -4
+01-26 15:03:16.269  5722  5996 I AudioManager: In isBluetoothScoOn() calling application: com.huaqin.sarcontroller
+01-26 15:03:16.270  1837  2541 D AS.BtHelper: isBluetoothScoOn() mBluetoothHeadset is null: true
+01-26 15:03:16.270  1837  2541 V AS.AudioDeviceBroker: isBluetoothScoOn return false when sco/ble device is not connect.
+01-26 15:03:16.270  5722  5996 I AudioManager: In isSpeakerphoneOn() calling application: com.huaqin.sarcontroller
+01-26 15:03:16.271  1837  2541 D AS.BtHelper: isBluetoothScoOn() mBluetoothHeadset is null: true
+01-26 15:03:16.271  1837  2541 V AS.AudioDeviceBroker: requestedCommunicationDevice: null mode owner pid: 0 crc: null
+01-26 15:03:16.381  1059  4632 E ANDR-PERF-LM: StatsProvider: stats_nl_error_callback() 115: NL SOC receive error: No such process
+01-26 15:03:16.381  1059  4632 E ANDR-PERF-LM: StatsProvider: sendRecvData() 272: nl_recvmsgs failed return=-12
+01-26 15:03:16.381  1059  4632 E ANDR-PERF-LM: StatsProvider: getPIDStats() 124: sendRecvData returned error = -4
+01-26 15:03:16.409 26910 26994 W Bundle  : Key android.max_aspect expected Float but value was a java.lang.Integer.  The default value 0.0 was returned.
+01-26 15:03:16.411 26910 26994 W Bundle  : Attempt to cast generated internal exception:
+01-26 15:03:16.411 26910 26994 W Bundle  : java.lang.ClassCastException: java.lang.Integer cannot be cast to java.lang.Float
+01-26 15:03:16.411 26910 26994 W Bundle  : 	at android.os.BaseBundle.getFloat(BaseBundle.java:1364)
+01-26 15:03:16.411 26910 26994 W Bundle  : 	at android.os.Bundle.getFloat(Bundle.java:798)
+01-26 15:03:16.411 26910 26994 W Bundle  : 	at android.os.BaseBundle.getFloat(BaseBundle.java:1346)
+01-26 15:03:16.411 26910 26994 W Bundle  : 	at android.os.Bundle.getFloat(Bundle.java:785)
+01-26 15:03:16.681  1059  4632 E ANDR-PERF-LM: StatsProvider: stats_nl_error_callback() 115: NL SOC receive error: No such process
+01-26 15:03:16.681  1059  4632 E ANDR-PERF-LM: StatsProvider: sendRecvData() 272: nl_recvmsgs failed return=-12
+01-26 15:03:16.681  1059  4632 E ANDR-PERF-LM: StatsProvider: getPIDStats() 124: sendRecvData returned error = -4
+01-26 15:03:16.909 26910 26910 W b       : type=1400 audit(0.0:5363108): avc:  denied  { getattr } for  path="/vendor/lib64/hw/camera.qcom.so" dev="dm-11" ino=11260288 scontext=u:r:untrusted_app:s0:c136,c257,c512,c768 tcontext=u:object_r:vendor_file:s0 tclass=file permissive=0 app=com.snapwork.hdfc
+01-26 15:03:16.909 26910 26910 W b       : type=1400 audit(0.0:5363109): avc:  denied  { getattr } for  path="/vendor/lib64/hw/camera.qcom.so" dev="dm-11" ino=11260288 scontext=u:r:untrusted_app:s0:c136,c257,c512,c768 tcontext=u:object_r:vendor_file:s0 tclass=file permissive=0 app=com.snapwork.hdfc
+01-26 15:03:16.909 26910 26910 W b       : type=1400 audit(0.0:5363110): avc:  denied  { getattr } for  path="/vendor/lib64/hw/com.dsi.ant@1.0-impl.so" dev="dm-11" ino=11260472 scontext=u:r:untrusted_app:s0:c136,c257,c512,c768 tcontext=u:object_r:vendor_file:s0 tclass=file permissive=0 app=com.snapwork.hdfc
+01-26 15:03:16.909 26910 26910 W b       : type=1400 audit(0.0:5363111): avc:  denied  { getattr } for  path="/vendor/lib64/hw/com.dsi.ant@1.0-impl.so" dev="dm-11" ino=11260472 scontext=u:r:untrusted_app:s0:c136,c257,c512,c768 tcontext=u:object_r:vendor_file:s0 tclass=file permissive=0 app=com.snapwork.hdfc
+01-26 15:03:16.909 26910 26910 W b       : type=1400 audit(0.0:5363112): avc:  denied  { getattr } for  path="/vendor/lib64/hw/com.dsi.ant@1.0-impl.so" dev="dm-11" ino=11260472 scontext=u:r:untrusted_app:s0:c136,c257,c512,c768 tcontext=u:object_r:vendor_file:s0 tclass=file permissive=0 app=com.snapwork.hdfc
+01-26 15:03:16.982  1059  4632 E ANDR-PERF-LM: StatsProvider: stats_nl_error_callback() 115: NL SOC receive error: No such process
+01-26 15:03:16.982  1059  4632 E ANDR-PERF-LM: StatsProvider: sendRecvData() 272: nl_recvmsgs failed return=-12
+01-26 15:03:16.982  1059  4632 E ANDR-PERF-LM: StatsProvider: getPIDStats() 124: sendRecvData returned error = -4
+01-26 15:03:17.022  1837  1837 D UiModeManager: updateConfigurationLocked: mDockState=0; mCarMode=false; mCar=false; mPowerSave=false; mOverrideNightModeOn=false; mOverrideNightModeOff=false; mComputedNightMode=true; mNightMode=2; uiMode=44
+01-26 15:03:17.024  3175  3175 D QtiCarrierConfigHelper: WARNING, no carrier configs on phone Id: 1
+01-26 15:03:17.026  3160  3160 D DeviceStatisticsService: onReceive: action= android.intent.action.BATTERY_CHANGED
+01-26 15:03:17.027  8561  8846 D PowerCheckerService: onBatteryChanged, mBatteryLevel = 98, status = 2, level = 98, plug = 2, scale = 100
+01-26 15:03:17.027  8020  8020 I PowerUtils: getSurfaceTemprature temp: 31
+01-26 15:03:17.027  8561  9654 D PowerKeeper.Thermal: mBatteryTemperature: 30
+01-26 15:03:17.027  8020  8020 I PowerSaveService: onReceive: android.intent.action.BATTERY_CHANGED
+01-26 15:03:17.027  8020  8020 I PowerNoticeUI: handleBatteryChanged oldPlugType 2 mPlugType 2 oldBatteryLevel 98 mBatteryLevel 98 temperature 300
+01-26 15:03:17.027  8020  8020 W libc    : Access denied finding property "persist.vendor.battery.erp"
+01-26 15:03:17.027  8020  8020 I ChargerBatteryIntelligenceReceiver: onBatteryChanged temperature：30,plugType:2
+01-26 15:03:17.029  3160  3160 V DeviceStatisticsService: chargerType=2 batteryLevel=98 totalBatteryCapacity=4700
+01-26 15:03:17.029  8020 11943 I android_os_HwBinder: HwBinder: Starting thread pool for getting: vendor.xiaomi.hardware.micharge@1.0::IMiCharge/default
+01-26 15:03:17.030  1072  1156 E vendor.xiaomi.hardware.micharge@1.0-service: Failed to open node /sys/class/qcom-battery/night_charging
+01-26 15:03:17.030  1072  1156 I vendor.xiaomi.hardware.micharge@1.0-service: ReadFilePathValue path = /sys/class/qcom-battery/night_charging value = 
+01-26 15:03:17.030  8020 11943 I ChargeProtectionUtils: getNightChargingState: 
+01-26 15:03:17.273  5722  5996 I AudioManager: In isBluetoothScoOn() calling application: com.huaqin.sarcontroller
+01-26 15:03:17.274  1837  7679 D AS.BtHelper: isBluetoothScoOn() mBluetoothHeadset is null: true
+01-26 15:03:17.274  1837  7679 V AS.AudioDeviceBroker: isBluetoothScoOn return false when sco/ble device is not connect.
+01-26 15:03:17.274  5722  5996 I AudioManager: In isSpeakerphoneOn() calling application: com.huaqin.sarcontroller
+01-26 15:03:17.274  1837  7679 D AS.BtHelper: isBluetoothScoOn() mBluetoothHeadset is null: true
+01-26 15:03:17.275  1837  7679 V AS.AudioDeviceBroker: requestedCommunicationDevice: null mode owner pid: 0 crc: null
+01-26 15:03:17.282  1059  4632 E ANDR-PERF-LM: StatsProvider: stats_nl_error_callback() 115: NL SOC receive error: No such process
+01-26 15:03:17.283  1059  4632 E ANDR-PERF-LM: StatsProvider: sendRecvData() 272: nl_recvmsgs failed return=-12
+01-26 15:03:17.283  1059  4632 E ANDR-PERF-LM: StatsProvider: getPIDStats() 124: sendRecvData returned error = -4
+01-26 15:03:17.481  1837  2588 I SmartPower: com.google.android.gms.unstable/10168(22318): idle->background(29615ms) R(alarm start) adj=800.
+01-26 15:03:17.481  1837  2588 I SmartPower: com.google.process.gservices/10168(16491): idle->background(17985ms) R(alarm start) adj=925.
+01-26 15:03:17.482  1837  2588 D ActivityManager: checkAllowBackground: uid=10168 pkg=com.google.android.gms rec=UidRecord{bca8711 u0a168 BFGS change:procadj procs:0 seq(7757287,7628272)} caps=LCMNFU always=true idle=false
+01-26 15:03:17.482  1837  2588 I ActivityManager: App 10168/com.google.android.gms targets O+, restricted
+01-26 15:03:17.482  1837  2588 D ActivityManager: checkAllowBackground: uid=10168 pkg=com.google.android.gms startMode=2 onallowlist=true onallowlist(ei)=true
+01-26 15:03:17.482  1837  2588 D AlarmManager: mBroadcastRefCount -> 1
+01-26 15:03:17.483  1837  2263 D ActivityManager: checkAllowBackground: uid=10168 pkg=com.google.android.gms rec=UidRecord{bca8711 u0a168 BFGS change:procadj procs:0 seq(7757287,7628272)} caps=LCMNFU always=true idle=false
+01-26 15:03:17.483  1837  2263 I ActivityManager: App 10168/com.google.android.gms targets O+, restricted
+01-26 15:03:17.483  1837  2263 D ActivityManager: checkAllowBackground: uid=10168 pkg=com.google.android.gms startMode=2 onallowlist=true onallowlist(ei)=true
+01-26 15:03:17.484  1837  2588 I whetstone.activity: Power Event callback listener is empty for resId=128
+01-26 15:03:17.484  1837  2588 D BatteryStatsManagerStub: notifyEvent for resId=128 used 1ms
+01-26 15:03:17.484  1837  2588 D AlarmManager: mBroadcastRefCount -> 2
+01-26 15:03:17.489  1837  2541 E AnrScenarioRecongition: updateSystemPSI: java.lang.ArrayIndexOutOfBoundsException: length=1; index=1
+01-26 15:03:17.492  1837  1837 D ActivityManager: checkAllowBackground: uid=1000 pkg=android rec=UidRecord{3e4b384 1000 PER  fgServices change:procadj procs:0 seq(7757210,7743717)} caps=LCMNFU always=false idle=false
+01-26 15:03:17.492  1837  2541 D ActivityManager: checkAllowBackground: uid=10168 pkg=com.google.android.gms rec=UidRecord{bca8711 u0a168 BFGS change:procadj procs:0 seq(7757288,7628272)} caps=LCMNFU always=false idle=false
+01-26 15:03:17.494  1837  2556 D ActivityManager: checkAllowBackground: uid=10256 pkg=com.snapchat.android rec=UidRecord{fd43527 u0a256 TRNB bg:+8m57s31ms idle change:procadj procs:0 seq(7757159,7742377)} caps=------ always=false idle=true
+01-26 15:03:17.494  1837  1837 D AlarmManager: mBroadcastRefCount -> 1
+01-26 15:03:17.495  1837  1837 D AlarmManager: mPendingIntent -> null
+01-26 15:03:17.500  1837  1837 D AlarmManager: mBroadcastRefCount -> 0
+01-26 15:03:17.500  1837  1837 D AlarmManager: mPendingIntent -> PendingIntent{2e4710b: PendingIntentRecord{30a1d9a com.google.android.gms/com.google.android.gms.scheduler broadcastIntent}}
+01-26 15:03:17.505  1837  4140 D ActivityManager: checkAllowBackground: uid=10168 pkg=com.google.android.gms rec=UidRecord{bca8711 u0a168 BFGS change:procadj procs:0 seq(7757289,7628272)} caps=LCMNFU always=false idle=false
+01-26 15:03:17.514  1837  2263 I SmartPower: com.ht.ottplay/10501(27120): idle->background(3661ms) R(broadcast start Intent { act=android.intent.action.BATTERY_CHANGED flg=0x60000010 (has extras) }) adj=905.
+01-26 15:03:17.523  1837  4140 D ActivityManager: checkAllowBackground: uid=10168 pkg=com.google.android.gms rec=UidRecord{bca8711 u0a168 BFGS change:procadj procs:0 seq(7757289,7628272)} caps=LCMNFU always=false idle=false
+01-26 15:03:17.525  1837  7679 W ActivityManager: Unable to start service Intent { act=com.google.android.gms.gcm.ACTION_TASK_READY cmp=com.google.android.gms/.auth.account.be.legacy.AuthCronService } U=999: not found and we try start service as user owner
+01-26 15:03:17.541 28947 27119 I NetworkScheduler.Stats: (REDACTED) Task %s/%s started execution. cause:%s exec_start_elapsed_seconds: %s
+01-26 15:03:17.561 28947 27116 I NetworkScheduler.Stats: (REDACTED) Task %s/%s finished executing. cause:%s result: %s elapsed_millis: %s uptime_millis: %s exec_start_elapsed_seconds: %s
+01-26 15:03:17.570  1837  7679 D ActivityManager: checkAllowBackground: uid=10168 pkg=com.google.android.gms rec=UidRecord{bca8711 u0a168 BFGS change:procadj procs:0 seq(7757292,7628272)} caps=LCMNFU always=false idle=false
+01-26 15:03:17.583  1059  4632 E ANDR-PERF-LM: StatsProvider: stats_nl_error_callback() 115: NL SOC receive error: No such process
+01-26 15:03:17.583  1059  4632 E ANDR-PERF-LM: StatsProvider: sendRecvData() 272: nl_recvmsgs failed return=-12
+01-26 15:03:17.583  1059  4632 E ANDR-PERF-LM: StatsProvider: getPIDStats() 124: sendRecvData returned error = -4
+01-26 15:03:17.589  1837  4140 D ActivityManager: checkAllowBackground: uid=10168 pkg=com.google.android.gms rec=UidRecord{bca8711 u0a168 BFGS change:procadj procs:0 seq(7757292,7628272)} caps=LCMNFU always=false idle=false
+01-26 15:03:17.596  1837  1937 D HighMemoryManager: Java Memory used=118M max=512M. is system: true
+01-26 15:03:17.596  1837  1937 V HighMemoryManager: Check mem usage finished! Next check delay: 0
+01-26 15:03:17.831  1111  1111 I MI-SF   : surfaceflinger setAffinity mode=1
+01-26 15:03:17.832  1111  1111 I MI-SF   : surfaceflinger setreAffinity reTid=1341
+01-26 15:03:17.884  1059  4632 E ANDR-PERF-LM: StatsProvider: stats_nl_error_callback() 115: NL SOC receive error: No such process
+01-26 15:03:17.884  1059  4632 E ANDR-PERF-LM: StatsProvider: sendRecvData() 272: nl_recvmsgs failed return=-12
+01-26 15:03:17.884  1059  4632 E ANDR-PERF-LM: StatsProvider: getPIDStats() 124: sendRecvData returned error = -4
+01-26 15:03:17.913 26910 26910 W pool-25-thread-: type=1400 audit(0.0:5363632): avc:  denied  { getattr } for  path="/proc/844" dev="proc" ino=79990888 scontext=u:r:untrusted_app:s0:c136,c257,c512,c768 tcontext=u:r:rild:s0 tclass=dir permissive=0 app=com.snapwork.hdfc
+01-26 15:03:18.153 26910 27310 D [root-detection-native] : Found .bss section at 0xc000 in /apex/com.android.art/lib64/libnativebridge.so
+01-26 15:03:18.155 26910 26910 I Lookout_internal: [sdk-core-security] SdkListener: RootDetectionStatus = RootDetectionStatus{category=PROC_MEM_SCAN_ZYGISK_HAD_ERROR, results=[], assessmentId=null, guid=null, detectedAt=0, resolvedAt=0, secure=true, firmwareClassification=[], aggregateSecure=true}, it took 9884 ms
+01-26 15:03:18.179   641 27261 I keystore2: system/security/keystore2/src/watchdog.rs:319 - Watchdog thread idle -> terminating. Have a great day.
+01-26 15:03:18.184  1059  4632 E ANDR-PERF-LM: StatsProvider: stats_nl_error_callback() 115: NL SOC receive error: No such process
+01-26 15:03:18.184  1059  4632 E ANDR-PERF-LM: StatsProvider: sendRecvData() 272: nl_recvmsgs failed return=-12
+01-26 15:03:18.184  1059  4632 E ANDR-PERF-LM: StatsProvider: getPIDStats() 124: sendRecvData returned error = -4
+01-26 15:03:18.197 26910 26910 W b       : type=1400 audit(0.0:5363633): avc:  denied  { getattr } for  path="/vendor/lib/camera/components/com.qti.camx.chiiqutils.so" dev="dm-11" ino=3641981 scontext=u:r:untrusted_app:s0:c136,c257,c512,c768 tcontext=u:object_r:vendor_file:s0 tclass=file permissive=0 app=com.snapwork.hdfc
+01-26 15:03:18.197 26910 26910 W er.filesystem.c: type=1400 audit(0.0:5363634): avc:  denied  { getattr } for  path="/vendor/lib/camera/components/com.qti.camx.chiiqutils.so" dev="dm-11" ino=3641981 scontext=u:r:untrusted_app:s0:c136,c257,c512,c768 tcontext=u:object_r:vendor_file:s0 tclass=file permissive=0 app=com.snapwork.hdfc
+01-26 15:03:18.197 26910 26910 W b       : type=1400 audit(0.0:5363635): avc:  denied  { getattr } for  path="/vendor/lib/camera/components/com.qti.camx.chiiqutils.so" dev="dm-11" ino=3641981 scontext=u:r:untrusted_app:s0:c136,c257,c512,c768 tcontext=u:object_r:vendor_file:s0 tclass=file permissive=0 app=com.snapwork.hdfc
+01-26 15:03:18.197 26910 26910 W b       : type=1400 audit(0.0:5363636): avc:  denied  { getattr } for  path="/vendor/lib/camera/components/com.qti.camx.chiiqutils.so" dev="dm-11" ino=3641981 scontext=u:r:untrusted_app:s0:c136,c257,c512,c768 tcontext=u:object_r:vendor_file:s0 tclass=file permissive=0 app=com.snapwork.hdfc
+01-26 15:03:18.277  5722  5996 I AudioManager: In isBluetoothScoOn() calling application: com.huaqin.sarcontroller
+01-26 15:03:18.277  1837  7679 D AS.BtHelper: isBluetoothScoOn() mBluetoothHeadset is null: true
+01-26 15:03:18.278  1837  7679 V AS.AudioDeviceBroker: isBluetoothScoOn return false when sco/ble device is not connect.
+01-26 15:03:18.278  5722  5996 I AudioManager: In isSpeakerphoneOn() calling application: com.huaqin.sarcontroller
+01-26 15:03:18.278  1837  7679 D AS.BtHelper: isBluetoothScoOn() mBluetoothHeadset is null: true
+01-26 15:03:18.278  1837  7679 V AS.AudioDeviceBroker: requestedCommunicationDevice: null mode owner pid: 0 crc: null
+01-26 15:03:18.485  1059  4632 E ANDR-PERF-LM: StatsProvider: stats_nl_error_callback() 115: NL SOC receive error: No such process
+01-26 15:03:18.485  1059  4632 E ANDR-PERF-LM: StatsProvider: sendRecvData() 272: nl_recvmsgs failed return=-12
+01-26 15:03:18.485  1059  4632 E ANDR-PERF-LM: StatsProvider: getPIDStats() 124: sendRecvData returned error = -4
+01-26 15:03:18.513  1837  7679 D ActivityManager: checkAllowBackground: uid=10256 pkg=com.snapchat.android rec=UidRecord{fd43527 u0a256 TRNB bg:+8m58s50ms idle change:procadj procs:0 seq(7757159,7742377)} caps=------ always=false idle=true
+01-26 15:03:18.666  1837  1837 D UiModeManager: updateConfigurationLocked: mDockState=0; mCarMode=false; mCar=false; mPowerSave=false; mOverrideNightModeOn=false; mOverrideNightModeOff=false; mComputedNightMode=true; mNightMode=2; uiMode=44
+01-26 15:03:18.667  3175  3175 D QtiCarrierConfigHelper: WARNING, no carrier configs on phone Id: 1
+01-26 15:03:18.669  3160  3160 D DeviceStatisticsService: onReceive: action= android.intent.action.BATTERY_CHANGED
+01-26 15:03:18.671  8561  8846 D PowerCheckerService: onBatteryChanged, mBatteryLevel = 98, status = 2, level = 98, plug = 2, scale = 100
+01-26 15:03:18.671  3160  3160 V DeviceStatisticsService: chargerType=2 batteryLevel=98 totalBatteryCapacity=4700
+01-26 15:03:18.672  8561  9654 D PowerKeeper.Thermal: mBatteryTemperature: 30
+01-26 15:03:18.673  8020  8020 I PowerUtils: getSurfaceTemprature temp: 31
+01-26 15:03:18.673  8020  8020 I PowerSaveService: onReceive: android.intent.action.BATTERY_CHANGED
+01-26 15:03:18.673  8020  8020 I PowerNoticeUI: handleBatteryChanged oldPlugType 2 mPlugType 2 oldBatteryLevel 98 mBatteryLevel 98 temperature 300
+01-26 15:03:18.674  8020  8020 W libc    : Access denied finding property "persist.vendor.battery.erp"
+01-26 15:03:18.674  8020  8020 I ChargerBatteryIntelligenceReceiver: onBatteryChanged temperature：30,plugType:2
+01-26 15:03:18.675  8020  9962 I android_os_HwBinder: HwBinder: Starting thread pool for getting: vendor.xiaomi.hardware.micharge@1.0::IMiCharge/default
+01-26 15:03:18.676  1072  1156 E vendor.xiaomi.hardware.micharge@1.0-service: Failed to open node /sys/class/qcom-battery/night_charging
+01-26 15:03:18.676  1072  1156 I vendor.xiaomi.hardware.micharge@1.0-service: ReadFilePathValue path = /sys/class/qcom-battery/night_charging value = 
+01-26 15:03:18.676  8020  9962 I ChargeProtectionUtils: getNightChargingState: 
+01-26 15:03:18.785  1059  4632 E ANDR-PERF-LM: StatsProvider: stats_nl_error_callback() 115: NL SOC receive error: No such process
+01-26 15:03:18.785  1059  4632 E ANDR-PERF-LM: StatsProvider: sendRecvData() 272: nl_recvmsgs failed return=-12
+01-26 15:03:18.785  1059  4632 E ANDR-PERF-LM: StatsProvider: getPIDStats() 124: sendRecvData returned error = -4
+01-26 15:03:18.937 26910 26910 W pool-25-thread-: type=1400 audit(0.0:5366605): avc:  denied  { getattr } for  path="/proc/825" dev="proc" ino=79993040 scontext=u:r:untrusted_app:s0:c136,c257,c512,c768 tcontext=u:r:kernel:s0 tclass=dir permissive=0 app=com.snapwork.hdfc
+01-26 15:03:18.977  3214  3214 W Choreographer: Frame time is 0.13945399 ms in the future!  Check that graphics HAL is generating vsync timestamps using the correct timebase.
+01-26 15:03:19.029 26910 26910 W b       : type=1400 audit(0.0:5366606): avc:  denied  { getattr } for  path="/vendor/lib/rfsa/adsp/tests/libbenchmark_skel.so" dev="dm-11" ino=9357044 scontext=u:r:untrusted_app:s0:c136,c257,c512,c768 tcontext=u:object_r:vendor_file:s0 tclass=file permissive=0 app=com.snapwork.hdfc
+01-26 15:03:19.029 26910 26910 W b       : type=1400 audit(0.0:5366607): avc:  denied  { getattr } for  path="/vendor/lib/rfsa/adsp/tests/libbenchmark_skel.so" dev="dm-11" ino=9357044 scontext=u:r:untrusted_app:s0:c136,c257,c512,c768 tcontext=u:object_r:vendor_file:s0 tclass=file permissive=0 app=com.snapwork.hdfc
+01-26 15:03:19.029 26910 26910 W b       : type=1400 audit(0.0:5366608): avc:  denied  { getattr } for  path="/vendor/lib/rfsa/adsp/tests/libbenchmark_skel.so" dev="dm-11" ino=9357044 scontext=u:r:untrusted_app:s0:c136,c257,c512,c768 tcontext=u:object_r:vendor_file:s0 tclass=file permissive=0 app=com.snapwork.hdfc
+01-26 15:03:19.029 26910 26910 W b       : type=1400 audit(0.0:5366609): avc:  denied  { getattr } for  path="/vendor/lib/rfsa/adsp/tests/libfastrpc_tests1_skel.so" dev="dm-11" ino=9591352 scontext=u:r:untrusted_app:s0:c136,c257,c512,c768 tcontext=u:object_r:vendor_file:s0 tclass=file permissive=0 app=com.snapwork.hdfc
+01-26 15:03:19.086  1059  4632 E ANDR-PERF-LM: StatsProvider: stats_nl_error_callback() 115: NL SOC receive error: No such process
+01-26 15:03:19.086  1059  4632 E ANDR-PERF-LM: StatsProvider: sendRecvData() 272: nl_recvmsgs failed return=-12
+01-26 15:03:19.086  1059  4632 E ANDR-PERF-LM: StatsProvider: getPIDStats() 124: sendRecvData returned error = -4
+01-26 15:03:19.281  5722  5996 I AudioManager: In isBluetoothScoOn() calling application: com.huaqin.sarcontroller
+01-26 15:03:19.281  1837  4140 D AS.BtHelper: isBluetoothScoOn() mBluetoothHeadset is null: true
+01-26 15:03:19.281  1837  4140 V AS.AudioDeviceBroker: isBluetoothScoOn return false when sco/ble device is not connect.
+01-26 15:03:19.282  5722  5996 I AudioManager: In isSpeakerphoneOn() calling application: com.huaqin.sarcontroller
+01-26 15:03:19.282  1837  4140 D AS.BtHelper: isBluetoothScoOn() mBluetoothHeadset is null: true
+01-26 15:03:19.282  1837  4140 V AS.AudioDeviceBroker: requestedCommunicationDevice: null mode owner pid: 0 crc: null
+01-26 15:03:19.381  5633  7808 W MediaProvider: CrossUser isAppCloneUserPair check failed. Users: 0 and 1
+01-26 15:03:19.384  5633  5768 W MediaProvider: CrossUser isAppCloneUserPair check failed. Users: 0 and 1
+01-26 15:03:19.386  5633 17868 W MediaProvider: CrossUser isAppCloneUserPair check failed. Users: 0 and 1
+01-26 15:03:19.386  1059  4632 E ANDR-PERF-LM: StatsProvider: stats_nl_error_callback() 115: NL SOC receive error: No such process
+01-26 15:03:19.386  1059  4632 E ANDR-PERF-LM: StatsProvider: sendRecvData() 272: nl_recvmsgs failed return=-12
+01-26 15:03:19.386  1059  4632 E ANDR-PERF-LM: StatsProvider: getPIDStats() 124: sendRecvData returned error = -4
+01-26 15:03:19.388  5633 13019 W MediaProvider: CrossUser isAppCloneUserPair check failed. Users: 0 and 1
+01-26 15:03:19.406  5633 22842 W MediaProvider: CrossUser isAppCloneUserPair check failed. Users: 0 and 1
+01-26 15:03:19.408  5633  7799 W MediaProvider: CrossUser isAppCloneUserPair check failed. Users: 0 and 1
+01-26 15:03:19.410  5633 25653 W MediaProvider: CrossUser isAppCloneUserPair check failed. Users: 0 and 1
+01-26 15:03:19.412  5633 22905 W MediaProvider: CrossUser isAppCloneUserPair check failed. Users: 0 and 1
+01-26 15:03:19.417 26910 26910 I Lookout_internal: [sdk-core-security] SdkListener: RootDetectionStatus = RootDetectionStatus{category=LOCAL_SCAN, results=[], assessmentId=null, guid=null, detectedAt=0, resolvedAt=0, secure=true, firmwareClassification=[JAILBREAK], aggregateSecure=true}, it took 11146 ms
+01-26 15:03:19.433 26910 27353 I Lookout_filesystem: Found 11211 entries
+01-26 15:03:19.434 26910 27353 I Lookout_filesystem: Removing 0 previously existing entries
+01-26 15:03:19.645   639   658 E RescueSpaceMonitor: [DeleteDirectoryFiles] Can't open the dir /data/miuilog/stability/nativecrash/coredump/ (No such file or directory)
+01-26 15:03:19.646   639   658 E RescueSpaceMonitor: Unable to open directory /mnt/rescue/dumpstateTemporary/: No such file or directory
+01-26 15:03:19.646   639   658 E RescueSpaceMonitor: Unable to open directory /mnt/rescue/misight/: No such file or directory
+01-26 15:03:19.649   639   658 I RescueSpaceMonitor: Rescue Partition space is enough, This diskrate is 0
+01-26 15:03:19.649   639   658 I RescueSpaceMonitor: Rescue Partition space is enough, This diskrate is 0
+01-26 15:03:19.649   639   658 I RescueSpaceMonitor: Rescue Partition space is enough, This diskrate is 0
+01-26 15:03:19.687  1059  4632 E ANDR-PERF-LM: StatsProvider: stats_nl_error_callback() 115: NL SOC receive error: No such process
+01-26 15:03:19.687  1059  4632 E ANDR-PERF-LM: StatsProvider: sendRecvData() 272: nl_recvmsgs failed return=-12
+01-26 15:03:19.687  1059  4632 E ANDR-PERF-LM: StatsProvider: getPIDStats() 124: sendRecvData returned error = -4
+01-26 15:03:19.987  1059  4632 E ANDR-PERF-LM: StatsProvider: stats_nl_error_callback() 115: NL SOC receive error: No such process
+01-26 15:03:19.987  1059  4632 E ANDR-PERF-LM: StatsProvider: sendRecvData() 272: nl_recvmsgs failed return=-12
+01-26 15:03:19.987  1059  4632 E ANDR-PERF-LM: StatsProvider: getPIDStats() 124: sendRecvData returned error = -4
+01-26 15:03:20.029  4375  4375 W charge_logger: type=1400 audit(0.0:5366955): avc:  denied  { write } for  name="wake_lock" dev="sysfs" ino=18141 scontext=u:r:charge_logger:s0 tcontext=u:object_r:sysfs_wake_lock:s0 tclass=file permissive=0
+01-26 15:03:20.029  4375  4375 W charge_logger: type=1400 audit(0.0:5366956): avc:  denied  { write } for  name="wake_unlock" dev="sysfs" ino=18142 scontext=u:r:charge_logger:s0 tcontext=u:object_r:sysfs_wake_lock:s0 tclass=file permissive=0
+01-26 15:03:20.069  1837  1837 D UiModeManager: updateConfigurationLocked: mDockState=0; mCarMode=false; mCar=false; mPowerSave=false; mOverrideNightModeOn=false; mOverrideNightModeOff=false; mComputedNightMode=true; mNightMode=2; uiMode=44
+01-26 15:03:20.070  3175  3175 D QtiCarrierConfigHelper: WARNING, no carrier configs on phone Id: 1
+01-26 15:03:20.073  3160  3160 D DeviceStatisticsService: onReceive: action= android.intent.action.BATTERY_CHANGED
+01-26 15:03:20.076  8561  8846 D PowerCheckerService: onBatteryChanged, mBatteryLevel = 98, status = 2, level = 98, plug = 2, scale = 100
+01-26 15:03:20.076  8020  8020 I PowerUtils: getSurfaceTemprature temp: 31
+01-26 15:03:20.076  8561  9654 D PowerKeeper.Thermal: mBatteryTemperature: 30
+01-26 15:03:20.076  8020  8020 I PowerSaveService: onReceive: android.intent.action.BATTERY_CHANGED
+01-26 15:03:20.076  8020  8020 I PowerNoticeUI: handleBatteryChanged oldPlugType 2 mPlugType 2 oldBatteryLevel 98 mBatteryLevel 98 temperature 300
+01-26 15:03:20.077  3160  3160 V DeviceStatisticsService: chargerType=2 batteryLevel=98 totalBatteryCapacity=4700
+01-26 15:03:20.077  8020  8020 W libc    : Access denied finding property "persist.vendor.battery.erp"
+01-26 15:03:20.077  8020  8020 I ChargerBatteryIntelligenceReceiver: onBatteryChanged temperature：30,plugType:2
+01-26 15:03:20.079  8020  9568 I android_os_HwBinder: HwBinder: Starting thread pool for getting: vendor.xiaomi.hardware.micharge@1.0::IMiCharge/default
+01-26 15:03:20.079  1072  1156 E vendor.xiaomi.hardware.micharge@1.0-service: Failed to open node /sys/class/qcom-battery/night_charging
+01-26 15:03:20.079  1072  1156 I vendor.xiaomi.hardware.micharge@1.0-service: ReadFilePathValue path = /sys/class/qcom-battery/night_charging value = 
+01-26 15:03:20.080  8020  9568 I ChargeProtectionUtils: getNightChargingState: 
+01-26 15:03:20.229 26910 26910 W pool-25-thread-: type=1400 audit(0.0:5366957): avc:  denied  { getattr } for  path="/proc/821" dev="proc" ino=79995020 scontext=u:r:untrusted_app:s0:c136,c257,c512,c768 tcontext=u:r:kernel:s0 tclass=dir permissive=0 app=com.snapwork.hdfc
+01-26 15:03:20.285  5722  5996 I AudioManager: In isBluetoothScoOn() calling application: com.huaqin.sarcontroller
+01-26 15:03:20.285  1837  4140 D AS.BtHelper: isBluetoothScoOn() mBluetoothHeadset is null: true
+01-26 15:03:20.285  1837  4140 V AS.AudioDeviceBroker: isBluetoothScoOn return false when sco/ble device is not connect.
+01-26 15:03:20.286  5722  5996 I AudioManager: In isSpeakerphoneOn() calling application: com.huaqin.sarcontroller
+01-26 15:03:20.286  1837  4140 D AS.BtHelper: isBluetoothScoOn() mBluetoothHeadset is null: true
+01-26 15:03:20.286  1837  4140 V AS.AudioDeviceBroker: requestedCommunicationDevice: null mode owner pid: 0 crc: null
+01-26 15:03:20.288  1059  4632 E ANDR-PERF-LM: StatsProvider: stats_nl_error_callback() 115: NL SOC receive error: No such process
+01-26 15:03:20.288  1059  4632 E ANDR-PERF-LM: StatsProvider: sendRecvData() 272: nl_recvmsgs failed return=-12
+01-26 15:03:20.288  1059  4632 E ANDR-PERF-LM: StatsProvider: getPIDStats() 124: sendRecvData returned error = -4
+01-26 15:03:20.482  1837  2757 I SmartPower: com.google.android.gms.unstable/10168(22318): background->idle(3002ms) R(alarm start) adj=800.
+01-26 15:03:20.483  1837  2757 I SmartPower: com.google.process.gservices/10168(16491): background->idle(3002ms) R(alarm start) adj=925.
+01-26 15:03:20.505 26910 26922 W m.snapwork.hdfc: ApkAssets: Deleting an ApkAssets object '<empty> and /data/app/~~Fy-mmpqj1fWrgUSmxXdD4g==/com.grofers.customerapp-pYHHgPFj-CKDPb7ksvgTSA==/base.apk' with 1 weak references
+01-26 15:03:20.514  1837  2757 I SmartPower: com.ht.ottplay/10501(27120): background->idle(3000ms) R(broadcast start Intent { act=android.intent.action.BATTERY_CHANGED flg=0x60000010 (has extras) }) adj=905.
+01-26 15:03:20.541 26910 26910 W pool-25-thread-: type=1400 audit(0.0:5366958): avc:  denied  { getattr } for  path="/proc/820" dev="proc" ino=79991290 scontext=u:r:untrusted_app:s0:c136,c257,c512,c768 tcontext=u:r:kernel:s0 tclass=dir permissive=0 app=com.snapwork.hdfc
+01-26 15:03:20.545  4375  4375 W charge_logger: type=1400 audit(0.0:5366959): avc:  denied  { write } for  name="wake_lock" dev="sysfs" ino=18141 scontext=u:r:charge_logger:s0 tcontext=u:object_r:sysfs_wake_lock:s0 tclass=file permissive=0
+01-26 15:03:20.586  1837  1837 D UiModeManager: updateConfigurationLocked: mDockState=0; mCarMode=false; mCar=false; mPowerSave=false; mOverrideNightModeOn=false; mOverrideNightModeOff=false; mComputedNightMode=true; mNightMode=2; uiMode=44
+01-26 15:03:20.586  3175  3175 D QtiCarrierConfigHelper: WARNING, no carrier configs on phone Id: 1
+01-26 15:03:20.588  3160  3160 D DeviceStatisticsService: onReceive: action= android.intent.action.BATTERY_CHANGED
+01-26 15:03:20.588  1059  4632 E ANDR-PERF-LM: StatsProvider: stats_nl_error_callback() 115: NL SOC receive error: No such process
+01-26 15:03:20.588  1059  4632 E ANDR-PERF-LM: StatsProvider: sendRecvData() 272: nl_recvmsgs failed return=-12
+01-26 15:03:20.588  1059  4632 E ANDR-PERF-LM: StatsProvider: getPIDStats() 124: sendRecvData returned error = -4
+01-26 15:03:20.590  8561  8846 D PowerCheckerService: onBatteryChanged, mBatteryLevel = 98, status = 2, level = 98, plug = 2, scale = 100
+01-26 15:03:20.591  8561  9654 D PowerKeeper.Thermal: mBatteryTemperature: 30
+01-26 15:03:20.591  3160  3160 V DeviceStatisticsService: chargerType=2 batteryLevel=98 totalBatteryCapacity=4700
+01-26 15:03:20.592  8020  8020 I PowerUtils: getSurfaceTemprature temp: 31
+01-26 15:03:20.594  8020  8020 I PowerSaveService: onReceive: android.intent.action.BATTERY_CHANGED
+01-26 15:03:20.594  8020  8020 I PowerNoticeUI: handleBatteryChanged oldPlugType 2 mPlugType 2 oldBatteryLevel 98 mBatteryLevel 98 temperature 300
+01-26 15:03:20.595  8020  8020 W libc    : Access denied finding property "persist.vendor.battery.erp"
+01-26 15:03:20.595  8020  8020 I ChargerBatteryIntelligenceReceiver: onBatteryChanged temperature：30,plugType:2
+01-26 15:03:20.597  8020 14161 I android_os_HwBinder: HwBinder: Starting thread pool for getting: vendor.xiaomi.hardware.micharge@1.0::IMiCharge/default
+01-26 15:03:20.597  1072  1156 E vendor.xiaomi.hardware.micharge@1.0-service: Failed to open node /sys/class/qcom-battery/night_charging
+01-26 15:03:20.597  1072  1156 I vendor.xiaomi.hardware.micharge@1.0-service: ReadFilePathValue path = /sys/class/qcom-battery/night_charging value = 
+01-26 15:03:20.597  8020 14161 I ChargeProtectionUtils: getNightChargingState: 
+01-26 15:03:20.889  1059  4632 E ANDR-PERF-LM: StatsProvider: stats_nl_error_callback() 115: NL SOC receive error: No such process
+01-26 15:03:20.889  1059  4632 E ANDR-PERF-LM: StatsProvider: sendRecvData() 272: nl_recvmsgs failed return=-12
+01-26 15:03:20.889  1059  4632 E ANDR-PERF-LM: StatsProvider: getPIDStats() 124: sendRecvData returned error = -4
+01-26 15:03:21.165 26910 26910 W pool-25-thread-: type=1400 audit(0.0:5366962): avc:  denied  { getattr } for  path="/proc/818" dev="proc" ino=79991349 scontext=u:r:untrusted_app:s0:c136,c257,c512,c768 tcontext=u:r:kernel:s0 tclass=dir permissive=0 app=com.snapwork.hdfc
+01-26 15:03:21.189  1059  4632 E ANDR-PERF-LM: StatsProvider: stats_nl_error_callback() 115: NL SOC receive error: No such process
+01-26 15:03:21.189  1059  4632 E ANDR-PERF-LM: StatsProvider: sendRecvData() 272: nl_recvmsgs failed return=-12
+01-26 15:03:21.190  1059  4632 E ANDR-PERF-LM: StatsProvider: getPIDStats() 124: sendRecvData returned error = -4
+01-26 15:03:21.288  5722  5996 I AudioManager: In isBluetoothScoOn() calling application: com.huaqin.sarcontroller
+01-26 15:03:21.289  1837  7679 D AS.BtHelper: isBluetoothScoOn() mBluetoothHeadset is null: true
+01-26 15:03:21.289  1837  7679 V AS.AudioDeviceBroker: isBluetoothScoOn return false when sco/ble device is not connect.
+01-26 15:03:21.289  5722  5996 I AudioManager: In isSpeakerphoneOn() calling application: com.huaqin.sarcontroller
+01-26 15:03:21.289  1837  7679 D AS.BtHelper: isBluetoothScoOn() mBluetoothHeadset is null: true
+01-26 15:03:21.289  1837  7679 V AS.AudioDeviceBroker: requestedCommunicationDevice: null mode owner pid: 0 crc: null
+01-26 15:03:21.490  1059  4632 E ANDR-PERF-LM: StatsProvider: stats_nl_error_callback() 115: NL SOC receive error: No such process
+01-26 15:03:21.490  1059  4632 E ANDR-PERF-LM: StatsProvider: sendRecvData() 272: nl_recvmsgs failed return=-12
+01-26 15:03:21.490  1059  4632 E ANDR-PERF-LM: StatsProvider: getPIDStats() 124: sendRecvData returned error = -4
+01-26 15:03:21.537 26910 26910 W pool-25-thread-: type=1400 audit(0.0:5366963): avc:  denied  { getattr } for  path="/proc/817" dev="proc" ino=79992650 scontext=u:r:untrusted_app:s0:c136,c257,c512,c768 tcontext=u:r:kernel:s0 tclass=dir permissive=0 app=com.snapwork.hdfc
+01-26 15:03:21.545  4375  4375 W charge_logger: type=1400 audit(0.0:5366964): avc:  denied  { write } for  name="wake_lock" dev="sysfs" ino=18141 scontext=u:r:charge_logger:s0 tcontext=u:object_r:sysfs_wake_lock:s0 tclass=file permissive=0
+01-26 15:03:21.545  4375  4375 W charge_logger: type=1400 audit(0.0:5366965): avc:  denied  { write } for  name="wake_unlock" dev="sysfs" ino=18142 scontext=u:r:charge_logger:s0 tcontext=u:object_r:sysfs_wake_lock:s0 tclass=file permissive=0
+01-26 15:03:21.790  1059  4632 E ANDR-PERF-LM: StatsProvider: stats_nl_error_callback() 115: NL SOC receive error: No such process
+01-26 15:03:21.791  1059  4632 E ANDR-PERF-LM: StatsProvider: sendRecvData() 272: nl_recvmsgs failed return=-12
+01-26 15:03:21.791  1059  4632 E ANDR-PERF-LM: StatsProvider: getPIDStats() 124: sendRecvData returned error = -4
+01-26 15:03:21.865 26910 26910 W pool-25-thread-: type=1400 audit(0.0:5366966): avc:  denied  { getattr } for  path="/proc/816" dev="proc" ino=79995360 scontext=u:r:untrusted_app:s0:c136,c257,c512,c768 tcontext=u:r:kernel:s0 tclass=dir permissive=0 app=com.snapwork.hdfc
+01-26 15:03:21.877  1837  2583 D ActivityManager: freezing 26910 com.snapwork.hdfc
+01-26 15:03:21.877  1837  2583 D ActivityManager: Reschedule freeze for process 26910 com.snapwork.hdfc (outstanding txns), timeout=2336
+01-26 15:03:22.084 26910 26994 W Bundle  : Key android.max_aspect expected Float but value was a java.lang.Integer.  The default value 0.0 was returned.
+01-26 15:03:22.084 26910 26994 W Bundle  : Attempt to cast generated internal exception:
+01-26 15:03:22.084 26910 26994 W Bundle  : java.lang.ClassCastException: java.lang.Integer cannot be cast to java.lang.Float
+01-26 15:03:22.084 26910 26994 W Bundle  : 	at android.os.BaseBundle.getFloat(BaseBundle.java:1364)
+01-26 15:03:22.084 26910 26994 W Bundle  : 	at android.os.Bundle.getFloat(Bundle.java:798)
+01-26 15:03:22.084 26910 26994 W Bundle  : 	at android.os.BaseBundle.getFloat(BaseBundle.java:1346)
+01-26 15:03:22.084 26910 26994 W Bundle  : 	at android.os.Bundle.getFloat(Bundle.java:785)
+01-26 15:03:22.091  1059  4632 E ANDR-PERF-LM: StatsProvider: stats_nl_error_callback() 115: NL SOC receive error: No such process
+01-26 15:03:22.091  1059  4632 E ANDR-PERF-LM: StatsProvider: sendRecvData() 272: nl_recvmsgs failed return=-12
+01-26 15:03:22.091  1059  4632 E ANDR-PERF-LM: StatsProvider: getPIDStats() 124: sendRecvData returned error = -4
+01-26 15:03:22.201 26910 26910 W pool-25-thread-: type=1400 audit(0.0:5366967): avc:  denied  { getattr } for  path="/proc/815" dev="proc" ino=79991372 scontext=u:r:untrusted_app:s0:c136,c257,c512,c768 tcontext=u:r:kernel:s0 tclass=dir permissive=0 app=com.snapwork.hdfc
+01-26 15:03:22.291  5722  5996 I AudioManager: In isBluetoothScoOn() calling application: com.huaqin.sarcontroller
+01-26 15:03:22.292  1837  5928 D AS.BtHelper: isBluetoothScoOn() mBluetoothHeadset is null: true
+01-26 15:03:22.292  1837  5928 V AS.AudioDeviceBroker: isBluetoothScoOn return false when sco/ble device is not connect.
+01-26 15:03:22.292  5722  5996 I AudioManager: In isSpeakerphoneOn() calling application: com.huaqin.sarcontroller
+01-26 15:03:22.292  1837  5928 D AS.BtHelper: isBluetoothScoOn() mBluetoothHeadset is null: true
+01-26 15:03:22.292  1837  5928 V AS.AudioDeviceBroker: requestedCommunicationDevice: null mode owner pid: 0 crc: null
+01-26 15:03:22.392  1059  4632 E ANDR-PERF-LM: StatsProvider: stats_nl_error_callback() 115: NL SOC receive error: No such process
+01-26 15:03:22.392  1059  4632 E ANDR-PERF-LM: StatsProvider: sendRecvData() 272: nl_recvmsgs failed return=-12
+01-26 15:03:22.392  1059  4632 E ANDR-PERF-LM: StatsProvider: getPIDStats() 124: sendRecvData returned error = -4
+01-26 15:03:22.421  1837  2583 D ActivityManager: freezing 17210 com.facebook.katana
+01-26 15:03:22.525 26910 26910 W pool-25-thread-: type=1400 audit(0.0:5366968): avc:  denied  { getattr } for  path="/proc/814" dev="proc" ino=79991543 scontext=u:r:untrusted_app:s0:c136,c257,c512,c768 tcontext=u:r:kernel:s0 tclass=dir permissive=0 app=com.snapwork.hdfc
+01-26 15:03:22.618  1837  2286 I ExtM    : zram userate is low, no need to flush: 19
+01-26 15:03:22.692  1059  4632 E ANDR-PERF-LM: StatsProvider: stats_nl_error_callback() 115: NL SOC receive error: No such process
+01-26 15:03:22.692  1059  4632 E ANDR-PERF-LM: StatsProvider: sendRecvData() 272: nl_recvmsgs failed return=-12
+01-26 15:03:22.693  1059  4632 E ANDR-PERF-LM: StatsProvider: getPIDStats() 124: sendRecvData returned error = -4

@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- Brand Colors (Material 3 Inspired) -->
+    <color name="primaryColor">#6366F1</color> <!-- Indigo 500 -->
+    <color name="primaryColorDark">#4F46E5</color> <!-- Indigo 600 -->
+    <color name="secondaryColor">#10B981</color> <!-- Emerald 500 -->
+    <color name="accentColor">#F59E0B</color> <!-- Amber 500 -->
+
+    <!-- Legacy Mappings -->
+    <color name="appColor">@color/primaryColor</color>
+    <color name="appColorDark">@color/primaryColorDark</color>
+    <color name="calendarBlue">@color/primaryColor</color>
+
+    <!-- Backgrounds & Surfaces (Cleaner look) -->
+    <color name="backgroundColor">#F8FAFC</color> <!-- Slate 50 -->
+    <color name="surfaceColor">#FFFFFF</color>
+    <color name="surfaceColorAlt">#F1F5F9</color> <!-- Slate 100 -->
+
+    <!-- Text Colors -->
+    <color name="textPrimary">#0F172A</color> <!-- Slate 900 -->
+    <color name="textSecondary">#64748B</color> <!-- Slate 500 -->
+    <color name="textInverse">#FFFFFF</color>
+
+    <!-- Basic Colors -->
+    <color name="white">#FFFFFF</color>
+    <color name="black">#000000</color>
+
+</resources>
